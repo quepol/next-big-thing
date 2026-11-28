@@ -151,7 +151,7 @@
       "artist": "Tiny Habits",
       "city": "Toronto",
       "date": "08-11-2025",
-      "listeners_now": 174988,
+      "listeners_now": null,
       "venue": "Massey Hall"
     },
     {
@@ -1252,23 +1252,23 @@
     },
     {
       "artist": "William Fitzsimmons",
-      "days": 347,
-      "last": "2026-02-02",
-      "plays": 1534,
-      "recent": 1,
-      "seed": 152,
+      "days": 348,
+      "last": "2026-11-27",
+      "plays": 1535,
+      "recent": 2,
+      "seed": 115,
       "top": 2,
       "travel": [
         "rotation"
       ],
-      "weight": 0.362
+      "weight": 0.43
     },
     {
       "artist": "Radiohead",
-      "days": 309,
-      "last": "2026-11-26",
-      "plays": 1347,
-      "recent": 101,
+      "days": 310,
+      "last": "2026-11-27",
+      "plays": 1350,
+      "recent": 102,
       "seed": 2,
       "top": 3,
       "travel": [
@@ -1285,7 +1285,7 @@
       "last": "2021-12-07",
       "plays": 1088,
       "recent": 0,
-      "seed": 204,
+      "seed": 205,
       "top": 4,
       "travel": [],
       "weight": 0.283
@@ -1296,7 +1296,7 @@
       "last": "2018-03-06",
       "plays": 522,
       "recent": 0,
-      "seed": 227,
+      "seed": 228,
       "top": 5,
       "travel": [],
       "weight": 0.264
@@ -1321,7 +1321,7 @@
       "last": "2017-07-01",
       "plays": 277,
       "recent": 0,
-      "seed": 264,
+      "seed": 266,
       "top": 7,
       "travel": [],
       "weight": 0.241
@@ -1510,7 +1510,7 @@
       "last": "2022-01-29",
       "plays": 233,
       "recent": 0,
-      "seed": 277,
+      "seed": 279,
       "top": 20,
       "travel": [],
       "weight": 0.229
@@ -1552,7 +1552,7 @@
       "last": "2018-06-15",
       "plays": 2086,
       "recent": 0,
-      "seed": 212,
+      "seed": 213,
       "top": 23,
       "travel": [],
       "weight": 0.275
@@ -1577,7 +1577,7 @@
       "last": "2023-03-22",
       "plays": 231,
       "recent": 1,
-      "seed": 209,
+      "seed": 210,
       "top": 25,
       "travel": [
         "rotation"
@@ -1601,10 +1601,10 @@
     },
     {
       "artist": "Nine Inch Nails",
-      "days": 98,
-      "last": "2026-11-02",
-      "plays": 489,
-      "recent": 57,
+      "days": 99,
+      "last": "2026-11-27",
+      "plays": 490,
+      "recent": 58,
       "seed": 8,
       "top": 27,
       "travel": [
@@ -1613,7 +1613,7 @@
         "love",
         "live"
       ],
-      "weight": 0.8
+      "weight": 0.801
     },
     {
       "artist": "Silversun Pickups",
@@ -1669,7 +1669,7 @@
       "last": "2026-06-04",
       "plays": 289,
       "recent": 3,
-      "seed": 138,
+      "seed": 142,
       "top": 31,
       "travel": [
         "rotation",
@@ -1756,7 +1756,7 @@
       "last": "2026-04-15",
       "plays": 203,
       "recent": 6,
-      "seed": 79,
+      "seed": 80,
       "top": 37,
       "travel": [
         "rotation"
@@ -1821,7 +1821,7 @@
       "last": "2025-06-18",
       "plays": 270,
       "recent": 5,
-      "seed": 101,
+      "seed": 102,
       "top": 42,
       "travel": [
         "rotation",
@@ -1835,7 +1835,7 @@
       "last": "2026-10-31",
       "plays": 104,
       "recent": 4,
-      "seed": 134,
+      "seed": 138,
       "top": 43,
       "travel": [
         "rotation",
@@ -1864,7 +1864,7 @@
       "last": "2025-06-17",
       "plays": 121,
       "recent": 1,
-      "seed": 249,
+      "seed": 251,
       "top": 45,
       "travel": [
         "rotation"
@@ -1891,7 +1891,7 @@
       "last": "2026-06-29",
       "plays": 193,
       "recent": 4,
-      "seed": 122,
+      "seed": 124,
       "top": 46,
       "travel": [
         "rotation"
@@ -2012,7 +2012,7 @@
       "last": "2024-05-16",
       "plays": 122,
       "recent": 1,
-      "seed": 255,
+      "seed": 258,
       "top": 57,
       "travel": [
         "rotation"
@@ -2037,10 +2037,10 @@
     },
     {
       "artist": "The Smashing Pumpkins",
-      "days": 59,
-      "last": "2026-11-18",
-      "plays": 117,
-      "recent": 31,
+      "days": 60,
+      "last": "2026-11-27",
+      "plays": 120,
+      "recent": 32,
       "seed": 45,
       "top": 58,
       "travel": [
@@ -2048,7 +2048,7 @@
         "heavy",
         "live"
       ],
-      "weight": 0.657
+      "weight": 0.66
     },
     {
       "artist": "The New Pornographers",
@@ -2084,7 +2084,7 @@
       "last": "2026-11-03",
       "plays": 91,
       "recent": 1,
-      "seed": 269,
+      "seed": 271,
       "top": 63,
       "travel": [
         "rotation"
@@ -2113,7 +2113,7 @@
       "last": "2026-04-01",
       "plays": 180,
       "recent": 4,
-      "seed": 129,
+      "seed": 133,
       "top": 62,
       "travel": [
         "rotation",
@@ -2143,7 +2143,7 @@
       "last": "2024-03-28",
       "plays": 142,
       "recent": 1,
-      "seed": 251,
+      "seed": 253,
       "top": 65,
       "travel": [
         "rotation"
@@ -2156,7 +2156,7 @@
       "last": "2026-05-11",
       "plays": 75,
       "recent": 5,
-      "seed": 127,
+      "seed": 130,
       "top": 67,
       "travel": [
         "rotation",
@@ -2170,7 +2170,7 @@
       "last": "2026-03-28",
       "plays": 85,
       "recent": 5,
-      "seed": 124,
+      "seed": 126,
       "top": 66,
       "travel": [
         "rotation"
@@ -2194,7 +2194,7 @@
       "last": "2026-09-23",
       "plays": 106,
       "recent": 16,
-      "seed": 27,
+      "seed": 28,
       "top": 68,
       "travel": [
         "rotation",
@@ -2210,7 +2210,7 @@
       "last": "2023-08-23",
       "plays": 162,
       "recent": 1,
-      "seed": 247,
+      "seed": 249,
       "top": 70,
       "travel": [
         "rotation"
@@ -2223,7 +2223,7 @@
       "last": "2026-11-03",
       "plays": 123,
       "recent": 5,
-      "seed": 115,
+      "seed": 116,
       "top": 71,
       "travel": [
         "rotation"
@@ -2236,7 +2236,7 @@
       "last": "2024-10-24",
       "plays": 102,
       "recent": 1,
-      "seed": 268,
+      "seed": 270,
       "top": 72,
       "travel": [
         "rotation"
@@ -2244,12 +2244,27 @@
       "weight": 0.237
     },
     {
+      "artist": "Weezer",
+      "days": 53,
+      "last": "2026-11-27",
+      "plays": 90,
+      "recent": 16,
+      "seed": 51,
+      "top": 73,
+      "travel": [
+        "rotation",
+        "heavy",
+        "live"
+      ],
+      "weight": 0.63
+    },
+    {
       "artist": "David Gray",
       "days": 52,
       "last": "2025-06-21",
       "plays": 58,
       "recent": 2,
-      "seed": 228,
+      "seed": 229,
       "top": 75,
       "travel": [
         "rotation"
@@ -2263,27 +2278,12 @@
       "plays": 169,
       "recent": 21,
       "seed": 42,
-      "top": 73,
+      "top": 74,
       "travel": [
         "rotation",
         "heavy"
       ],
       "weight": 0.675
-    },
-    {
-      "artist": "Weezer",
-      "days": 52,
-      "last": "2026-03-31",
-      "plays": 87,
-      "recent": 15,
-      "seed": 51,
-      "top": 74,
-      "travel": [
-        "rotation",
-        "heavy",
-        "live"
-      ],
-      "weight": 0.626
     },
     {
       "artist": "Beastie Boys",
@@ -2301,13 +2301,28 @@
       "weight": 0.649
     },
     {
+      "artist": "Beck",
+      "days": 51,
+      "last": "2026-11-27",
+      "plays": 119,
+      "recent": 14,
+      "seed": 47,
+      "top": 78,
+      "travel": [
+        "rotation",
+        "heavy",
+        "live"
+      ],
+      "weight": 0.648
+    },
+    {
       "artist": "Mat Kearney",
       "days": 51,
       "last": "2017-06-30",
       "plays": 78,
       "recent": 0,
       "seed": null,
-      "top": 79,
+      "top": 80,
       "travel": [],
       "weight": null
     },
@@ -2317,8 +2332,8 @@
       "last": "2024-02-27",
       "plays": 100,
       "recent": 5,
-      "seed": 119,
-      "top": 78,
+      "seed": 121,
+      "top": 79,
       "travel": [
         "rotation"
       ],
@@ -2334,21 +2349,6 @@
       "top": 76,
       "travel": [],
       "weight": null
-    },
-    {
-      "artist": "Beck",
-      "days": 50,
-      "last": "2026-11-18",
-      "plays": 118,
-      "recent": 13,
-      "seed": 47,
-      "top": 80,
-      "travel": [
-        "rotation",
-        "heavy",
-        "live"
-      ],
-      "weight": 0.646
     },
     {
       "artist": "Cat Stevens",
@@ -2395,7 +2395,7 @@
       "last": "2026-04-25",
       "plays": 85,
       "recent": 8,
-      "seed": 73,
+      "seed": 74,
       "top": 84,
       "travel": [
         "rotation",
@@ -2423,7 +2423,7 @@
       "last": "2026-04-15",
       "plays": 87,
       "recent": 2,
-      "seed": 215,
+      "seed": 216,
       "top": 86,
       "travel": [
         "rotation"
@@ -2458,7 +2458,7 @@
       "last": "2023-10-20",
       "plays": 95,
       "recent": 1,
-      "seed": 276,
+      "seed": 278,
       "top": 89,
       "travel": [
         "rotation"
@@ -2486,7 +2486,7 @@
       "last": "2025-09-29",
       "plays": 188,
       "recent": 6,
-      "seed": 99,
+      "seed": 100,
       "top": 92,
       "travel": [
         "rotation"
@@ -2515,12 +2515,27 @@
       "plays": 86,
       "recent": 8,
       "seed": 78,
-      "top": 93,
+      "top": 94,
       "travel": [
         "rotation",
         "heavy"
       ],
       "weight": 0.527
+    },
+    {
+      "artist": "Nirvana",
+      "days": 44,
+      "last": "2026-11-27",
+      "plays": 135,
+      "recent": 20,
+      "seed": 27,
+      "top": 93,
+      "travel": [
+        "rotation",
+        "heavy",
+        "love"
+      ],
+      "weight": 0.646
     },
     {
       "artist": "Frédéric Chopin",
@@ -2529,7 +2544,7 @@
       "plays": 205,
       "recent": 14,
       "seed": 41,
-      "top": 94,
+      "top": 95,
       "travel": [
         "rotation",
         "heavy"
@@ -2548,27 +2563,12 @@
       "weight": null
     },
     {
-      "artist": "Nirvana",
-      "days": 43,
-      "last": "2026-05-11",
-      "plays": 133,
-      "recent": 19,
-      "seed": 28,
-      "top": 95,
-      "travel": [
-        "rotation",
-        "heavy",
-        "love"
-      ],
-      "weight": 0.643
-    },
-    {
       "artist": "The Temper Trap",
       "days": 43,
       "last": "2026-04-02",
       "plays": 65,
       "recent": 1,
-      "seed": 290,
+      "seed": 291,
       "top": 96,
       "travel": [
         "rotation"
@@ -2592,7 +2592,7 @@
       "last": "2024-12-25",
       "plays": 128,
       "recent": 4,
-      "seed": 149,
+      "seed": 151,
       "top": 98,
       "travel": [
         "rotation"
@@ -2641,7 +2641,7 @@
       "last": "2026-06-20",
       "plays": 203,
       "recent": 6,
-      "seed": 98,
+      "seed": 99,
       "top": 104,
       "travel": [
         "rotation",
@@ -2655,7 +2655,7 @@
       "last": "2026-01-15",
       "plays": 104,
       "recent": 2,
-      "seed": 214,
+      "seed": 215,
       "top": 106,
       "travel": [
         "rotation"
@@ -2668,7 +2668,7 @@
       "last": "2025-09-29",
       "plays": 181,
       "recent": 8,
-      "seed": 62,
+      "seed": 63,
       "top": 105,
       "travel": [
         "rotation",
@@ -2682,7 +2682,7 @@
       "last": "2026-11-18",
       "plays": 99,
       "recent": 8,
-      "seed": 76,
+      "seed": 77,
       "top": 107,
       "travel": [
         "rotation",
@@ -2746,7 +2746,7 @@
       "last": "2026-02-20",
       "plays": 85,
       "recent": 5,
-      "seed": 131,
+      "seed": 135,
       "top": 108,
       "travel": [
         "rotation"
@@ -2811,7 +2811,7 @@
       "last": "2026-01-15",
       "plays": 160,
       "recent": 4,
-      "seed": 144,
+      "seed": 147,
       "top": 115,
       "travel": [
         "rotation"
@@ -2875,7 +2875,7 @@
       "last": "2026-10-30",
       "plays": 56,
       "recent": 8,
-      "seed": 94,
+      "seed": 95,
       "top": 121,
       "travel": [
         "rotation",
@@ -2889,7 +2889,7 @@
       "last": "2024-06-27",
       "plays": 65,
       "recent": 1,
-      "seed": 297,
+      "seed": 298,
       "top": 120,
       "travel": [
         "rotation"
@@ -2902,7 +2902,7 @@
       "last": "2026-04-15",
       "plays": 73,
       "recent": 8,
-      "seed": 86,
+      "seed": 87,
       "top": 126,
       "travel": [
         "rotation",
@@ -2954,7 +2954,7 @@
       "last": "2024-05-17",
       "plays": 75,
       "recent": 1,
-      "seed": 291,
+      "seed": 292,
       "top": 125,
       "travel": [
         "rotation"
@@ -2967,7 +2967,7 @@
       "last": "2025-10-04",
       "plays": 57,
       "recent": 6,
-      "seed": 121,
+      "seed": 123,
       "top": 128,
       "travel": [
         "rotation"
@@ -2980,7 +2980,7 @@
       "last": "2026-01-26",
       "plays": 55,
       "recent": 2,
-      "seed": 250,
+      "seed": 252,
       "top": 130,
       "travel": [
         "rotation"
@@ -2993,7 +2993,7 @@
       "last": "2026-11-18",
       "plays": 40,
       "recent": 2,
-      "seed": 266,
+      "seed": 268,
       "top": 132,
       "travel": [
         "rotation"
@@ -3057,7 +3057,7 @@
       "last": "2026-10-23",
       "plays": 37,
       "recent": 6,
-      "seed": 137,
+      "seed": 141,
       "top": 140,
       "travel": [
         "rotation"
@@ -3154,7 +3154,7 @@
       "last": "2025-06-17",
       "plays": 86,
       "recent": 1,
-      "seed": 289,
+      "seed": 290,
       "top": 141,
       "travel": [
         "rotation"
@@ -3218,7 +3218,7 @@
       "last": "2026-11-11",
       "plays": 49,
       "recent": 2,
-      "seed": 259,
+      "seed": 261,
       "top": 148,
       "travel": [
         "rotation"
@@ -3258,7 +3258,7 @@
       "last": "2024-12-25",
       "plays": 83,
       "recent": 8,
-      "seed": 89,
+      "seed": 91,
       "top": 152,
       "travel": [
         "rotation",
@@ -3310,7 +3310,7 @@
       "last": "2025-12-16",
       "plays": 75,
       "recent": 2,
-      "seed": 240,
+      "seed": 242,
       "top": 153,
       "travel": [
         "rotation",
@@ -3337,7 +3337,7 @@
       "last": "2025-06-17",
       "plays": 84,
       "recent": 1,
-      "seed": 294,
+      "seed": 295,
       "top": 158,
       "travel": [
         "rotation"
@@ -3350,7 +3350,7 @@
       "last": "2025-04-21",
       "plays": 55,
       "recent": 3,
-      "seed": 203,
+      "seed": 204,
       "top": 159,
       "travel": [
         "rotation"
@@ -3439,7 +3439,7 @@
       "last": "2023-12-16",
       "plays": 59,
       "recent": 2,
-      "seed": 253,
+      "seed": 256,
       "top": 164,
       "travel": [
         "rotation",
@@ -3478,7 +3478,7 @@
       "plays": 44,
       "recent": 0,
       "seed": null,
-      "top": 169,
+      "top": 170,
       "travel": [],
       "weight": null
     },
@@ -3489,9 +3489,22 @@
       "plays": 34,
       "recent": 0,
       "seed": null,
-      "top": 171,
+      "top": 172,
       "travel": [],
       "weight": null
+    },
+    {
+      "artist": "Interpol",
+      "days": 29,
+      "last": "2026-11-27",
+      "plays": 58,
+      "recent": 6,
+      "seed": 131,
+      "top": 168,
+      "travel": [
+        "rotation"
+      ],
+      "weight": 0.399
     },
     {
       "artist": "The Rolling Stones",
@@ -3500,7 +3513,7 @@
       "plays": 42,
       "recent": 0,
       "seed": null,
-      "top": 170,
+      "top": 171,
       "travel": [],
       "weight": null
     },
@@ -3511,7 +3524,7 @@
       "plays": 53,
       "recent": 0,
       "seed": null,
-      "top": 168,
+      "top": 169,
       "travel": [],
       "weight": null
     },
@@ -3522,7 +3535,7 @@
       "plays": 58,
       "recent": 21,
       "seed": 69,
-      "top": 172,
+      "top": 173,
       "travel": [
         "rotation",
         "heavy"
@@ -3563,25 +3576,12 @@
       "weight": null
     },
     {
-      "artist": "Interpol",
-      "days": 28,
-      "last": "2026-11-15",
-      "plays": 57,
-      "recent": 5,
-      "seed": 153,
-      "top": 173,
-      "travel": [
-        "rotation"
-      ],
-      "weight": 0.358
-    },
-    {
       "artist": "Vampire Weekend",
       "days": 28,
       "last": "2025-12-03",
       "plays": 55,
       "recent": 3,
-      "seed": 208,
+      "seed": 209,
       "top": 174,
       "travel": [
         "rotation"
@@ -3595,7 +3595,7 @@
       "plays": 41,
       "recent": 0,
       "seed": null,
-      "top": 183,
+      "top": 184,
       "travel": [],
       "weight": null
     },
@@ -3611,13 +3611,27 @@
       "weight": null
     },
     {
+      "artist": "Hole",
+      "days": 27,
+      "last": "2026-11-27",
+      "plays": 81,
+      "recent": 18,
+      "seed": 62,
+      "top": 180,
+      "travel": [
+        "rotation",
+        "heavy"
+      ],
+      "weight": 0.573
+    },
+    {
       "artist": "Lin-Manuel Miranda",
       "days": 27,
       "last": "2024-11-10",
       "plays": 68,
       "recent": 3,
       "seed": 200,
-      "top": 180,
+      "top": 181,
       "travel": [
         "rotation"
       ],
@@ -3641,7 +3655,7 @@
       "plays": 50,
       "recent": 11,
       "seed": 72,
-      "top": 182,
+      "top": 183,
       "travel": [
         "rotation",
         "heavy"
@@ -3654,8 +3668,8 @@
       "last": "2023-08-29",
       "plays": 36,
       "recent": 2,
-      "seed": 282,
-      "top": 185,
+      "seed": 284,
+      "top": 186,
       "travel": [
         "rotation"
       ],
@@ -3667,8 +3681,8 @@
       "last": "2026-04-24",
       "plays": 41,
       "recent": 6,
-      "seed": 143,
-      "top": 184,
+      "seed": 146,
+      "top": 185,
       "travel": [
         "rotation"
       ],
@@ -3680,8 +3694,8 @@
       "last": "2026-07-14",
       "plays": 52,
       "recent": 3,
-      "seed": 211,
-      "top": 181,
+      "seed": 212,
+      "top": 182,
       "travel": [
         "rotation"
       ],
@@ -3694,7 +3708,7 @@
       "plays": 140,
       "recent": 26,
       "seed": 53,
-      "top": 187,
+      "top": 188,
       "travel": [
         "rotation",
         "heavy"
@@ -3708,7 +3722,7 @@
       "plays": 34,
       "recent": 0,
       "seed": null,
-      "top": 194,
+      "top": 195,
       "travel": [],
       "weight": null
     },
@@ -3729,8 +3743,8 @@
       "last": "2026-03-28",
       "plays": 81,
       "recent": 5,
-      "seed": 148,
-      "top": 188,
+      "seed": 150,
+      "top": 189,
       "travel": [
         "rotation"
       ],
@@ -3743,7 +3757,7 @@
       "plays": 31,
       "recent": 0,
       "seed": null,
-      "top": 195,
+      "top": 196,
       "travel": [],
       "weight": null
     },
@@ -3754,23 +3768,9 @@
       "plays": 26,
       "recent": 0,
       "seed": null,
-      "top": 198,
+      "top": 199,
       "travel": [],
       "weight": null
-    },
-    {
-      "artist": "Hole",
-      "days": 26,
-      "last": "2026-01-21",
-      "plays": 80,
-      "recent": 17,
-      "seed": 63,
-      "top": 189,
-      "travel": [
-        "rotation",
-        "heavy"
-      ],
-      "weight": 0.57
     },
     {
       "artist": "Joe Purdy",
@@ -3779,7 +3779,7 @@
       "plays": 31,
       "recent": 0,
       "seed": null,
-      "top": 196,
+      "top": 197,
       "travel": [],
       "weight": null
     },
@@ -3790,7 +3790,7 @@
       "plays": 154,
       "recent": 9,
       "seed": 61,
-      "top": 186,
+      "top": 187,
       "travel": [
         "rotation",
         "heavy"
@@ -3804,7 +3804,7 @@
       "plays": 27,
       "recent": 0,
       "seed": null,
-      "top": 197,
+      "top": 198,
       "travel": [],
       "weight": null
     },
@@ -3818,6 +3818,20 @@
       "top": 193,
       "travel": [],
       "weight": null
+    },
+    {
+      "artist": "Muse",
+      "days": 26,
+      "last": "2026-11-27",
+      "plays": 43,
+      "recent": 14,
+      "seed": 79,
+      "top": 194,
+      "travel": [
+        "rotation",
+        "heavy"
+      ],
+      "weight": 0.525
     },
     {
       "artist": "Stone Temple Pilots",
@@ -3847,23 +3861,12 @@
       "weight": null
     },
     {
-      "artist": "Aloha",
-      "days": 25,
-      "last": "2011-04-04",
-      "plays": 114,
-      "recent": 0,
-      "seed": null,
-      "top": 200,
-      "travel": [],
-      "weight": null
-    },
-    {
       "artist": "Gorillaz",
       "days": 25,
       "last": "2026-03-05",
       "plays": 29,
       "recent": 11,
-      "seed": 93,
+      "seed": 94,
       "top": null,
       "travel": [
         "heavy"
@@ -3882,30 +3885,30 @@
       "weight": 0.298
     },
     {
+      "artist": "Massive Attack",
+      "days": 25,
+      "last": "2026-11-27",
+      "plays": 52,
+      "recent": 14,
+      "seed": 73,
+      "top": null,
+      "travel": [
+        "heavy"
+      ],
+      "weight": 0.536
+    },
+    {
       "artist": "Miles Davis",
       "days": 25,
       "last": "2025-06-09",
       "plays": 207,
       "recent": 1,
-      "seed": 270,
-      "top": 199,
+      "seed": 272,
+      "top": 200,
       "travel": [
         "rotation"
       ],
       "weight": 0.235
-    },
-    {
-      "artist": "Muse",
-      "days": 25,
-      "last": "2026-07-09",
-      "plays": 41,
-      "recent": 13,
-      "seed": 80,
-      "top": null,
-      "travel": [
-        "heavy"
-      ],
-      "weight": 0.519
     },
     {
       "artist": "Pearl Jam",
@@ -3924,7 +3927,7 @@
       "last": "2025-06-17",
       "plays": 40,
       "recent": 7,
-      "seed": 125,
+      "seed": 128,
       "top": null,
       "travel": [
         "live"
@@ -3951,7 +3954,7 @@
       "last": "2026-11-20",
       "plays": 90,
       "recent": 9,
-      "seed": 74,
+      "seed": 75,
       "top": null,
       "travel": [
         "heavy"
@@ -3959,25 +3962,12 @@
       "weight": 0.532
     },
     {
-      "artist": "Massive Attack",
-      "days": 24,
-      "last": "2026-06-08",
-      "plays": 51,
-      "recent": 13,
-      "seed": 77,
-      "top": null,
-      "travel": [
-        "heavy"
-      ],
-      "weight": 0.531
-    },
-    {
       "artist": "Michael Buble",
       "days": 24,
       "last": "2024-12-25",
       "plays": 48,
       "recent": 3,
-      "seed": 221,
+      "seed": 222,
       "top": null,
       "travel": [],
       "weight": 0.269
@@ -4008,12 +3998,23 @@
       "weight": 0.306
     },
     {
+      "artist": "Thom Yorke",
+      "days": 24,
+      "last": "2026-11-27",
+      "plays": 73,
+      "recent": 3,
+      "seed": 202,
+      "top": null,
+      "travel": [],
+      "weight": 0.284
+    },
+    {
       "artist": "Boards of Canada",
       "days": 23,
       "last": "2025-06-21",
       "plays": 72,
       "recent": 3,
-      "seed": 205,
+      "seed": 206,
       "top": null,
       "travel": [],
       "weight": 0.282
@@ -4035,7 +4036,7 @@
       "last": "2026-04-15",
       "plays": 50,
       "recent": 7,
-      "seed": 118,
+      "seed": 120,
       "top": null,
       "travel": [],
       "weight": 0.416
@@ -4059,7 +4060,7 @@
       "last": "2025-12-04",
       "plays": 35,
       "recent": 7,
-      "seed": 130,
+      "seed": 134,
       "top": null,
       "travel": [],
       "weight": 0.396
@@ -4118,17 +4119,6 @@
       "weight": 0.54
     },
     {
-      "artist": "Thom Yorke",
-      "days": 23,
-      "last": "2025-06-17",
-      "plays": 72,
-      "recent": 2,
-      "seed": 258,
-      "top": null,
-      "travel": [],
-      "weight": 0.243
-    },
-    {
       "artist": "Vance Joy",
       "days": 23,
       "last": "2026-05-15",
@@ -4145,7 +4135,7 @@
       "last": "2026-01-21",
       "plays": 29,
       "recent": 14,
-      "seed": 97,
+      "seed": 98,
       "top": null,
       "travel": [
         "heavy"
@@ -4158,7 +4148,7 @@
       "last": "2026-11-11",
       "plays": 48,
       "recent": 3,
-      "seed": 224,
+      "seed": 225,
       "top": null,
       "travel": [],
       "weight": 0.266
@@ -4169,7 +4159,7 @@
       "last": "2025-06-17",
       "plays": 71,
       "recent": 3,
-      "seed": 207,
+      "seed": 208,
       "top": null,
       "travel": [],
       "weight": 0.28
@@ -4180,7 +4170,7 @@
       "last": "2025-11-02",
       "plays": 66,
       "recent": 9,
-      "seed": 87,
+      "seed": 89,
       "top": null,
       "travel": [
         "heavy"
@@ -4193,7 +4183,7 @@
       "last": "2024-12-06",
       "plays": 45,
       "recent": 6,
-      "seed": 146,
+      "seed": 148,
       "top": null,
       "travel": [
         "live"
@@ -4206,7 +4196,7 @@
       "last": "2026-04-17",
       "plays": 40,
       "recent": 11,
-      "seed": 85,
+      "seed": 86,
       "top": null,
       "travel": [
         "heavy"
@@ -4243,7 +4233,7 @@
       "last": "2026-02-27",
       "plays": 31,
       "recent": 3,
-      "seed": 248,
+      "seed": 250,
       "top": null,
       "travel": [],
       "weight": 0.25
@@ -4292,7 +4282,7 @@
       "last": "2025-11-05",
       "plays": 87,
       "recent": 2,
-      "seed": 252,
+      "seed": 254,
       "top": null,
       "travel": [],
       "weight": 0.247
@@ -4303,7 +4293,7 @@
       "last": "2025-06-21",
       "plays": 62,
       "recent": 2,
-      "seed": 273,
+      "seed": 275,
       "top": null,
       "travel": [],
       "weight": 0.234
@@ -4314,7 +4304,7 @@
       "last": "2025-11-28",
       "plays": 66,
       "recent": 9,
-      "seed": 91,
+      "seed": 92,
       "top": null,
       "travel": [
         "heavy"
@@ -4327,7 +4317,7 @@
       "last": "2023-07-05",
       "plays": 36,
       "recent": 3,
-      "seed": 243,
+      "seed": 245,
       "top": null,
       "travel": [],
       "weight": 0.252
@@ -4344,6 +4334,19 @@
         "live"
       ],
       "weight": 0.25
+    },
+    {
+      "artist": "The Cranberries",
+      "days": 20,
+      "last": "2026-11-27",
+      "plays": 43,
+      "recent": 10,
+      "seed": 88,
+      "top": null,
+      "travel": [
+        "heavy"
+      ],
+      "weight": 0.506
     },
     {
       "artist": "Tripping Daisy",
@@ -4373,7 +4376,7 @@
       "last": "2024-12-25",
       "plays": 47,
       "recent": 3,
-      "seed": 232,
+      "seed": 233,
       "top": null,
       "travel": [],
       "weight": 0.259
@@ -4384,7 +4387,7 @@
       "last": "2026-11-13",
       "plays": 39,
       "recent": 16,
-      "seed": 92,
+      "seed": 93,
       "top": null,
       "travel": [
         "heavy"
@@ -4423,7 +4426,7 @@
       "last": "2026-04-24",
       "plays": 56,
       "recent": 9,
-      "seed": 96,
+      "seed": 97,
       "top": null,
       "travel": [
         "heavy"
@@ -4436,7 +4439,7 @@
       "last": "2026-06-20",
       "plays": 45,
       "recent": 19,
-      "seed": 88,
+      "seed": 90,
       "top": null,
       "travel": [
         "heavy"
@@ -4449,7 +4452,7 @@
       "last": "2026-04-01",
       "plays": 31,
       "recent": 7,
-      "seed": 142,
+      "seed": 145,
       "top": null,
       "travel": [],
       "weight": 0.378
@@ -4460,7 +4463,7 @@
       "last": "2026-11-06",
       "plays": 21,
       "recent": 8,
-      "seed": 133,
+      "seed": 137,
       "top": null,
       "travel": [
         "heavy"
@@ -4482,25 +4485,12 @@
       "weight": 0.49
     },
     {
-      "artist": "The Cranberries",
-      "days": 19,
-      "last": "2025-09-04",
-      "plays": 42,
-      "recent": 9,
-      "seed": 106,
-      "top": null,
-      "travel": [
-        "heavy"
-      ],
-      "weight": 0.466
-    },
-    {
       "artist": "The Sundays",
       "days": 19,
       "last": "2025-04-03",
       "plays": 29,
       "recent": 8,
-      "seed": 126,
+      "seed": 129,
       "top": null,
       "travel": [
         "heavy"
@@ -4513,7 +4503,7 @@
       "last": "2026-09-28",
       "plays": 65,
       "recent": 12,
-      "seed": 75,
+      "seed": 76,
       "top": null,
       "travel": [
         "heavy"
@@ -4526,7 +4516,7 @@
       "last": "2026-03-06",
       "plays": 144,
       "recent": 6,
-      "seed": 117,
+      "seed": 119,
       "top": null,
       "travel": [],
       "weight": 0.422
@@ -4537,10 +4527,23 @@
       "last": "2023-03-01",
       "plays": 41,
       "recent": 2,
-      "seed": 292,
+      "seed": 293,
       "top": null,
       "travel": [],
       "weight": 0.218
+    },
+    {
+      "artist": "CHVRCHES",
+      "days": 18,
+      "last": "2026-11-27",
+      "plays": 50,
+      "recent": 17,
+      "seed": 85,
+      "top": null,
+      "travel": [
+        "heavy"
+      ],
+      "weight": 0.509
     },
     {
       "artist": "Eminem",
@@ -4572,7 +4575,7 @@
       "last": "2023-11-27",
       "plays": 66,
       "recent": 3,
-      "seed": 218,
+      "seed": 219,
       "top": null,
       "travel": [],
       "weight": 0.27
@@ -4583,7 +4586,7 @@
       "last": "2026-11-11",
       "plays": 51,
       "recent": 9,
-      "seed": 102,
+      "seed": 103,
       "top": null,
       "travel": [
         "heavy"
@@ -4591,12 +4594,23 @@
       "weight": 0.475
     },
     {
+      "artist": "Mazzy Star",
+      "days": 18,
+      "last": "2026-11-27",
+      "plays": 19,
+      "recent": 4,
+      "seed": 241,
+      "top": null,
+      "travel": [],
+      "weight": 0.255
+    },
+    {
       "artist": "Portugal. The Man",
       "days": 18,
       "last": "2026-11-13",
       "plays": 42,
       "recent": 7,
-      "seed": 132,
+      "seed": 136,
       "top": null,
       "travel": [],
       "weight": 0.392
@@ -4620,7 +4634,7 @@
       "last": "2025-04-18",
       "plays": 26,
       "recent": 4,
-      "seed": 222,
+      "seed": 223,
       "top": null,
       "travel": [],
       "weight": 0.268
@@ -4642,7 +4656,7 @@
       "last": "2026-10-30",
       "plays": 28,
       "recent": 8,
-      "seed": 128,
+      "seed": 132,
       "top": null,
       "travel": [
         "heavy"
@@ -4655,7 +4669,7 @@
       "last": "2026-04-01",
       "plays": 30,
       "recent": 12,
-      "seed": 105,
+      "seed": 106,
       "top": null,
       "travel": [
         "heavy"
@@ -4663,28 +4677,17 @@
       "weight": 0.469
     },
     {
-      "artist": "CHVRCHES",
+      "artist": "Foo Fighters",
       "days": 17,
-      "last": "2026-11-12",
-      "plays": 49,
-      "recent": 16,
-      "seed": 90,
+      "last": "2026-11-27",
+      "plays": 20,
+      "recent": 9,
+      "seed": 127,
       "top": null,
       "travel": [
         "heavy"
       ],
-      "weight": 0.504
-    },
-    {
-      "artist": "Mazzy Star",
-      "days": 17,
-      "last": "2025-07-09",
-      "plays": 18,
-      "recent": 3,
-      "seed": 286,
-      "top": null,
-      "travel": [],
-      "weight": 0.221
+      "weight": 0.409
     },
     {
       "artist": "Passion Pit",
@@ -4705,7 +4708,7 @@
       "last": "2026-04-01",
       "plays": 21,
       "recent": 4,
-      "seed": 237,
+      "seed": 238,
       "top": null,
       "travel": [],
       "weight": 0.257
@@ -4716,7 +4719,7 @@
       "last": "2026-04-25",
       "plays": 30,
       "recent": 4,
-      "seed": 217,
+      "seed": 218,
       "top": null,
       "travel": [],
       "weight": 0.272
@@ -4727,7 +4730,7 @@
       "last": "2026-02-11",
       "plays": 59,
       "recent": 2,
-      "seed": 283,
+      "seed": 285,
       "top": null,
       "travel": [],
       "weight": 0.226
@@ -4742,19 +4745,6 @@
       "top": null,
       "travel": [],
       "weight": 0.338
-    },
-    {
-      "artist": "Foo Fighters",
-      "days": 16,
-      "last": "2026-04-23",
-      "plays": 19,
-      "recent": 8,
-      "seed": 145,
-      "top": null,
-      "travel": [
-        "heavy"
-      ],
-      "weight": 0.372
     },
     {
       "artist": "Jack White",
@@ -4803,7 +4793,7 @@
       "last": "2026-04-02",
       "plays": 24,
       "recent": 4,
-      "seed": 231,
+      "seed": 232,
       "top": null,
       "travel": [],
       "weight": 0.26
@@ -4814,7 +4804,7 @@
       "last": "2026-04-04",
       "plays": 115,
       "recent": 8,
-      "seed": 100,
+      "seed": 101,
       "top": null,
       "travel": [
         "heavy"
@@ -4827,7 +4817,7 @@
       "last": "2026-11-07",
       "plays": 30,
       "recent": 4,
-      "seed": 219,
+      "seed": 220,
       "top": null,
       "travel": [],
       "weight": 0.269
@@ -4838,7 +4828,7 @@
       "last": "2026-02-11",
       "plays": 27,
       "recent": 4,
-      "seed": 229,
+      "seed": 230,
       "top": null,
       "travel": [],
       "weight": 0.262
@@ -4849,7 +4839,7 @@
       "last": "2026-04-15",
       "plays": 45,
       "recent": 2,
-      "seed": 299,
+      "seed": 300,
       "top": null,
       "travel": [],
       "weight": 0.215
@@ -4882,7 +4872,7 @@
       "last": "2026-10-14",
       "plays": 26,
       "recent": 4,
-      "seed": 230,
+      "seed": 231,
       "top": null,
       "travel": [],
       "weight": 0.261
@@ -4915,7 +4905,7 @@
       "last": "2026-11-07",
       "plays": 31,
       "recent": 4,
-      "seed": 223,
+      "seed": 224,
       "top": null,
       "travel": [
         "live"
@@ -4928,7 +4918,7 @@
       "last": "2025-06-17",
       "plays": 37,
       "recent": 4,
-      "seed": 213,
+      "seed": 214,
       "top": null,
       "travel": [],
       "weight": 0.275
@@ -4939,7 +4929,7 @@
       "last": "2025-07-24",
       "plays": 16,
       "recent": 4,
-      "seed": 263,
+      "seed": 265,
       "top": null,
       "travel": [
         "live"
@@ -4952,7 +4942,7 @@
       "last": "2026-06-11",
       "plays": 39,
       "recent": 12,
-      "seed": 103,
+      "seed": 104,
       "top": null,
       "travel": [
         "heavy"
@@ -4965,7 +4955,7 @@
       "last": "2024-03-28",
       "plays": 34,
       "recent": 4,
-      "seed": 220,
+      "seed": 221,
       "top": null,
       "travel": [],
       "weight": 0.269
@@ -4976,7 +4966,7 @@
       "last": "2026-04-15",
       "plays": 26,
       "recent": 3,
-      "seed": 281,
+      "seed": 283,
       "top": null,
       "travel": [],
       "weight": 0.227
@@ -4987,7 +4977,7 @@
       "last": "2024-08-08",
       "plays": 26,
       "recent": 4,
-      "seed": 235,
+      "seed": 236,
       "top": null,
       "travel": [],
       "weight": 0.258
@@ -5022,7 +5012,7 @@
       "last": "2026-11-19",
       "plays": 48,
       "recent": 14,
-      "seed": 95,
+      "seed": 96,
       "top": null,
       "travel": [
         "heavy"
@@ -5057,7 +5047,7 @@
       "last": "2026-04-04",
       "plays": 25,
       "recent": 3,
-      "seed": 284,
+      "seed": 286,
       "top": null,
       "travel": [],
       "weight": 0.223
@@ -5068,7 +5058,7 @@
       "last": "2026-10-31",
       "plays": 13,
       "recent": 9,
-      "seed": 151,
+      "seed": 153,
       "top": null,
       "travel": [
         "heavy"
@@ -5081,7 +5071,7 @@
       "last": "2025-06-17",
       "plays": 17,
       "recent": 4,
-      "seed": 267,
+      "seed": 269,
       "top": null,
       "travel": [],
       "weight": 0.238
@@ -5092,7 +5082,7 @@
       "last": "2026-01-26",
       "plays": 40,
       "recent": 4,
-      "seed": 216,
+      "seed": 217,
       "top": null,
       "travel": [],
       "weight": 0.273
@@ -5154,7 +5144,7 @@
       "last": "2026-04-02",
       "plays": 47,
       "recent": 7,
-      "seed": 141,
+      "seed": 144,
       "top": null,
       "travel": [],
       "weight": 0.38
@@ -5165,7 +5155,7 @@
       "last": "2026-04-15",
       "plays": 26,
       "recent": 4,
-      "seed": 241,
+      "seed": 243,
       "top": null,
       "travel": [
         "live"
@@ -5178,7 +5168,7 @@
       "last": "2025-11-28",
       "plays": 13,
       "recent": 4,
-      "seed": 280,
+      "seed": 282,
       "top": null,
       "travel": [],
       "weight": 0.227
@@ -5189,7 +5179,7 @@
       "last": "2026-07-19",
       "plays": 40,
       "recent": 10,
-      "seed": 104,
+      "seed": 105,
       "top": null,
       "travel": [
         "heavy"
@@ -5215,7 +5205,7 @@
       "last": "2026-11-23",
       "plays": 13,
       "recent": 10,
-      "seed": 135,
+      "seed": 139,
       "top": null,
       "travel": [
         "heavy"
@@ -5228,7 +5218,7 @@
       "last": "2024-01-22",
       "plays": 30,
       "recent": 4,
-      "seed": 236,
+      "seed": 237,
       "top": null,
       "travel": [],
       "weight": 0.258
@@ -5239,7 +5229,7 @@
       "last": "2025-04-16",
       "plays": 28,
       "recent": 4,
-      "seed": 242,
+      "seed": 244,
       "top": null,
       "travel": [],
       "weight": 0.255
@@ -5250,7 +5240,7 @@
       "last": "2026-04-16",
       "plays": 22,
       "recent": 10,
-      "seed": 116,
+      "seed": 117,
       "top": null,
       "travel": [
         "heavy"
@@ -5263,7 +5253,7 @@
       "last": "2026-01-16",
       "plays": 27,
       "recent": 5,
-      "seed": 202,
+      "seed": 203,
       "top": null,
       "travel": [],
       "weight": 0.284
@@ -5274,7 +5264,7 @@
       "last": "2023-03-28",
       "plays": 23,
       "recent": 3,
-      "seed": 293,
+      "seed": 294,
       "top": null,
       "travel": [],
       "weight": 0.217
@@ -5298,10 +5288,23 @@
       "last": "2024-03-27",
       "plays": 17,
       "recent": 4,
-      "seed": 271,
+      "seed": 273,
       "top": null,
       "travel": [],
       "weight": 0.235
+    },
+    {
+      "artist": "The Smile",
+      "days": 12,
+      "last": "2026-11-27",
+      "plays": 22,
+      "recent": 10,
+      "seed": 118,
+      "top": null,
+      "travel": [
+        "heavy"
+      ],
+      "weight": 0.422
     },
     {
       "artist": "Alanis Morissette",
@@ -5322,7 +5325,7 @@
       "last": "2024-07-02",
       "plays": 22,
       "recent": 4,
-      "seed": 261,
+      "seed": 263,
       "top": null,
       "travel": [],
       "weight": 0.241
@@ -5333,7 +5336,7 @@
       "last": "2026-04-15",
       "plays": 24,
       "recent": 3,
-      "seed": 298,
+      "seed": 299,
       "top": null,
       "travel": [],
       "weight": 0.215
@@ -5358,7 +5361,7 @@
       "last": "2026-04-17",
       "plays": 53,
       "recent": 8,
-      "seed": 120,
+      "seed": 122,
       "top": null,
       "travel": [
         "heavy"
@@ -5371,7 +5374,7 @@
       "last": "2026-06-20",
       "plays": 32,
       "recent": 8,
-      "seed": 140,
+      "seed": 143,
       "top": null,
       "travel": [
         "heavy"
@@ -5384,7 +5387,7 @@
       "last": "2024-02-27",
       "plays": 58,
       "recent": 4,
-      "seed": 206,
+      "seed": 207,
       "top": null,
       "travel": [],
       "weight": 0.281
@@ -5395,23 +5398,10 @@
       "last": "2026-01-16",
       "plays": 14,
       "recent": 5,
-      "seed": 245,
+      "seed": 247,
       "top": null,
       "travel": [],
       "weight": 0.25
-    },
-    {
-      "artist": "The Smile",
-      "days": 11,
-      "last": "2026-01-19",
-      "plays": 21,
-      "recent": 9,
-      "seed": 139,
-      "top": null,
-      "travel": [
-        "heavy"
-      ],
-      "weight": 0.384
     },
     {
       "artist": "Live",
@@ -5419,7 +5409,7 @@
       "last": "2026-11-19",
       "plays": 19,
       "recent": 9,
-      "seed": 147,
+      "seed": 149,
       "top": null,
       "travel": [
         "heavy"
@@ -5445,7 +5435,7 @@
       "last": "2026-11-11",
       "plays": 27,
       "recent": 8,
-      "seed": 150,
+      "seed": 152,
       "top": null,
       "travel": [
         "heavy",
@@ -5454,12 +5444,23 @@
       "weight": 0.365
     },
     {
+      "artist": "Soundgarden",
+      "days": 10,
+      "last": "2026-11-27",
+      "plays": 27,
+      "recent": 4,
+      "seed": 255,
+      "top": null,
+      "travel": [],
+      "weight": 0.246
+    },
+    {
       "artist": "The Airborne Toxic Event",
       "days": 10,
       "last": "2025-08-08",
       "plays": 41,
       "recent": 3,
-      "seed": 275,
+      "seed": 277,
       "top": null,
       "travel": [
         "live"
@@ -5472,7 +5473,7 @@
       "last": "2026-01-15",
       "plays": 22,
       "recent": 10,
-      "seed": 123,
+      "seed": 125,
       "top": null,
       "travel": [
         "heavy"
@@ -5498,7 +5499,7 @@
       "last": "2025-11-14",
       "plays": 10,
       "recent": 6,
-      "seed": 244,
+      "seed": 246,
       "top": null,
       "travel": [],
       "weight": 0.251
@@ -5520,7 +5521,7 @@
       "last": "2026-11-18",
       "plays": 50,
       "recent": 3,
-      "seed": 272,
+      "seed": 274,
       "top": null,
       "travel": [],
       "weight": 0.235
@@ -5544,7 +5545,7 @@
       "last": "2024-03-25",
       "plays": 21,
       "recent": 5,
-      "seed": 233,
+      "seed": 234,
       "top": null,
       "travel": [],
       "weight": 0.259
@@ -5592,7 +5593,7 @@
       "last": "2026-05-13",
       "plays": 11,
       "recent": 6,
-      "seed": 239,
+      "seed": 240,
       "top": null,
       "travel": [],
       "weight": 0.256
@@ -5603,7 +5604,7 @@
       "last": "2023-10-30",
       "plays": 15,
       "recent": 5,
-      "seed": 257,
+      "seed": 260,
       "top": null,
       "travel": [],
       "weight": 0.244
@@ -5651,7 +5652,7 @@
       "last": "2025-06-03",
       "plays": 18,
       "recent": 4,
-      "seed": 287,
+      "seed": 288,
       "top": null,
       "travel": [],
       "weight": 0.221
@@ -5662,7 +5663,7 @@
       "last": "2026-06-27",
       "plays": 10,
       "recent": 6,
-      "seed": 254,
+      "seed": 257,
       "top": null,
       "travel": [],
       "weight": 0.245
@@ -5673,7 +5674,7 @@
       "last": "2025-04-18",
       "plays": 16,
       "recent": 5,
-      "seed": 260,
+      "seed": 262,
       "top": null,
       "travel": [],
       "weight": 0.242
@@ -5684,7 +5685,7 @@
       "last": "2026-06-27",
       "plays": 19,
       "recent": 5,
-      "seed": 246,
+      "seed": 248,
       "top": null,
       "travel": [],
       "weight": 0.25
@@ -5695,7 +5696,7 @@
       "last": "2026-10-30",
       "plays": 48,
       "recent": 8,
-      "seed": 136,
+      "seed": 140,
       "top": null,
       "travel": [
         "heavy"
@@ -5721,7 +5722,7 @@
       "last": "2026-04-17",
       "plays": 18,
       "recent": 4,
-      "seed": 288,
+      "seed": 289,
       "top": null,
       "travel": [],
       "weight": 0.221
@@ -5743,7 +5744,7 @@
       "last": "2026-04-16",
       "plays": 17,
       "recent": 5,
-      "seed": 256,
+      "seed": 259,
       "top": null,
       "travel": [],
       "weight": 0.245
@@ -5754,7 +5755,7 @@
       "last": "2024-06-25",
       "plays": 12,
       "recent": 5,
-      "seed": 278,
+      "seed": 280,
       "top": null,
       "travel": [],
       "weight": 0.229
@@ -5765,7 +5766,7 @@
       "last": "2025-06-17",
       "plays": 23,
       "recent": 5,
-      "seed": 234,
+      "seed": 235,
       "top": null,
       "travel": [],
       "weight": 0.258
@@ -5776,7 +5777,7 @@
       "last": "2026-11-11",
       "plays": 22,
       "recent": 4,
-      "seed": 279,
+      "seed": 281,
       "top": null,
       "travel": [],
       "weight": 0.229
@@ -5787,7 +5788,7 @@
       "last": "2025-12-03",
       "plays": 9,
       "recent": 6,
-      "seed": 265,
+      "seed": 267,
       "top": null,
       "travel": [],
       "weight": 0.24
@@ -5798,7 +5799,7 @@
       "last": "2026-04-01",
       "plays": 27,
       "recent": 5,
-      "seed": 225,
+      "seed": 226,
       "top": null,
       "travel": [],
       "weight": 0.265
@@ -5831,7 +5832,7 @@
       "last": "2025-11-04",
       "plays": 9,
       "recent": 7,
-      "seed": 238,
+      "seed": 239,
       "top": null,
       "travel": [],
       "weight": 0.257
@@ -5842,7 +5843,7 @@
       "last": "2026-11-07",
       "plays": 40,
       "recent": 5,
-      "seed": 210,
+      "seed": 211,
       "top": null,
       "travel": [],
       "weight": 0.277
@@ -5866,7 +5867,7 @@
       "last": "2026-04-24",
       "plays": 45,
       "recent": 3,
-      "seed": 295,
+      "seed": 296,
       "top": null,
       "travel": [],
       "weight": 0.216
@@ -5903,7 +5904,7 @@
       "last": "2025-12-03",
       "plays": 10,
       "recent": 6,
-      "seed": 274,
+      "seed": 276,
       "top": null,
       "travel": [],
       "weight": 0.232
@@ -5914,7 +5915,7 @@
       "last": "2026-10-19",
       "plays": 35,
       "recent": 5,
-      "seed": 226,
+      "seed": 227,
       "top": null,
       "travel": [],
       "weight": 0.264
@@ -5938,21 +5939,10 @@
       "last": "2026-06-27",
       "plays": 21,
       "recent": 5,
-      "seed": 262,
+      "seed": 264,
       "top": null,
       "travel": [],
       "weight": 0.241
-    },
-    {
-      "artist": "Spiritbox",
-      "days": 6,
-      "last": "2026-11-15",
-      "plays": 7,
-      "recent": 6,
-      "seed": 300,
-      "top": null,
-      "travel": [],
-      "weight": 0.215
     },
     {
       "artist": "Stephen Schwartz",
@@ -5960,7 +5950,7 @@
       "last": "2026-01-02",
       "plays": 8,
       "recent": 6,
-      "seed": 285,
+      "seed": 287,
       "top": null,
       "travel": [],
       "weight": 0.221
@@ -5997,7 +5987,7 @@
       "last": "2025-11-14",
       "plays": 14,
       "recent": 5,
-      "seed": 296,
+      "seed": 297,
       "top": null,
       "travel": [],
       "weight": 0.216
@@ -6152,442 +6142,6 @@
       "acts": [
         {
           "affinity": 0.0,
-          "artist": "Don Valley Mallard",
-          "listeners": 14
-        },
-        {
-          "affinity": 0.0,
-          "artist": "Honeycomb",
-          "listeners": 3194
-        },
-        {
-          "affinity": 0.0,
-          "artist": "Lost Astronaut",
-          "listeners": 7753
-        },
-        {
-          "affinity": 0.0,
-          "artist": "low midi",
-          "listeners": 1
-        }
-      ],
-      "id": "tm:rZ7HnEZ1Af8ae7",
-      "region": "Toronto",
-      "starts_at": "2026-11-27T18:30:00",
-      "url": "https://www.ticketweb.ca/event/don-valley-mallard-w-honeycomb-supermarket-tickets/14409084",
-      "venue": {
-        "capacity": 200,
-        "name": "Supermarket"
-      }
-    },
-    {
-      "acts": [
-        {
-          "affinity": 0.0,
-          "artist": "Spring Colours",
-          "listeners": 179
-        },
-        {
-          "affinity": 0.0,
-          "artist": "Red Output",
-          "listeners": 1256
-        },
-        {
-          "affinity": 0.0,
-          "artist": "Mighty Machines",
-          "listeners": 60
-        },
-        {
-          "affinity": 0.0,
-          "artist": "Chris Ma",
-          "listeners": 18
-        }
-      ],
-      "id": "tm:rZ7HnEZ1A4vaqd",
-      "region": "Toronto",
-      "starts_at": "2026-11-27T18:30:00",
-      "url": "https://www.ticketweb.ca/event/spring-colours-w-red-output-hard-luck-bar-tickets/15049743",
-      "venue": {
-        "capacity": 200,
-        "name": "Hard Luck Bar"
-      }
-    },
-    {
-      "acts": [
-        {
-          "affinity": 0.0,
-          "artist": "Allegion",
-          "listeners": 2
-        },
-        {
-          "affinity": 0.0,
-          "artist": "DevilPlan",
-          "listeners": 2
-        },
-        {
-          "affinity": 0.0,
-          "artist": "EBIRAH",
-          "listeners": 47
-        },
-        {
-          "affinity": 0.0,
-          "artist": "Magna Ire",
-          "listeners": 3
-        }
-      ],
-      "id": "tm:rZ7HnEZ1Af8eG7",
-      "region": "Toronto",
-      "starts_at": "2026-11-27T18:30:00",
-      "url": "https://www.ticketweb.ca/event/allegion-w-devilplan-ebirah-sneaky-dees-concert-venue-tickets/14402304",
-      "venue": {
-        "capacity": 300,
-        "name": "Sneaky Dee's Concert Venue"
-      }
-    },
-    {
-      "acts": [
-        {
-          "artist": "UNDERØATH",
-          "skipped": true
-        },
-        {
-          "affinity": 0.0009,
-          "artist": "August Burns Red",
-          "listeners": 822132,
-          "why": "tags match your taste: hardcore, metalcore, metal"
-        },
-        {
-          "affinity": 0.0023,
-          "artist": "Atreyu",
-          "listeners": 1357535,
-          "why": "tags match your taste: hardcore, screamo, post-hardcore"
-        },
-        {
-          "affinity": 0.2903,
-          "artist": "Emery",
-          "days": 1,
-          "listeners": 527370,
-          "why": "similar to Alexisonfire (0.79), Thursday (0.63), Thrice (0.57)"
-        }
-      ],
-      "id": "tm:1AvZZ_8GkBlKihc",
-      "region": "Toronto",
-      "starts_at": "2026-11-27T18:30:00",
-      "url": "https://www.ticketmaster.ca/underoath-define-the-great-line-20th-toronto-ontario-11-27-2026/event/1000650EAB4EC6ED",
-      "venue": {
-        "capacity": 2000,
-        "name": "The Theatre at Great Canadian Toronto"
-      }
-    },
-    {
-      "acts": [
-        {
-          "affinity": 0.0247,
-          "artist": "GHOSTWOMAN",
-          "listeners": 116178,
-          "why": "similar to The Brian Jonestown Massacre (0.39)"
-        }
-      ],
-      "id": "tm:rZ7HnEZ1Af0M7S",
-      "region": "Toronto",
-      "starts_at": "2026-11-27T19:00:00",
-      "url": "https://www.ticketweb.ca/event/ghostwoman-the-horseshoe-tavern-tickets/14937133",
-      "venue": {
-        "capacity": 400,
-        "name": "The Horseshoe Tavern"
-      }
-    },
-    {
-      "acts": [
-        {
-          "affinity": 0.0,
-          "artist": "GEN NEXT LIVE"
-        },
-        {
-          "affinity": 0.0663,
-          "artist": "Mountain Head",
-          "listeners": 3632,
-          "why": "tags match your taste: indie pop, indie rock, psychedelic rock"
-        },
-        {
-          "affinity": 0.0,
-          "artist": "Avora Veil",
-          "listeners": 245
-        },
-        {
-          "affinity": 0.0,
-          "artist": "Avalon Stone",
-          "listeners": 7925
-        }
-      ],
-      "id": "tm:rZ7HnEZ1AfuAef",
-      "region": "Toronto",
-      "starts_at": "2026-11-27T19:00:00",
-      "url": "https://www.ticketweb.ca/event/gen-next-live-with-mountain-the-phoenix-concert-theatre-tickets/14345094",
-      "venue": {
-        "capacity": 1000,
-        "name": "The Phoenix Concert Theatre"
-      }
-    },
-    {
-      "acts": [
-        {
-          "affinity": 0.0696,
-          "artist": "Tiny Habits",
-          "listeners": 174988,
-          "why": "similar to MUNA (0.35), Phoebe Bridgers (0.22), Bleachers (0.21)"
-        },
-        {
-          "affinity": 0.0,
-          "artist": "Marie Dresselhuis",
-          "listeners": 10170
-        }
-      ],
-      "id": "tm:177Zv0G6ukHBRAw",
-      "region": "Toronto",
-      "starts_at": "2026-11-27T19:00:00",
-      "url": "https://www.ticketmaster.ca/tiny-habits-toronto-ontario-11-27-2026/event/100064D1BCEAF172",
-      "venue": {
-        "capacity": 900,
-        "name": "The Opera House"
-      }
-    },
-    {
-      "acts": [
-        {
-          "affinity": 0.0668,
-          "artist": "Father of Peace",
-          "listeners": 81544,
-          "why": "similar to Young the Giant (0.31), Cage the Elephant (0.30)"
-        },
-        {
-          "affinity": 0.0284,
-          "artist": "Roe Kapara",
-          "listeners": 172201,
-          "why": "similar to Jagwar Twin (0.22), The Oh Hellos (0.19)"
-        }
-      ],
-      "id": "tm:177Zv0G6u5ev72A",
-      "region": "Toronto",
-      "starts_at": "2026-11-27T19:00:00",
-      "url": "https://www.ticketmaster.ca/father-of-peace-the-year-of-toronto-ontario-11-27-2026/event/100064D2C20443C5",
-      "venue": {
-        "capacity": 300,
-        "name": "The Garrison"
-      }
-    },
-    {
-      "acts": [
-        {
-          "affinity": 0.0313,
-          "artist": "Steven Page",
-          "listeners": 7956,
-          "why": "similar to Barenaked Ladies (0.25), Violet Archers (0.05)"
-        }
-      ],
-      "id": "tm:177Zv0G61rWVJwu",
-      "region": "Toronto",
-      "starts_at": "2026-11-27T19:00:00",
-      "url": "https://www.ticketmaster.ca/steven-page-stevens-greetings-2026-tour-toronto-ontario-11-27-2026/event/100064A7BDD26C8D",
-      "venue": {
-        "capacity": 1400,
-        "name": "The Danforth Music Hall"
-      }
-    },
-    {
-      "acts": [
-        {
-          "affinity": 0.0094,
-          "artist": "BRKN Love",
-          "listeners": 112113,
-          "why": "similar to Mother Mother (0.11)"
-        }
-      ],
-      "id": "tm:rZ7HnEZ1AfCA4f",
-      "region": "Toronto",
-      "starts_at": "2026-11-27T19:00:00",
-      "url": "https://www.ticketweb.ca/event/brkn-love-the-sound-garage-tickets/14385554",
-      "venue": {
-        "capacity": null,
-        "name": "The Sound Garage"
-      }
-    },
-    {
-      "acts": [
-        {
-          "affinity": 0.0,
-          "artist": "Guerilla Radio - Rage Against The Machine Tribute"
-        }
-      ],
-      "id": "tm:rZ7HnEZ1AfGz1f",
-      "region": "Toronto",
-      "starts_at": "2026-11-27T19:00:00",
-      "url": "https://www.ticketweb.ca/event/guerilla-radio-rage-rockpile-rock-bar-tickets/14338294",
-      "venue": {
-        "capacity": 350,
-        "name": "Rockpile Rock Bar"
-      }
-    },
-    {
-      "acts": [
-        {
-          "affinity": 0.0,
-          "artist": "ZULAN",
-          "listeners": 111648
-        },
-        {
-          "affinity": 0.1509,
-          "artist": "Sophie Gray",
-          "listeners": 20661,
-          "why": "tags match your taste: singer-songwriter, colorado"
-        }
-      ],
-      "id": "tm:1AvZZ_KGkDInbSQ",
-      "region": "Toronto",
-      "starts_at": "2026-11-27T20:00:00",
-      "url": "https://www.ticketmaster.ca/zulan-toronto-ontario-11-27-2026/event/1000653EE8A98CDA",
-      "venue": {
-        "capacity": 2500,
-        "name": "History Toronto"
-      }
-    },
-    {
-      "acts": [
-        {
-          "affinity": 0.0,
-          "artist": "JENN & COLIN ACOUSTIC JAM"
-        }
-      ],
-      "id": "tm:rZ7HnEZ1Af8Er7",
-      "region": "Toronto",
-      "starts_at": "2026-11-27T20:30:00",
-      "url": "https://www.ticketweb.ca/event/jenn-colin-acoustic-jam-spot-1-grill-music-tickets/14427784",
-      "venue": {
-        "capacity": 400,
-        "name": "Spot 1 Grill & Music Hall"
-      }
-    },
-    {
-      "acts": [
-        {
-          "affinity": 0.0,
-          "artist": "HEAVYDIRTYDANCE: Twenty One Pilots Dance Party"
-        }
-      ],
-      "id": "tm:rZ7HnEZ1Af8g8f",
-      "region": "Toronto",
-      "starts_at": "2026-11-27T22:00:00",
-      "url": "https://www.ticketweb.ca/event/heavydirtydance-twenty-one-pilots-dance-the-dance-cave-tickets/14435414",
-      "venue": {
-        "capacity": 400,
-        "name": "The Dance Cave"
-      }
-    },
-    {
-      "acts": [
-        {
-          "affinity": 0.0,
-          "artist": "Rafa Barrios",
-          "listeners": 14331
-        }
-      ],
-      "id": "tm:rZ7HnEZ1AfoaJf",
-      "region": "Toronto",
-      "starts_at": "2026-11-27T22:00:00",
-      "url": "https://www.ticketweb.ca/event/rafa-barrios-4am-license-coda-tickets/14449994",
-      "venue": {
-        "capacity": 700,
-        "name": "CODA"
-      }
-    },
-    {
-      "acts": [
-        {
-          "affinity": 0.0,
-          "artist": "Carl Cox",
-          "listeners": 283151
-        }
-      ],
-      "id": "tm:rZ7HnEZ1Afx61d",
-      "region": "Toronto",
-      "starts_at": "2026-11-27T22:00:00",
-      "url": "https://www.ticketweb.ca/event/carl-cox-sold-out-rebel-tickets/14887283",
-      "venue": {
-        "capacity": null,
-        "name": "REBEL"
-      }
-    },
-    {
-      "acts": [
-        {
-          "affinity": 0.0,
-          "artist": "Nitepunk",
-          "listeners": 50431
-        }
-      ],
-      "id": "tm:rZ7HnEZ1AfAzf0",
-      "region": "Toronto",
-      "starts_at": "2026-11-27T22:00:00",
-      "url": "https://www.ticketweb.ca/event/nitepunk-runnymede-hall-runnymede-hall-tickets/14178524",
-      "venue": {
-        "capacity": null,
-        "name": "Runnymede Hall"
-      }
-    },
-    {
-      "acts": [
-        {
-          "affinity": 0.0357,
-          "artist": "Will Sparks",
-          "listeners": 296213,
-          "why": "similar to Tiësto (0.23)"
-        }
-      ],
-      "id": "tm:rZ7HnEZ1Af18oV",
-      "region": "Toronto",
-      "starts_at": "2026-11-27T22:30:00",
-      "url": "https://www.ticketweb.ca/event/will-sparks-dprtmnt-tickets/14290474",
-      "venue": {
-        "capacity": null,
-        "name": "DPRTMNT"
-      }
-    },
-    {
-      "acts": [
-        {
-          "affinity": 0.0,
-          "artist": "Heated Rivalry Dance Party Toronto at Hard Luck - Nov 27 2026"
-        }
-      ],
-      "id": "tm:rZ7HnEZ1A4ve0K",
-      "region": "Toronto",
-      "starts_at": "2026-11-27T22:30:00",
-      "url": "https://www.ticketweb.ca/event/heated-rivalry-dance-party-toronto-hard-luck-bar-tickets/15042913",
-      "venue": {
-        "capacity": 200,
-        "name": "Hard Luck Bar"
-      }
-    },
-    {
-      "acts": [
-        {
-          "affinity": 0.0,
-          "artist": "Emo Night Toronto at Sneaky Dee's"
-        }
-      ],
-      "id": "tm:rZ7HnEZ1AfQd_d",
-      "region": "Toronto",
-      "starts_at": "2026-11-27T22:30:00",
-      "url": "https://www.ticketweb.ca/event/emo-night-toronto-at-sneaky-sneaky-dees-concert-venue-tickets/14683643",
-      "venue": {
-        "capacity": 300,
-        "name": "Sneaky Dee's Concert Venue"
-      }
-    },
-    {
-      "acts": [
-        {
-          "affinity": 0.0,
           "artist": "Natalie G",
           "listeners": 5
         }
@@ -6621,7 +6175,7 @@
     {
       "acts": [
         {
-          "affinity": 0.0048,
+          "affinity": 0.0049,
           "artist": "Venna",
           "listeners": 257862,
           "why": "tags match your taste: jazz, experimental, instrumental"
@@ -6821,16 +6375,16 @@
     {
       "acts": [
         {
-          "affinity": 0.0523,
+          "affinity": 0.0124,
           "artist": "Kingdom of Giants",
           "listeners": 137971,
-          "why": "similar to Spiritbox (0.43)"
+          "why": "tags match your taste: post-hardcore, experimental, hardcore"
         },
         {
-          "affinity": 0.0547,
+          "affinity": 0.0283,
           "artist": "Deadlands",
           "listeners": 42201,
-          "why": "similar to Spiritbox (0.45)"
+          "why": "similar to Spiritbox (0.23)"
         }
       ],
       "id": "tm:rZ7HnEZ1AfxapK",
@@ -6894,7 +6448,7 @@
           "listeners": 43
         },
         {
-          "affinity": 0.0415,
+          "affinity": 0.0417,
           "artist": "Addy",
           "listeners": 20965,
           "why": "tags match your taste: indie rock, indie pop"
@@ -6962,7 +6516,7 @@
       "acts": [
         {
           "affinity": 0.0,
-          "artist": "Sneaky 2000s Dance Party at Sneaky Dee's - Nov 28 2026"
+          "artist": "Sneaky 2000s Dance Party at Sneaky Dee's - Nov 28 2026 - LOW TICKETS"
         }
       ],
       "id": "tm:rZ7HnEZ1AKPYZ0",
@@ -7016,7 +6570,7 @@
     {
       "acts": [
         {
-          "affinity": 0.0735,
+          "affinity": 0.0737,
           "artist": "Turnover",
           "listeners": 538514,
           "why": "tags match your taste: indie rock, pop punk, emo"
@@ -7028,7 +6582,7 @@
           "why": "tags match your taste: shoegaze, hardcore, post-punk"
         },
         {
-          "affinity": 0.023,
+          "affinity": 0.0231,
           "artist": "Trauma Ray",
           "listeners": 352354,
           "why": "tags match your taste: shoegaze, grunge, indie rock"
@@ -7081,7 +6635,7 @@
     {
       "acts": [
         {
-          "affinity": 0.0161,
+          "affinity": 0.0162,
           "artist": "Sasha Alex Sloan",
           "listeners": 709731,
           "why": "tags match your taste: indie pop, singer-songwriter"
@@ -7348,7 +6902,7 @@
           "listeners": 1348
         },
         {
-          "affinity": 0.0219,
+          "affinity": 0.022,
           "artist": "Jimmy Bowskill",
           "listeners": 2832,
           "why": "tags match your taste: blues, blues rock, guitar"
@@ -7379,6 +6933,11 @@
         {
           "affinity": 0.0,
           "artist": "The Lightfoot Band"
+        },
+        {
+          "affinity": 0.0,
+          "artist": "Tommy Brunett",
+          "listeners": 30
         }
       ],
       "id": "tm:1A8Zk46Gkdpkwi2",
@@ -7801,6 +7360,22 @@
       "acts": [
         {
           "affinity": 0.0,
+          "artist": "DPRTMNT FRIDAYS"
+        }
+      ],
+      "id": "tm:rZ7HnEZ1A4vS0N",
+      "region": "Toronto",
+      "starts_at": "2026-12-04T22:30:00",
+      "url": "https://www.ticketweb.ca/event/dprtmnt-fridays-dprtmnt-tickets/15073923",
+      "venue": {
+        "capacity": null,
+        "name": "DPRTMNT"
+      }
+    },
+    {
+      "acts": [
+        {
+          "affinity": 0.0,
           "artist": "Slayyy Hyper-Pop Dance Party at Hard Luck - Dec 4 2026"
         }
       ],
@@ -7961,7 +7536,7 @@
           "why": "similar to Twenty One Pilots (0.04)"
         },
         {
-          "affinity": 0.0037,
+          "affinity": 0.0038,
           "artist": "Ezra",
           "listeners": 53528,
           "why": "tags match your taste: progressive rock, downtempo, ambient"
@@ -8370,7 +7945,7 @@
           "why": "tags match your taste: psychedelic rock, hard rock, space rock"
         },
         {
-          "affinity": 0.0166,
+          "affinity": 0.0167,
           "artist": "Handsome Jack",
           "listeners": 8057,
           "why": "tags match your taste: blues rock, blues"
@@ -8448,7 +8023,7 @@
     {
       "acts": [
         {
-          "affinity": 0.0659,
+          "affinity": 0.0661,
           "artist": "Thee Sinseers",
           "listeners": 353741,
           "why": "tags match your taste: soul, rnb, los angeles"
@@ -8579,16 +8154,16 @@
     {
       "acts": [
         {
-          "affinity": 0.075,
+          "affinity": 0.0048,
           "artist": "Imminence",
           "listeners": 232743,
-          "why": "similar to Spiritbox (0.61)"
+          "why": "tags match your taste: post-hardcore, swedish, metalcore"
         },
         {
-          "affinity": 0.0878,
+          "affinity": 0.0574,
           "artist": "Dying Wish",
           "listeners": 132182,
-          "why": "similar to Spiritbox (0.71)"
+          "why": "similar to Spiritbox (0.47)"
         },
         {
           "affinity": 0.0,
@@ -8631,7 +8206,7 @@
           "listeners": 2
         },
         {
-          "affinity": 0.0149,
+          "affinity": 0.015,
           "artist": "Never Better",
           "listeners": 1486,
           "why": "tags match your taste: pop punk, screamo, hardcore"
@@ -8974,7 +8549,7 @@
           "why": "similar to Thursday (0.58), Alexisonfire (0.54), Brand New (0.40)"
         },
         {
-          "affinity": 0.0188,
+          "affinity": 0.0189,
           "artist": "Koyo",
           "listeners": 76474,
           "why": "tags match your taste: pop punk, punk rock, emo"
@@ -9346,7 +8921,7 @@
     {
       "acts": [
         {
-          "affinity": 0.4282,
+          "affinity": 0.4291,
           "artist": "Unkle",
           "listeners": 1414999,
           "why": "similar to DJ Shadow (1.00), Massive Attack (0.74), Portishead (0.45)"
@@ -9658,7 +9233,7 @@
     {
       "acts": [
         {
-          "affinity": 0.0023,
+          "affinity": 0.0024,
           "artist": "Kes",
           "listeners": 52459,
           "why": "tags match your taste: progressive rock, instrumental"
@@ -9710,7 +9285,7 @@
     {
       "acts": [
         {
-          "affinity": 0.1848,
+          "affinity": 0.1855,
           "artist": "Tailgate",
           "listeners": 7906,
           "why": "tags match your taste: indie rock, all"
@@ -9744,7 +9319,7 @@
     {
       "acts": [
         {
-          "affinity": 0.0158,
+          "affinity": 0.0159,
           "artist": "Dirt Monkey",
           "listeners": 37594,
           "why": "tags match your taste: dubstep, chillout, sexy"
@@ -10018,7 +9593,7 @@
     {
       "acts": [
         {
-          "affinity": 0.1309,
+          "affinity": 0.1332,
           "artist": "Jordan Hart",
           "listeners": 27174,
           "why": "similar to Gregory Alan Isakov (0.28), William Fitzsimmons (0.24), José González (0.23)"
@@ -10109,6 +9684,22 @@
       "acts": [
         {
           "affinity": 0.0,
+          "artist": "Sneaky 2000s Dance Party at Sneaky Dee's - Dec 26 2026"
+        }
+      ],
+      "id": "tm:rZ7HnEZ1AKPtP0",
+      "region": "Toronto",
+      "starts_at": "2026-12-26T22:00:00",
+      "url": "https://www.ticketweb.ca/event/sneaky-2000s-dance-party-at-sneaky-dees-concert-venue-tickets/13969964",
+      "venue": {
+        "capacity": 300,
+        "name": "Sneaky Dee's Concert Venue"
+      }
+    },
+    {
+      "acts": [
+        {
+          "affinity": 0.0,
           "artist": "ØTTA",
           "listeners": 16604
         }
@@ -10141,7 +9732,7 @@
     {
       "acts": [
         {
-          "affinity": 0.0222,
+          "affinity": 0.0223,
           "artist": "Rarity",
           "listeners": 92546,
           "why": "tags match your taste: pop punk, post-hardcore, punk rock"
@@ -10153,13 +9744,13 @@
           "why": "tags match your taste: pop punk, punk, punk rock"
         },
         {
-          "affinity": 0.0153,
+          "affinity": 0.0154,
           "artist": "Meathead",
           "listeners": 16631,
           "why": "tags match your taste: industrial, hardcore, industrial rock"
         },
         {
-          "affinity": 0.0229,
+          "affinity": 0.023,
           "artist": "Second Harbour",
           "listeners": 11945,
           "why": "tags match your taste: pop punk, post-hardcore, hardcore"
@@ -10182,7 +9773,7 @@
     {
       "acts": [
         {
-          "affinity": 0.0024,
+          "affinity": 0.0025,
           "artist": "SLANDER",
           "listeners": 473698,
           "why": "tags match your taste: dubstep, hardcore, hardcore punk"
@@ -10421,6 +10012,22 @@
       "acts": [
         {
           "affinity": 0.0,
+          "artist": "Y2K: 2000s NYE Dance Party at Sneaky Dee's - Dec 31 2026"
+        }
+      ],
+      "id": "tm:rZ7HnEZ1A4vV0S",
+      "region": "Toronto",
+      "starts_at": "2026-12-31T22:00:00",
+      "url": "https://www.ticketweb.ca/event/y2k-2000s-nye-dance-party-sneaky-dees-concert-venue-tickets/15074933",
+      "venue": {
+        "capacity": 300,
+        "name": "Sneaky Dee's Concert Venue"
+      }
+    },
+    {
+      "acts": [
+        {
+          "affinity": 0.0,
           "artist": "Rosabel",
           "listeners": 3318
         }
@@ -10438,6 +10045,22 @@
       "acts": [
         {
           "affinity": 0.0,
+          "artist": "New Years Eve 2027"
+        }
+      ],
+      "id": "tm:rZ7HnEZ1A4vV8d",
+      "region": "Toronto",
+      "starts_at": "2026-12-31T22:00:00",
+      "url": "https://www.ticketweb.ca/event/new-years-eve-2027-back-alley-queen-and-tickets/15074403",
+      "venue": {
+        "capacity": null,
+        "name": "Back Alley @ Queen and Dufferin"
+      }
+    },
+    {
+      "acts": [
+        {
+          "affinity": 0.0,
           "artist": "FYE Ultraclub NYE 2027 Presents: Aaron Sevilla"
         }
       ],
@@ -10448,6 +10071,22 @@
       "venue": {
         "capacity": null,
         "name": "FYE Ultra Club"
+      }
+    },
+    {
+      "acts": [
+        {
+          "affinity": 0.0,
+          "artist": "Ziggy Bowie"
+        }
+      ],
+      "id": "tm:rZ7HnEZ1A4vSOK",
+      "region": "Toronto",
+      "starts_at": "2027-01-02T19:00:00",
+      "url": "https://www.ticketweb.ca/event/ziggy-bowie-rockpile-rock-bar-tickets/15073813",
+      "venue": {
+        "capacity": 350,
+        "name": "Rockpile Rock Bar"
       }
     },
     {
@@ -10556,10 +10195,10 @@
     {
       "acts": [
         {
-          "affinity": 0.0508,
+          "affinity": 0.0006,
           "artist": "TesseracT",
           "listeners": 268897,
-          "why": "similar to Spiritbox (0.41)"
+          "why": "tags match your taste: experimental, metal, ambient"
         },
         {
           "affinity": 0.0,
@@ -10579,7 +10218,7 @@
     {
       "acts": [
         {
-          "affinity": 0.0446,
+          "affinity": 0.0447,
           "artist": "Alan Vuong",
           "listeners": 360446,
           "why": "tags match your taste: rnb, california"
@@ -10763,6 +10402,23 @@
       "venue": {
         "capacity": null,
         "name": "The Garrison"
+      }
+    },
+    {
+      "acts": [
+        {
+          "affinity": 0.0,
+          "artist": "The Canadian Arabic Orchestra",
+          "listeners": 82
+        }
+      ],
+      "id": "tm:1AvZZ_9GklFZy5S",
+      "region": "Toronto",
+      "starts_at": "2027-01-16T19:30:00",
+      "url": "https://www.ticketmaster.ca/roots-mississauga-ontario-01-16-2027/event/1000657AC80392F3",
+      "venue": {
+        "capacity": null,
+        "name": "Meadowvale Theatre"
       }
     },
     {
@@ -11000,7 +10656,7 @@
     {
       "acts": [
         {
-          "affinity": 0.0132,
+          "affinity": 0.0133,
           "artist": "Kompany",
           "listeners": 49971,
           "why": "tags match your taste: dubstep, california"
@@ -11155,7 +10811,7 @@
     {
       "acts": [
         {
-          "affinity": 0.0229,
+          "affinity": 0.025,
           "artist": "Bleech 9:3",
           "listeners": 41061,
           "why": "similar to Foo Fighters (0.07), Interpol (0.06), Pixies (0.05)"
@@ -11515,7 +11171,7 @@
     {
       "acts": [
         {
-          "affinity": 0.2461,
+          "affinity": 0.248,
           "artist": "La Roux",
           "days": 2,
           "listeners": 2358824,
@@ -11770,7 +11426,7 @@
     {
       "acts": [
         {
-          "affinity": 0.0403,
+          "affinity": 0.0405,
           "artist": "Girl Ultra",
           "listeners": 139964,
           "why": "tags match your taste: rnb, alternative rnb, latin"
@@ -11788,7 +11444,7 @@
     {
       "acts": [
         {
-          "affinity": 0.1238,
+          "affinity": 0.1394,
           "artist": "Jon Bryant",
           "days": 1,
           "listeners": 124284,
@@ -12014,6 +11670,22 @@
       "venue": {
         "capacity": 2500,
         "name": "History Toronto"
+      }
+    },
+    {
+      "acts": [
+        {
+          "affinity": 0.0,
+          "artist": "Annual Tribute to the King of Reggae"
+        }
+      ],
+      "id": "tm:rZ7HnEZ1A4vgpd",
+      "region": "Toronto",
+      "starts_at": "2027-02-06T21:00:00",
+      "url": "https://www.ticketweb.ca/event/annual-tribute-to-the-king-lees-palace-tickets/15075583",
+      "venue": {
+        "capacity": 700,
+        "name": "Lee's Palace"
       }
     },
     {
@@ -12622,7 +12294,7 @@
           "why": "similar to The Chainsmokers (0.17)"
         },
         {
-          "affinity": 0.3478,
+          "affinity": 0.3496,
           "artist": "Lamb",
           "days": 1,
           "listeners": 1307790,
@@ -12653,7 +12325,7 @@
           "why": "tags match your taste: post-hardcore, hardcore, punk"
         },
         {
-          "affinity": 0.0115,
+          "affinity": 0.0116,
           "artist": "True North",
           "listeners": 63945,
           "why": "tags match your taste: post-hardcore, screamo, emo"
@@ -12793,6 +12465,22 @@
     {
       "acts": [
         {
+          "affinity": 0.0,
+          "artist": "FUN FEST with WESLEY OU B2B Jason Y, HAROCORE, JSHZ B2B Tokenz & more"
+        }
+      ],
+      "id": "tm:rZ7HnEZ1A4vSZd",
+      "region": "Toronto",
+      "starts_at": "2027-02-19T18:00:00",
+      "url": "https://www.ticketweb.ca/event/fun-fest-with-wesley-ou-the-dance-cave-tickets/15073003",
+      "venue": {
+        "capacity": 400,
+        "name": "The Dance Cave"
+      }
+    },
+    {
+      "acts": [
+        {
           "affinity": 0.2145,
           "artist": "Alan Walker",
           "days": 1,
@@ -12812,13 +12500,13 @@
     {
       "acts": [
         {
-          "affinity": 0.0155,
+          "affinity": 0.0156,
           "artist": "Galdive",
           "listeners": 195855,
           "why": "tags match your taste: chillout, indie pop, dream pop"
         },
         {
-          "affinity": 0.1079,
+          "affinity": 0.1082,
           "artist": "rum.gold",
           "listeners": 146789,
           "why": "tags match your taste: singer-songwriter, soul, rnb"
@@ -13060,10 +12748,10 @@
     {
       "acts": [
         {
-          "affinity": 0.0885,
+          "affinity": 0.0003,
           "artist": "Currents",
           "listeners": 292832,
-          "why": "similar to Spiritbox (0.72)"
+          "why": "tags match your taste: hardcore, metalcore, metal"
         },
         {
           "affinity": 0.0128,
@@ -13081,7 +12769,7 @@
           "affinity": 0.0002,
           "artist": "Dreamwake",
           "listeners": 34904,
-          "why": "tags match your taste: post-hardcore, metalcore"
+          "why": "tags match your taste: metalcore, post-hardcore"
         }
       ],
       "id": "tm:1AvZZ_4GkUALN6L",
@@ -13208,7 +12896,7 @@
         {
           "affinity": 0.1073,
           "artist": "CHVRCHES",
-          "days": 17,
+          "days": 18,
           "listeners": 1293949,
           "why": "similar to The Naked and Famous (0.63), Metric (0.34), Bastille (0.14)"
         }
@@ -13221,13 +12909,150 @@
         "capacity": 2500,
         "name": "History Toronto"
       }
+    },
+    {
+      "acts": [
+        {
+          "affinity": 0.0,
+          "artist": "Brit Floyd",
+          "listeners": 878
+        }
+      ],
+      "id": "tm:1A8ZkfwGkdoO2Yb",
+      "region": "Toronto",
+      "starts_at": "2027-02-24T19:30:00",
+      "url": "https://www.ticketmaster.ca/brit-floyd-animals-50-world-tour-pickering-ontario-02-24-2027/event/10006532D180FC18",
+      "venue": {
+        "capacity": null,
+        "name": "The Arena at Pickering Casino Resort"
+      }
+    },
+    {
+      "acts": [
+        {
+          "affinity": 0.0,
+          "artist": "Michael Jackson  - Legacy"
+        }
+      ],
+      "id": "tm:1A8Zk4xGkd2EFI1",
+      "region": "Toronto",
+      "starts_at": "2027-02-24T20:00:00",
+      "url": "https://www.ticketmaster.ca/michael-jackson-legacy-toronto-ontario-02-24-2027/event/10006562CF9C8A0A",
+      "venue": {
+        "capacity": null,
+        "name": "The Elgin & Winter Garden Theatres"
+      }
+    },
+    {
+      "acts": [
+        {
+          "affinity": 0.0,
+          "artist": "ericdoa",
+          "listeners": 433745,
+          "why": "tags match your taste: electropop, pop rap"
+        }
+      ],
+      "id": "tm:168Zk4sZyZAC656v",
+      "region": "Toronto",
+      "starts_at": "2027-02-25T19:00:00",
+      "url": "https://www.ticketmaster.ca/ericdoa-toronto-ontario-02-25-2027/event/10006571039D6A60",
+      "venue": {
+        "capacity": 900,
+        "name": "The Opera House"
+      }
+    },
+    {
+      "acts": [
+        {
+          "affinity": 0.0403,
+          "artist": "renforshort",
+          "listeners": 245415,
+          "why": "tags match your taste: indie pop, indie rock, singer-songwriter"
+        }
+      ],
+      "id": "tm:1A8Zk4NGkdk6EyS",
+      "region": "Toronto",
+      "starts_at": "2027-02-25T19:00:00",
+      "url": "https://www.ticketmaster.ca/renforshort-meet-me-in-the-lobby-toronto-ontario-02-25-2027/event/10006563C61E7E73",
+      "venue": {
+        "capacity": 575,
+        "name": "The Mod Club"
+      }
+    },
+    {
+      "acts": [
+        {
+          "affinity": 0.4738,
+          "artist": "Death From Above 1979",
+          "listeners": 1084770,
+          "why": "similar to Spoon (0.65), Silversun Pickups (0.58), The Arcade Fire (0.43)"
+        }
+      ],
+      "id": "tm:1avZZ_aGgf9ZdC5u",
+      "region": "Toronto",
+      "starts_at": "2027-02-25T19:00:00",
+      "url": "https://www.ticketmaster.ca/death-from-above-1979-private-lives-toronto-ontario-02-25-2027/event/1000649335517DAC",
+      "venue": {
+        "capacity": 2500,
+        "name": "History Toronto"
+      }
+    },
+    {
+      "acts": [
+        {
+          "affinity": 0.0,
+          "artist": "Mississauga Symphony Orchestra"
+        }
+      ],
+      "id": "tm:177Zv0G6uejH1K4",
+      "region": "Toronto",
+      "starts_at": "2027-02-25T19:30:00",
+      "url": "https://www.ticketmaster.ca/madama-butterfly-mississauga-ontario-02-25-2027/event/100064D09CF0A4D5",
+      "venue": {
+        "capacity": 1800,
+        "name": "Living Arts Centre Auditorium"
+      }
+    },
+    {
+      "acts": [
+        {
+          "affinity": 0.0,
+          "artist": "Michael Jackson  - Legacy"
+        }
+      ],
+      "id": "tm:1A8Zk4xGkd2IbIo",
+      "region": "Toronto",
+      "starts_at": "2027-02-25T20:00:00",
+      "url": "https://www.ticketmaster.ca/michael-jackson-legacy-toronto-ontario-02-25-2027/event/10006562CFA18A11",
+      "venue": {
+        "capacity": null,
+        "name": "The Elgin & Winter Garden Theatres"
+      }
+    },
+    {
+      "acts": [
+        {
+          "affinity": 0.0124,
+          "artist": "The Jack Wharff Band",
+          "listeners": 27038,
+          "why": "tags match your taste: country, alt-country, americana"
+        }
+      ],
+      "id": "tm:16vZZ_9ZYG7H2aH",
+      "region": "Toronto",
+      "starts_at": "2027-02-25T20:00:00",
+      "url": "https://www.ticketmaster.ca/the-jack-wharff-band-the-coming-toronto-ontario-02-25-2027/event/1000657030F0F27C",
+      "venue": {
+        "capacity": 400,
+        "name": "Horseshoe Tavern"
+      }
     }
   ],
-  "generated_at": "2026-11-27T12:32:52+00:00",
+  "generated_at": "2026-11-28T11:54:33+00:00",
   "ledger": [
     {
       "artist": "Tailgate",
-      "checked": "2026-11-27",
+      "checked": "2026-11-28",
       "event": {
         "starts_at": "2026-12-18T21:00:00",
         "url": "https://www.ticketweb.ca/event/tailgate-lees-palace-tickets/14437084",
@@ -13262,7 +13087,7 @@
     },
     {
       "artist": "Hockey Academy",
-      "checked": "2026-11-27",
+      "checked": "2026-11-28",
       "event": {
         "starts_at": "2026-11-20T21:00:00",
         "url": "https://www.ticketweb.ca/event/around-the-corner-presents-man-lees-palace-tickets/14395614",
@@ -13281,7 +13106,7 @@
     },
     {
       "artist": "Mad Iris",
-      "checked": "2026-11-27",
+      "checked": "2026-11-28",
       "event": {
         "starts_at": "2026-11-20T21:00:00",
         "url": "https://www.ticketweb.ca/event/around-the-corner-presents-man-lees-palace-tickets/14395614",
@@ -13300,7 +13125,7 @@
     },
     {
       "artist": "OTNES",
-      "checked": "2026-11-27",
+      "checked": "2026-11-28",
       "event": {
         "starts_at": "2026-11-10T19:00:00",
         "url": "https://www.ticketmaster.ca/donny-benet-toronto-ontario-11-10-2026/event/1000648604E0EC43",
@@ -13319,7 +13144,7 @@
     },
     {
       "artist": "comehelpglo",
-      "checked": "2026-11-27",
+      "checked": "2026-11-28",
       "event": {
         "starts_at": "2026-11-10T19:00:00",
         "url": "https://www.ticketmaster.ca/pouya-the-forever-glades-tour-toronto-ontario-11-10-2026/event/100064C9B042E9DF",
@@ -13338,7 +13163,7 @@
     },
     {
       "artist": "Jackie Evans",
-      "checked": "2026-11-27",
+      "checked": "2026-11-28",
       "event": {
         "starts_at": "2026-11-08T19:00:00",
         "url": "https://www.ticketmaster.ca/jackie-evans-toronto-ontario-11-08-2026/event/100064DEA887A585",
@@ -13357,7 +13182,7 @@
     },
     {
       "artist": "Adam Cohen",
-      "checked": "2026-11-27",
+      "checked": "2026-11-28",
       "event": {
         "starts_at": "2026-11-07T20:00:00",
         "url": "https://www.ticketmaster.ca/everybody-knows-leonard-cohen-10th-anniversary-toronto-ontario-11-07-2026/event/100064E1E1815048",
@@ -13375,7 +13200,7 @@
     },
     {
       "artist": "AHI",
-      "checked": "2026-11-27",
+      "checked": "2026-11-28",
       "event": {
         "starts_at": "2026-10-22T19:00:00",
         "url": "https://www.ticketmaster.ca/allison-russell-with-very-special-guest-toronto-ontario-10-22-2026/event/10006547B0205A80",
@@ -13393,7 +13218,7 @@
     },
     {
       "artist": "Allison Russell",
-      "checked": "2026-11-27",
+      "checked": "2026-11-28",
       "event": {
         "starts_at": "2026-10-22T19:00:00",
         "url": "https://www.ticketmaster.ca/allison-russell-with-very-special-guest-toronto-ontario-10-22-2026/event/10006547B0205A80",
@@ -13412,7 +13237,7 @@
     },
     {
       "artist": "Ally Salort",
-      "checked": "2026-11-27",
+      "checked": "2026-11-28",
       "event": {
         "starts_at": "2026-10-26T19:00:00",
         "url": "https://www.ticketmaster.ca/lexi-jayde-toronto-ontario-10-26-2026/event/1000651B953A7C3B",
@@ -13431,7 +13256,7 @@
     },
     {
       "artist": "ARK IDENTITY",
-      "checked": "2026-11-27",
+      "checked": "2026-11-28",
       "event": {
         "starts_at": "2026-11-12T19:00:00",
         "url": "https://www.ticketweb.ca/event/ark-identity-the-sound-garage-tickets/14367184",
@@ -13449,7 +13274,7 @@
     },
     {
       "artist": "Band Of Silver",
-      "checked": "2026-11-27",
+      "checked": "2026-11-28",
       "event": {
         "starts_at": "2026-10-24T18:30:00",
         "url": "https://www.ticketmaster.ca/judah-the-lion-toronto-ontario-10-24-2026/event/100064CAD5EF8D62",
@@ -13467,7 +13292,7 @@
     },
     {
       "artist": "Caity Gyorgy",
-      "checked": "2026-11-27",
+      "checked": "2026-11-28",
       "event": {
         "starts_at": "2026-12-12T19:30:00",
         "url": "https://www.ticketmaster.ca/swing-into-the-holidays-ft-caity-toronto-ontario-12-12-2026/event/100064B24B04DD11",
@@ -13485,7 +13310,7 @@
     },
     {
       "artist": "Charlotte Cornfield",
-      "checked": "2026-11-27",
+      "checked": "2026-11-28",
       "event": {
         "starts_at": "2026-12-03T20:00:00",
         "url": "https://www.ticketweb.ca/event/charlotte-cornfield-and-friendship-with-lees-palace-tickets/14903453",
@@ -13504,7 +13329,7 @@
     },
     {
       "artist": "Colorblind",
-      "checked": "2026-11-27",
+      "checked": "2026-11-28",
       "event": {
         "starts_at": "2026-11-19T18:00:00",
         "url": "https://www.ticketmaster.ca/catch-your-breath-not-broken-enough-toronto-ontario-11-19-2026/event/100064BAD77E4385",
@@ -13522,7 +13347,7 @@
     },
     {
       "artist": "Devon Gabriella",
-      "checked": "2026-11-27",
+      "checked": "2026-11-28",
       "event": {
         "starts_at": "2026-12-07T18:30:00",
         "url": "https://www.ticketmaster.ca/devon-gabriella-toronto-ontario-12-07-2026/event/100065302201E92B",
@@ -13541,7 +13366,7 @@
     },
     {
       "artist": "Field Guide",
-      "checked": "2026-11-27",
+      "checked": "2026-11-28",
       "event": {
         "starts_at": "2026-11-20T19:00:00",
         "url": "https://www.ticketmaster.ca/boy-golden-good-goddamn-another-tour-toronto-ontario-11-20-2026/event/100065168FDDA025",
@@ -13561,7 +13386,7 @@
     },
     {
       "artist": "Kes",
-      "checked": "2026-11-27",
+      "checked": "2026-11-28",
       "event": {
         "starts_at": "2026-12-18T20:00:00",
         "url": "https://www.ticketmaster.ca/kesmas-with-kes-the-band-toronto-ontario-12-18-2026/event/10006549E31674D3",
@@ -13579,7 +13404,7 @@
     },
     {
       "artist": "Loviet",
-      "checked": "2026-11-27",
+      "checked": "2026-11-28",
       "event": {
         "starts_at": "2026-11-09T19:00:00",
         "url": "https://www.ticketmaster.ca/the-wldlfe-toronto-ontario-11-09-2026/event/100064CF43BE63DC",
@@ -13598,7 +13423,7 @@
     },
     {
       "artist": "Mamas Gun",
-      "checked": "2026-11-27",
+      "checked": "2026-11-28",
       "event": {
         "starts_at": "2026-11-19T20:00:00",
         "url": "https://www.ticketweb.ca/event/mamas-gun-the-garrison-tickets/14816073",
@@ -13616,7 +13441,7 @@
     },
     {
       "artist": "Mr. Fantasy",
-      "checked": "2026-11-27",
+      "checked": "2026-11-28",
       "event": {
         "starts_at": "2026-10-24T19:00:00",
         "url": "https://www.ticketmaster.ca/mr-fantasy-sexy-saturday-nights-tour-toronto-ontario-10-24-2026/event/10006528BD1EB11E",
@@ -13635,7 +13460,7 @@
     },
     {
       "artist": "Sam Quealy",
-      "checked": "2026-11-27",
+      "checked": "2026-11-28",
       "event": {
         "starts_at": "2026-12-04T19:00:00",
         "url": "https://www.ticketmaster.ca/sam-quealy-north-america-tour-toronto-ontario-12-04-2026/event/100064E7D333B647",
@@ -13654,7 +13479,7 @@
     },
     {
       "artist": "The Trews",
-      "checked": "2026-11-27",
+      "checked": "2026-11-28",
       "event": {
         "starts_at": "2026-12-05T18:30:00",
         "url": "https://www.ticketmaster.ca/the-trews-toronto-ontario-12-05-2026/event/1000652BDABA8714",
@@ -13672,7 +13497,7 @@
     },
     {
       "artist": "Venus & The Flytraps",
-      "checked": "2026-11-27",
+      "checked": "2026-11-28",
       "event": {
         "starts_at": "2026-11-03T19:00:00",
         "url": "https://www.ticketmaster.ca/dev-lemons-eat-the-pavement-tour-toronto-ontario-11-03-2026/event/100064E8A8117AF2",
@@ -13691,7 +13516,7 @@
     },
     {
       "artist": "The 4411",
-      "checked": "2026-11-27",
+      "checked": "2026-11-28",
       "event": {
         "starts_at": "2026-11-11T19:00:00",
         "url": "https://www.ticketmaster.ca/west-22nd-places-to-be-toronto-ontario-11-11-2026/event/10006487E12C8BA5",
@@ -13709,7 +13534,7 @@
     },
     {
       "artist": "54-40",
-      "checked": "2026-11-27",
+      "checked": "2026-11-28",
       "event": {
         "starts_at": "2026-11-28T19:00:00",
         "url": "https://www.ticketmaster.ca/5440-toronto-ontario-11-28-2026/event/1000648FE5A3BC17",
@@ -13727,7 +13552,7 @@
     },
     {
       "artist": "Boy Golden",
-      "checked": "2026-11-27",
+      "checked": "2026-11-28",
       "event": {
         "starts_at": "2026-11-20T19:00:00",
         "url": "https://www.ticketmaster.ca/boy-golden-good-goddamn-another-tour-toronto-ontario-11-20-2026/event/100065168FDDA025",
@@ -13746,7 +13571,7 @@
     },
     {
       "artist": "Bradley Hale",
-      "checked": "2026-11-27",
+      "checked": "2026-11-28",
       "event": {
         "starts_at": "2026-11-12T19:00:00",
         "url": "https://www.ticketmaster.ca/sully-burrows-the-leave-you-lonely-toronto-ontario-11-12-2026/event/10006523B5E9A6C3",
@@ -13764,7 +13589,7 @@
     },
     {
       "artist": "Clerel",
-      "checked": "2026-11-27",
+      "checked": "2026-11-28",
       "event": {
         "starts_at": "2026-11-19T20:00:00",
         "url": "https://www.ticketweb.ca/event/mamas-gun-the-garrison-tickets/14816073",
@@ -13781,7 +13606,7 @@
     },
     {
       "artist": "Dominique Way",
-      "checked": "2026-11-27",
+      "checked": "2026-11-28",
       "event": {
         "starts_at": "2026-10-17T19:00:00",
         "url": "https://www.ticketmaster.ca/anna-graves-americas-greatest-burnout-tour-toronto-ontario-10-17-2026/event/100064C9F1B9E130",
@@ -13799,7 +13624,7 @@
     },
     {
       "artist": "Ella Woolsey",
-      "checked": "2026-11-27",
+      "checked": "2026-11-28",
       "event": {
         "starts_at": "2026-10-25T19:00:00",
         "url": "https://www.ticketmaster.ca/the-army-the-navy-the-fake-toronto-ontario-10-25-2026/event/100064CBC7977C87",
@@ -13817,7 +13642,7 @@
     },
     {
       "artist": "Good Lovelies",
-      "checked": "2026-11-27",
+      "checked": "2026-11-28",
       "event": {
         "starts_at": "2026-12-17T20:00:00",
         "url": "https://www.ticketmaster.ca/good-lovelies-holiday-concert-toronto-ontario-12-17-2026/event/100064C2DE8DACA5",
@@ -13834,7 +13659,7 @@
     },
     {
       "artist": "Jonathan Roy",
-      "checked": "2026-11-27",
+      "checked": "2026-11-28",
       "event": {
         "starts_at": "2026-10-16T20:00:00",
         "url": "https://www.ticketmaster.ca/collective-soul-pickering-ontario-10-16-2026/event/100064DE913C6FA0",
@@ -13851,7 +13676,7 @@
     },
     {
       "artist": "Jordan Hart",
-      "checked": "2026-11-27",
+      "checked": "2026-11-28",
       "event": {
         "starts_at": "2026-12-20T19:00:00",
         "url": "https://www.ticketweb.ca/event/jordan-hart-longboat-hall-tickets/14322014",
@@ -13869,7 +13694,7 @@
     },
     {
       "artist": "Julian Taylor",
-      "checked": "2026-11-27",
+      "checked": "2026-11-28",
       "event": {
         "starts_at": "2026-10-16T19:00:00",
         "url": "https://www.ticketmaster.ca/sanctuary-park-tour-celebrating-40-years-toronto-ontario-10-16-2026/event/100064D1D94E7213",
@@ -13887,7 +13712,7 @@
     },
     {
       "artist": "Macy Todd",
-      "checked": "2026-11-27",
+      "checked": "2026-11-28",
       "event": {
         "starts_at": "2026-11-29T19:00:00",
         "url": "https://www.ticketmaster.ca/an-evening-with-sasha-alex-sloan-toronto-ontario-11-29-2026/event/1000654196337229",
@@ -13905,7 +13730,7 @@
     },
     {
       "artist": "Mike D",
-      "checked": "2026-11-27",
+      "checked": "2026-11-28",
       "event": {
         "starts_at": "2026-10-20T19:00:00",
         "url": "https://www.ticketmaster.ca/mike-d-5d-toronto-ontario-10-20-2026/event/100064F08ADE5798",
@@ -13922,7 +13747,7 @@
     },
     {
       "artist": "the olllam",
-      "checked": "2026-11-27",
+      "checked": "2026-11-28",
       "event": {
         "starts_at": "2026-11-12T19:00:00",
         "url": "https://www.ticketmaster.ca/the-olllam-toronto-ontario-11-12-2026/event/1000650506F2B686",
@@ -13940,7 +13765,7 @@
     },
     {
       "artist": "Raine Maida",
-      "checked": "2026-11-27",
+      "checked": "2026-11-28",
       "event": {
         "starts_at": "2026-11-22T18:30:00",
         "url": "https://www.ticketmaster.ca/an-evening-with-raine-maida-chantal-toronto-ontario-11-22-2026/event/100064A1A468B69F",
@@ -13958,7 +13783,7 @@
     },
     {
       "artist": "Rett Madison",
-      "checked": "2026-11-27",
+      "checked": "2026-11-28",
       "event": {
         "starts_at": "2026-10-17T19:00:00",
         "url": "https://www.ticketweb.ca/event/rett-madison-the-sound-garage-tickets/15001533",
@@ -13975,7 +13800,7 @@
     },
     {
       "artist": "Salin",
-      "checked": "2026-11-27",
+      "checked": "2026-11-28",
       "event": {
         "starts_at": "2026-10-19T19:00:00",
         "url": "https://www.ticketweb.ca/event/salin-the-garrison-tickets/15012983",
@@ -13992,7 +13817,7 @@
     },
     {
       "artist": "Telescreens",
-      "checked": "2026-11-27",
+      "checked": "2026-11-28",
       "event": {
         "starts_at": "2026-10-21T19:00:00",
         "url": "https://www.ticketweb.ca/event/telescreens-why-the-the-sound-garage-tickets/14980963",
@@ -14009,7 +13834,7 @@
     },
     {
       "artist": "Twin Fin",
-      "checked": "2026-11-27",
+      "checked": "2026-11-28",
       "event": {
         "starts_at": "2026-10-20T19:00:00",
         "url": "https://www.ticketweb.ca/event/twin-fin-monarch-tavern-tickets/15001983",
@@ -14027,7 +13852,7 @@
     },
     {
       "artist": "The Watchmen",
-      "checked": "2026-11-27",
+      "checked": "2026-11-28",
       "event": {
         "starts_at": "2026-11-21T19:00:00",
         "url": "https://www.ticketmaster.ca/the-watchmen-toronto-ontario-11-21-2026/event/10006489D43D10C3",
@@ -14045,7 +13870,7 @@
     },
     {
       "artist": "Whitmer Thomas",
-      "checked": "2026-11-27",
+      "checked": "2026-11-28",
       "event": {
         "starts_at": "2026-12-08T19:00:00",
         "url": "https://www.ticketweb.ca/event/whitmer-thomas-the-great-hall-tickets/15032263",
@@ -14183,11 +14008,11 @@
         },
         "listeners": null,
         "reasons": [
-          "played on 17 days since 2013 (49 plays)",
+          "played on 18 days since 2013 (50 plays)",
           "one of your favourites",
           "+1 more date nearby"
         ],
-        "score": 2.8904,
+        "score": 2.9444,
         "tier": "know"
       },
       {
@@ -14415,7 +14240,7 @@
           "small venue (~575 cap.)",
           "you've never been to The Mod Club"
         ],
-        "score": 0.4023,
+        "score": 0.4018,
         "tier": "next_big_thing"
       },
       {
@@ -14446,11 +14271,11 @@
           "similar to The New Pornographers (0.40), Feist (0.39), José González (0.35)",
           "played Bottom of the Hill in SF",
           "only 54,796 listeners on Last.fm",
-          "listeners growing +0.2%/week over 6 weeks",
+          "listeners growing +0.1%/week over 6 weeks",
           "small venue (~700 cap.)",
           "you've never been to Lee's Palace"
         ],
-        "score": 0.2902,
+        "score": 0.2901,
         "tier": "next_big_thing"
       },
       {
@@ -14480,7 +14305,7 @@
           "small venue (~700 cap.)",
           "you've never been to Lee's Palace"
         ],
-        "score": 0.2181,
+        "score": 0.2186,
         "tier": "next_big_thing"
       },
       {
@@ -14514,11 +14339,38 @@
           "listeners growing +0.0%/week over 6 weeks",
           "small venue (~1,400 cap.)"
         ],
-        "score": 0.1197,
+        "score": 0.1196,
         "tier": "next_big_thing"
       }
     ],
     "would_like": [
+      {
+        "artist": "Death From Above 1979",
+        "event": {
+          "id": "tm:1avZZ_aGgf9ZdC5u",
+          "lineup": [
+            "Death From Above 1979"
+          ],
+          "region": "Toronto",
+          "source": "ticketmaster",
+          "starts_at": "2027-02-25T19:00:00",
+          "url": "https://www.ticketmaster.ca/death-from-above-1979-private-lives-toronto-ontario-02-25-2027/event/1000649335517DAC",
+          "venue": {
+            "capacity": 2500,
+            "city": "Toronto",
+            "lat": 43.66684147,
+            "lon": -79.31351149,
+            "name": "History Toronto"
+          }
+        },
+        "heard_before": null,
+        "listeners": 1084770,
+        "reasons": [
+          "similar to Spoon (0.65), Silversun Pickups (0.58), The Arcade Fire (0.43)"
+        ],
+        "score": 0.4738,
+        "tier": "would_like"
+      },
       {
         "artist": "Unkle",
         "event": {
@@ -14550,7 +14402,7 @@
           "similar to DJ Shadow (1.00), Massive Attack (0.74), Portishead (0.45)",
           "you've never been to The Mod Club"
         ],
-        "score": 0.4282,
+        "score": 0.4291,
         "tier": "would_like"
       },
       {
@@ -14629,9 +14481,9 @@
     ]
   },
   "stats": {
-    "events": 428,
+    "events": 420,
     "known_artists": 1812,
-    "snapshot_days": 43
+    "snapshot_days": 44
   },
   "user": "quepol"
 }
