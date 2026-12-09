@@ -173,9 +173,6 @@ def run(log=print) -> dict:
     digest = {
         "generated_at": datetime.now(timezone.utc).isoformat(timespec="seconds"),
         "user": CONFIG.lastfm_user,
-        # Set while the scrobble download is blocked: the page says how old the history is.
-        **({"history_stale": {**history["sync_blocked"], "last_scrobble": hist.last_scrobble_day(history)}}
-           if history.get("sync_blocked") else {}),
         "stats": {
             "events": len(events),
             "known_artists": len(hist.known(history)),

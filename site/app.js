@@ -123,14 +123,6 @@ async function load() {
   const growth = s.snapshot_days < GROWTH_DAYS ? ` · Growth tracking: day ${fmtNum(s.snapshot_days)} of ${GROWTH_DAYS}` : "";
   document.getElementById("meta").textContent =
     `Updated ${updated} · ${fmtNum(s.events)} upcoming shows checked against ${fmtNum(s.known_artists)} bands you know${growth}`;
-  if (digest.history_stale) {
-    // Last.fm blocked the scrobble download, so scores use older listening. Say so.
-    const [y, m, d] = (digest.history_stale.last_scrobble || "").split("-").map(Number);
-    const when = y ? new Date(y, m - 1, d).toLocaleDateString(undefined, { month: "short", day: "numeric" }) : "an earlier date";
-    const b = document.getElementById("banner");
-    b.innerHTML = `<div>Your Last.fm listening is only up to date as of <strong>${when}</strong>. ${digest.history_stale.reason}. Shows and scores are still fresh.</div>`;
-    b.hidden = false;
-  }
   if (demo) {
     const b = document.getElementById("banner");
     b.innerHTML = "<div>Showing <strong>demo data</strong> with made-up bands. The real digest appears after the first pipeline run.</div>";
