@@ -4,9 +4,10 @@ What a new session needs to pick up. Read `CLAUDE.md` first; it has everything t
 
 **How it's used:** the user opens a session with "what's up?" or a question from using the site on their phone. Start by pulling `main`, reading the latest daily run's log (picks per tier, the `auto-excluded:` and `loves.txt` warning lines) and checking this file. Then lead with what needs their attention.
 
-_Last updated: 2026-11-10 (cloud session on the phone)._
+_Last updated: 2026-12-09 (cloud session on the phone)._
 
 **Status:**
+- **Dec 1–9: the daily run failed.** Last.fm started requiring Pro for every method except scrobbling and auth. The user subscribed on Dec 9 and the manual run passed (437 shows, 2 next-big-thing picks). Snapshots are missing for Dec 1–8, so listener-growth tracking has a gap. The Pro subscription must stay active (see CLAUDE.md gotchas). A fallback that kept going without the scrobble sync was built and dropped: it covered one call out of many.
 - The site is live. Since Nov 8 the daily run should land around 6am Toronto (crons moved 2 hours earlier on Nov 7).
 - Nothing is half-built, and the dev branch matches `main`.
 - The next-big-thing fixes shipped Nov 7:
@@ -42,7 +43,7 @@ Already decided, don't re-ask:
 
 0. **Follow / Hide shipped Nov 10.** Has the user pasted the GitHub key on the phone's home-screen app and the Mac (Yours → Saving)? Until a device has it, that device's old votes aren't in the shared file. `data/yours/quepol.json` appearing on `main` means the first save worked.
 
-1. **Next big thing count.** Expect about 4–8 picks a day. Zero, or back to 15, means something broke.
+1. **Next big thing count.** Expect about 4–8 picks a day; it was 2 on Dec 9, thought to be a quiet December calendar, not a bug. If it stays under 4 into January, look. Zero, or back to 15, means something broke.
 2. **Run time.** The first runs after the cron move should land around 6am Toronto. The evening before means GitHub's delay shrank; 8am or later means it grew again.
 3. **Kids and white noise.** The user keeps finding more and edits `exclude.txt` directly. If a new kids' or sleep-playlist name turns up in the picks or the seeds, flag it. Sleep-playlist names look like 2022 first plays, ~1 play a day, generic ambient names.
 4. **1–10 ceilings:** no decision needed from the user; bring numbers to #11. Watch for Bands you know saturating at 10 (anything over 50 days), and for velocity pushing next big thing past 10.
@@ -58,7 +59,7 @@ Already decided, don't re-ask:
 
 - Research data (SF overlap, The Climb) is an Oct 18 snapshot until a weekly refresh exists (#11, the first momentum step).
 - One Node 20 warning remains, from `upload-pages-artifact`.
-- **Stale scripts in some browsers:** DuckDuckGo kept an old `app.js` after the Nov 10 tab-address change, until the user opened `#rooms` directly. The fix is a per-deploy version tag on script and style URLs (`app.js?v=<commit>`, one `sed` in the deploy step of `daily.yml`). The user chose to save it for when the site gets real versioning; if stale behaviour after a change comes up again, suggest it.
+- **Stale scripts in some browsers** (#13): DuckDuckGo kept an old `app.js` after the Nov 10 tab-address change, until the user opened `#rooms` directly. The fix is a per-deploy version tag on script and style URLs (`app.js?v=<commit>`, one `sed` in the deploy step of `daily.yml`). The user chose to save it for when the site gets real versioning; if stale behaviour after a change comes up again, suggest it.
 - **One-off Last.fm or MusicBrainz questions:** a probe workflow on the dev branch answers them in about a minute, since the sandbox can't reach either site. See commit 5114d0c (Last.fm tags) or 3c14380 (MusicBrainz links) for `scripts/lastfm_probe.py` plus `.github/workflows/lastfm-probe.yml`. Delete it afterwards.
 
 ## Active issues
@@ -66,4 +67,5 @@ Already decided, don't re-ask:
 - **#11:** scoring tune-up, tags, side projects and momentum, ~Nov 14.
 - **#12:** ledger redesign, mid-December (needs #5 first).
 - **#5:** follows, the watchlist and alerts; moving votes and follows out of the browser.
+- **#13:** per-deploy version tag so phones never run stale scripts.
 - **#7:** bigger feature ideas: email digest, a musicals tier, DICE/box-office rooms, and the plan for a public version (talk first).
