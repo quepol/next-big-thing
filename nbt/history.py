@@ -14,6 +14,7 @@ from zoneinfo import ZoneInfo
 
 from . import exclusions
 from .config import CONFIG, DATA_DIR
+from .lastfm import PRO_REQUIRED, LastFMError
 from .models import normalize_name
 from .store import read_json, write_json
 
@@ -83,11 +84,27 @@ def sync(lastfm, user: str = CONFIG.lastfm_user, *, log=print) -> dict:
         save(history)
 
     added = 0
-    for _, _, scrobbles in lastfm.recent_tracks(user, since=history["last_uts"] + 1):
-        added += ingest(history, scrobbles)
+    try:
+        for _, _, scrobbles in lastfm.recent_tracks(user, since=history["last_uts"] + 1):
+            added += ingest(history, scrobbles)
+        history.pop("sync_blocked", None)
+    except LastFMError as e:
+        # Last.fm wants a Pro subscription for this call (2026-12). Keep going on the history we
+        # have, so picks and the calendar stay fresh, and say so on the page. With no history
+        # at all there's nothing to keep going on.
+        if e.code != PRO_REQUIRED or not history["artists"]:
+            raise
+        log(f"WARNING: scrobble sync blocked, using history as of its last scrobble: {e}")
+        history["sync_blocked"] = {"reason": "Last.fm now requires a Pro subscription to download scrobbles"}
     save(history)
     log(f"history: {len(history['artists'])} artists, +{added} new scrobbles")
     return history
+
+
+def last_scrobble_day(history: dict) -> str | None:
+    """Toronto date of the newest scrobble in the history, as YYYY-MM-DD."""
+    uts = history.get("last_uts") or 0
+    return datetime.fromtimestamp(uts, ZoneInfo("America/Toronto")).date().isoformat() if uts else None
 
 
 def known(history: dict, min_days: int = CONFIG.known_min_days,

@@ -805,3 +805,30 @@ def test_listen_links_from_musicbrainz(tmp_path, monkeypatch):
     add_listen_links(digest, Fm(), log=lambda *_: None, mb=mb)
     assert digest["picks"]["next_big_thing"][0]["listen"]["bandcamp"] == "https://otnes.bandcamp.com/"
     assert "listen" not in digest["picks"]["next_big_thing"][1]
+
+
+def test_sync_survives_lastfm_pro_wall(tmp_path, monkeypatch):
+    from nbt.lastfm import LastFMError, PRO_REQUIRED
+
+    monkeypatch.setattr(hist, "HISTORY_PATH", tmp_path / "h.json", raising=False)
+    h = hist.empty_history()
+    hist.ingest(h, [{"artist": "X", "uts": uts(2020, 1, 2, 15)}])
+    monkeypatch.setattr(hist, "load", lambda: h)
+    monkeypatch.setattr(hist, "save", lambda x: None)
+
+    class Blocked:
+        def recent_tracks(self, *a, **k):
+            raise LastFMError("user.getrecenttracks: 33 Pro Required", code=PRO_REQUIRED)
+            yield
+
+    out = hist.sync(Blocked(), "u", log=lambda *_: None)
+    assert out["sync_blocked"] and hist.last_scrobble_day(out) == "2020-01-02"
+
+    class Broken(Blocked):
+        def recent_tracks(self, *a, **k):
+            raise LastFMError("boom", code=8)
+            yield
+
+    import pytest
+    with pytest.raises(LastFMError):
+        hist.sync(Broken(), "u", log=lambda *_: None)

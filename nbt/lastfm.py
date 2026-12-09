@@ -61,7 +61,12 @@ def _plain(name: str) -> bool:
 
 
 class LastFMError(RuntimeError):
-    pass
+    def __init__(self, message: str = "", code: int | None = None):
+        super().__init__(message)
+        self.code = code
+
+
+PRO_REQUIRED = 33  # Last.fm gates user.getrecenttracks behind a Pro subscription (seen 2026-12)
 
 
 class LastFM:
@@ -106,7 +111,7 @@ class LastFM:
                 time.sleep(2 ** (attempt + 2))
                 continue
             if err:
-                raise LastFMError(f"{method}: {err} {body.get('message')}")
+                raise LastFMError(f"{method}: {err} {body.get('message')}", code=err)
             return body
         raise LastFMError(f"{method}: gave up after retries")
 
