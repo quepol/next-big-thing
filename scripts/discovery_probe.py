@@ -1,24 +1,16 @@
-"""One-off: why was Animatist (Toronto, St. Anne's Lower Hall, 2027-01-22) not in the digest?
+"""One-off, round 2: how to read Wavelength's listings, Bandcamp's recommendations, what Subsonic wants.
 
-Checks, from a GitHub runner (the sandbox can't reach these hosts): Last.fm's view of the band,
-ListenBrainz similar artists, Ticketmaster coverage, the Wavelength listing, one Bandcamp page and
-Bandcamp's Subsonic endpoint (unauthenticated ping only). Run by .github/workflows/discovery-probe.yml;
-commits nothing.
+Run by .github/workflows/discovery-probe.yml; commits nothing. Unauthenticated requests only.
 """
 
-import json
-import os
 import re
 import time
 
 import requests
 
-from nbt.lastfm import LastFM
-
-UA = "next-big-thing/0.1 (https://github.com/quepol/next-big-thing)"
 S = requests.Session()
-S.headers["User-Agent"] = UA
-BANDS = ["Animatist", "Angine de Poitrine", "Cute Stacks"]
+S.headers["User-Agent"] = "next-big-thing/0.1 (https://github.com/quepol/next-big-thing)"
+W = "https://www.wavelengthmusic.ca"
 
 
 def section(t):
@@ -28,112 +20,93 @@ def section(t):
 def safe(fn):
     try:
         fn()
-    except Exception as e:  # a probe should report, not die
+    except Exception as e:
         print("  ERROR", type(e).__name__, e)
 
 
-def lastfm():
-    section("Last.fm")
-    fm = LastFM()
-    for b in BANDS:
-        info = (fm.call("artist.getinfo", artist=b, autocorrect=1) or {}).get("artist", {})
-        stats = info.get("stats", {})
-        sim = (info.get("similar") or {}).get("tag") or (info.get("similar") or {}).get("artist") or []
-        tags = [t["name"] for t in (info.get("tags") or {}).get("tag", [])]
-        print(f"- {b}: listeners={stats.get('listeners')} plays={stats.get('playcount')} tags={tags}")
-        print(f"  similar in getinfo: {[a['name'] for a in sim] if isinstance(sim, list) else sim}")
-        gs = (fm.call("artist.getsimilar", artist=b, autocorrect=1, limit=50) or {}).get("similarartists", {}).get("artist", [])
-        print(f"  getsimilar: {len(gs)} artists; first 8: {[a['name'] for a in gs[:8]]}")
-    gs = (fm.call("artist.getsimilar", artist="Angine de Poitrine", autocorrect=1, limit=200) or {}).get("similarartists", {}).get("artist", [])
-    print("  Animatist in Angine de Poitrine's similar list:", any(a["name"].lower() == "animatist" for a in gs))
-
-
-def mb_search(name):
-    time.sleep(1.1)
-    r = S.get("https://musicbrainz.org/ws/2/artist", params={"query": f'artist:"{name}"', "limit": 5, "fmt": "json"}, timeout=30)
-    return r.json().get("artists", []) if r.ok else []
-
-
-def listenbrainz():
-    section("MusicBrainz + ListenBrainz similar artists")
-    algo = "session_based_days_9000_session_300_contribution_5_threshold_15_limit_50_skip_30"
-    for b in BANDS:
-        arts = mb_search(b)
-        for a in arts[:3]:
-            print(f"- MB {b}: {a['name']} score={a.get('score')} {a.get('country')} {a.get('disambiguation','')} {a['id']}")
-        if not arts:
-            continue
-        mbid = arts[0]["id"]
-        time.sleep(1.1)
-        rel = S.get(f"https://musicbrainz.org/ws/2/artist/{mbid}", params={"inc": "url-rels", "fmt": "json"}, timeout=30)
-        if rel.ok:
-            urls = [r["url"]["resource"] for r in rel.json().get("relations", []) if r.get("url")]
-            print("  urls:", [u for u in urls if "bandcamp" in u or "soundcloud" in u][:4])
-        r = S.get("https://labs.api.listenbrainz.org/similar-artists/json", params={"artist_mbids": mbid, "algorithm": algo}, timeout=60)
-        print(f"  ListenBrainz similar: HTTP {r.status_code}")
-        if r.ok:
-            rows = r.json()
-            rows = rows if isinstance(rows, list) else rows.get("data", [])
-            print(f"  {len(rows)} rows; first 10:", [(x.get("name"), x.get("score")) for x in rows[:10]])
-            if b == "Angine de Poitrine":
-                print("  Animatist among them:", any("animatist" in (x.get("name") or "").lower() for x in rows))
-        else:
-            print("  ", r.text[:200])
-
-
-def ticketmaster():
-    section("Ticketmaster (our only event feed)")
-    key = os.environ["TICKETMASTER_API_KEY"]
-    base = "https://app.ticketmaster.com/discovery/v2"
-    for kw in ["Animatist", "Cute Stacks", "Wavelength"]:
-        r = S.get(f"{base}/events.json", params={"apikey": key, "keyword": kw, "countryCode": "CA", "size": 5}, timeout=30)
-        ev = (r.json().get("_embedded") or {}).get("events", []) if r.ok else []
-        print(f"- events keyword={kw!r}: HTTP {r.status_code}, {len(ev)} hits", [(e["name"], e["dates"]["start"].get("localDate")) for e in ev])
-    r = S.get(f"{base}/venues.json", params={"apikey": key, "keyword": "St. Anne", "countryCode": "CA", "size": 5}, timeout=30)
-    vs = (r.json().get("_embedded") or {}).get("venues", []) if r.ok else []
-    print("- venues 'St. Anne':", [(v["name"], v.get("city", {}).get("name"), v["id"]) for v in vs])
-    for v in vs:
-        r = S.get(f"{base}/events.json", params={"apikey": key, "venueId": v["id"], "size": 10}, timeout=30)
-        ev = (r.json().get("_embedded") or {}).get("events", []) if r.ok else []
-        print(f"  upcoming at {v['name']}: {len(ev)}", [e["name"] for e in ev][:5])
+def text_of(html):
+    html = re.sub(r"<(script|style)[^>]*>.*?</\1>", " ", html, flags=re.S)
+    return re.sub(r"\s+", " ", re.sub(r"<[^>]+>", " ", html)).strip()
 
 
 def wavelength():
-    section("Wavelength listing")
-    url = "https://www.wavelengthmusic.ca/event/animatist-cute-stacks-wavelength/"
-    r = S.get(url, timeout=30)
-    print(f"- event page HTTP {r.status_code}, {len(r.text)} bytes")
-    blocks = re.findall(r'<script[^>]*application/ld\+json[^>]*>(.*?)</script>', r.text, re.S)
-    print(f"  JSON-LD blocks: {len(blocks)}")
-    for b in blocks[:3]:
-        print("  ", b.strip()[:700].replace("\n", " "))
-    print("  feeds:", re.findall(r'<link[^>]+(?:rss|atom|ical)[^>]*>', r.text, re.I)[:3])
-    for path in ["/events/", "/events/?ical=1", "/feed/", "/wp-json/tribe/events/v1/events?per_page=5"]:
-        u = "https://www.wavelengthmusic.ca" + path
-        rr = S.get(u, timeout=30)
-        links = set(re.findall(r'/event/[a-z0-9-]+/', rr.text))
-        print(f"- {path}: HTTP {rr.status_code}, {len(rr.text)} bytes, {len(links)} event links, type={rr.headers.get('content-type')}")
-        if "tribe" in path and rr.ok:
-            print("  ", rr.text[:300])
+    section("Wavelength: event page")
+    h = S.get(f"{W}/event/animatist-cute-stacks-wavelength/", timeout=30).text
+    print("generator:", re.findall(r'<meta name="generator" content="([^"]+)"', h))
+    t = text_of(h)
+    i = t.lower().find("animatist")
+    print("page text near title:", t[max(0, i - 200):i + 900])
+    print("script srcs:", sorted(set(re.findall(r'<script[^>]+src="([^"]+)"', h)))[:15])
+    print("inline script hints:", [m for m in ("tribe", "mec-", "eventon", "wp-event", "sugar_calendar", "fullcalendar", "eventbrite") if m in h.lower()])
+    print("wp-json links:", re.findall(r'href="([^"]*wp-json[^"]*)"', h)[:5])
+    print("outbound ticket links:", [u for u in re.findall(r'href="(https?://[^"]+)"', h) if W not in u and any(k in u for k in ("ticket", "eventbrite", "showpass", "dice", "universe", "tix"))][:5])
+    section("Wavelength: events page")
+    h = S.get(f"{W}/events/", timeout=30).text
+    print("script srcs:", sorted(set(re.findall(r'<script[^>]+src="([^"]+)"', h)))[:15])
+    print("all internal hrefs (first 40):", sorted(set(re.findall(r'href="(https://www\.wavelengthmusic\.ca[^"#]*)"', h)))[:40])
+    print("text sample:", text_of(h)[:700])
+    section("Wavelength: WordPress REST")
+    r = S.get(f"{W}/wp-json/", timeout=30)
+    print("root:", r.status_code, r.headers.get("content-type"))
+    if r.ok:
+        try:
+            j = r.json()
+            print("namespaces:", j.get("namespaces"))
+            print("routes with event:", [k for k in j.get("routes", {}) if "event" in k.lower()][:15])
+        except ValueError:
+            print(r.text[:200])
+    for p in ["/wp-json/wp/v2/types", "/wp-json/wp/v2/event?per_page=3", "/wp-json/wp/v2/events?per_page=3"]:
+        r = S.get(W + p, timeout=30)
+        print(p, r.status_code, r.text[:350].replace("\n", " "))
 
 
 def bandcamp():
-    section("Bandcamp")
-    r = S.get("https://bandcamp.com/robots.txt", timeout=30)
-    print("- robots.txt:", r.status_code, r.text[:400].replace("\n", " | "))
-    r = S.get("https://animatist.bandcamp.com/track/space-cadet", timeout=30)
-    t = r.text
-    print(f"- track page HTTP {r.status_code}, {len(t)} bytes")
-    for needle in ["supported by", "also bought", "you may also like", "collected by", "data-tralbum", "recommended-album"]:
-        print(f"  {needle!r}: {len(re.findall(needle, t, re.I))}")
-    m = re.search(r'supported by.{0,300}', t, re.I | re.S)
-    print("  supporters snippet:", re.sub(r"<[^>]+>", " ", m.group(0))[:200] if m else None)
-    print("  recs (hrefs in 'recommended' blocks):", re.findall(r'recommended[^"]*"[^>]*href="([^"]+)"', t)[:5])
-    section("Bandcamp Subsonic (unauthenticated ping only)")
-    for path in ["/rest/ping.view?v=1.16.1&c=probe&f=json", "/rest/ping?v=1.16.1&c=probe&f=json"]:
-        rr = S.get("https://bandcamp.com/api/subsonic" + path, timeout=30)
-        print(f"- {path}: HTTP {rr.status_code} {rr.headers.get('content-type')} {rr.text[:300]!r}")
+    section("Bandcamp: recommendations on a track page")
+    h = S.get("https://animatist.bandcamp.com/track/space-cadet", timeout=30).text
+    i = h.find("recommended-album")
+    block = h[i - 200:i + 6000]
+    anchors = re.findall(r'<a[^>]+class="[^"]*recommended-album[^"]*"[^>]*href="([^"]+)"[^>]*>(.*?)</a>', block, re.S)
+    print("anchors via class-first:", len(anchors))
+    for m in re.finditer(r'recommended-album', h):
+        seg = h[m.start() - 150:m.start() + 450]
+        print("  ...", re.sub(r"\s+", " ", seg)[:420])
+        break
+    names = re.findall(r'class="[^"]*(?:recommended-album-title|recommended-album-artist|recommended-album-info)[^"]*"[^>]*>(.*?)<', h, re.S)
+    print("titles/artists:", [re.sub(r"\s+", " ", n).strip() for n in names][:20])
+    print("data-recommended / tralbum json keys:", re.findall(r'data-(?:recommended|tralbum|embed)[a-z-]*', h)[:6])
+    m = re.search(r'&quot;(?:supporters|thumbs|shown_thumbs)&quot;', h)
+    print("supporter JSON present:", bool(m), "| 'more_thumbs_count' =", re.findall(r'&quot;more_thumbs_count&quot;:(\d+)', h)[:2])
+    print("supporter fan links:", re.findall(r'href="(https://bandcamp\.com/[^"?]+)"[^>]*class="[^"]*fan', h)[:5], re.findall(r'class="[^"]*fan[^"]*"[^>]*href="(https://bandcamp\.com/[^"?]+)"', h)[:5])
+    section("Bandcamp Subsonic: what does it ask for? (no credentials sent)")
+    base = "https://bandcamp.com/api/subsonic/rest"
+    for ep in ["getOpenSubsonicExtensions", "getLicense", "getArtists", "getStarred2", "getAlbumList2&type=newest", "search3&query=animatist"]:
+        r = S.get(f"{base}/{ep.split('&')[0]}?v=1.16.1&c=probe&f=json" + ("&" + ep.split("&", 1)[1] if "&" in ep else ""), timeout=30)
+        print(f"- {ep}: HTTP {r.status_code} {r.text[:350]!r}")
 
 
-for fn in (lastfm, listenbrainz, ticketmaster, wavelength, bandcamp):
+def listenbrainz():
+    section("ListenBrainz on a bigger band (retrying MusicBrainz)")
+    algo = "session_based_days_9000_session_300_contribution_5_threshold_15_limit_50_skip_30"
+    for name in ["Angine de Poitrine", "Horse Lords"]:
+        arts = []
+        for _ in range(4):
+            time.sleep(2)
+            r = S.get("https://musicbrainz.org/ws/2/artist", params={"query": f'artist:"{name}"', "limit": 3, "fmt": "json"}, timeout=30)
+            if r.ok:
+                arts = r.json().get("artists", [])
+                break
+            print(f"  MB {name}: HTTP {r.status_code}, retrying")
+        if not arts:
+            print(f"- {name}: no MusicBrainz match")
+            continue
+        a = arts[0]
+        print(f"- {name}: MB {a['name']} {a['id']} score={a.get('score')}")
+        r = S.get("https://labs.api.listenbrainz.org/similar-artists/json", params={"artist_mbids": a["id"], "algorithm": algo}, timeout=60)
+        rows = r.json() if r.ok else []
+        rows = rows if isinstance(rows, list) else rows.get("data", [])
+        print(f"  ListenBrainz HTTP {r.status_code}, {len(rows)} rows:", [(x.get("name"), x.get("score")) for x in rows[:12]])
+        print("  Animatist among them:", any("animatist" in (x.get("name") or "").lower() for x in rows))
+
+
+for fn in (wavelength, bandcamp, listenbrainz):
     safe(fn)
