@@ -1,0 +1,23 @@
+name: Discovery probe
+
+# One-off diagnostics: why a small Toronto show wasn't in the digest. Commits nothing.
+# Runs when its script changes on the dev branches.
+on:
+  push:
+    branches: [claude/festive-lovelace-v1fooq, claude/music-venue-alerts-ayb8hs]
+    paths: ["scripts/discovery_probe.py", ".github/workflows/discovery-probe.yml"]
+
+jobs:
+  probe:
+    runs-on: ubuntu-latest
+    timeout-minutes: 8
+    steps:
+      - uses: actions/checkout@v5
+      - uses: actions/setup-python@v6
+        with:
+          python-version: "3.12"
+      - run: pip install -r requirements.txt
+      - env:
+          LASTFM_API_KEY: ${{ secrets.LASTFM_API_KEY }}
+          TICKETMASTER_API_KEY: ${{ secrets.TICKETMASTER_API_KEY }}
+        run: PYTHONPATH=. python -u scripts/discovery_probe.py
