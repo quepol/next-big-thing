@@ -10,14 +10,21 @@ on:
 jobs:
   probe:
     runs-on: ubuntu-latest
-    timeout-minutes: 8
+    timeout-minutes: 30
     steps:
       - uses: actions/checkout@v5
       - uses: actions/setup-python@v6
         with:
           python-version: "3.12"
       - run: pip install -r requirements.txt
+      # Same cache the daily run uses (restored from main), so the taste graph is mostly cached.
+      - uses: actions/cache/restore@v5
+        with:
+          path: data/cache
+          key: api-cache-probe
+          restore-keys: api-cache-
       - env:
+          SETLISTFM_API_KEY: ${{ secrets.SETLISTFM_API_KEY }}
           LASTFM_API_KEY: ${{ secrets.LASTFM_API_KEY }}
           TICKETMASTER_API_KEY: ${{ secrets.TICKETMASTER_API_KEY }}
         run: PYTHONPATH=. python -u scripts/discovery_probe.py

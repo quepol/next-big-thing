@@ -1,112 +1,145 @@
-"""One-off, round 2: how to read Wavelength's listings, Bandcamp's recommendations, what Subsonic wants.
+"""Dry run: score Wavelength's upcoming shows with the real taste model, without touching the picks.
 
-Run by .github/workflows/discovery-probe.yml; commits nothing. Unauthenticated requests only.
+Reads Wavelength's public WordPress API and event pages, builds the same Taste the daily run
+builds (committed history, cached Last.fm answers, setlist.fm attended), and prints every act
+with its affinity, Last.fm footprint, tags and tier. Commits nothing. Run by
+.github/workflows/discovery-probe.yml.
 """
 
+import html
+import json
 import re
 import time
+from datetime import date, datetime
 
 import requests
 
+from nbt import exclusions
+from nbt import history as hist
+from nbt.config import CONFIG
+from nbt.lastfm import LastFM
+from nbt.models import Event, Venue, normalize_name
+from nbt.pipeline import DIGEST_PATH, sf_rooms
+from nbt.scoring import score_events
+from nbt.sources.setlistfm import SetlistFM
+from nbt.taste import GENERIC_TAGS, NOISE_TAGS, Taste
+
+W = "https://www.wavelengthmusic.ca"
 S = requests.Session()
 S.headers["User-Agent"] = "next-big-thing/0.1 (https://github.com/quepol/next-big-thing)"
-W = "https://www.wavelengthmusic.ca"
+# Assumption, from the user's ChatGPT note ("a 350-person room"); not verified.
+CAPACITY_GUESS = {"st. anne": 350}
+DATE_RE = re.compile(r"([A-Z][a-z]+ \d{1,2}, \d{4}) @ (\d{1,2}:\d{2} [ap]m)\s+(.{0,90})")
 
 
-def section(t):
-    print(f"\n===== {t} =====", flush=True)
+def text_of(h):
+    h = re.sub(r"<(script|style)[^>]*>.*?</\1>", " ", h, flags=re.S)
+    return re.sub(r"\s+", " ", html.unescape(re.sub(r"<[^>]+>", " ", h))).strip()
 
 
-def safe(fn):
-    try:
-        fn()
-    except Exception as e:
-        print("  ERROR", type(e).__name__, e)
+def acts_from_title(title):
+    t = re.sub(r"[:\-–]\s*Wavelength.*$", "", html.unescape(title), flags=re.I).strip()
+    t = re.sub(r"^Wavelength Presents:?\s*", "", t, flags=re.I)
+    return [a.strip() for a in re.split(r"\s+\+\s+|\s+/\s+", t) if a.strip()]
 
 
-def text_of(html):
-    html = re.sub(r"<(script|style)[^>]*>.*?</\1>", " ", html, flags=re.S)
-    return re.sub(r"\s+", " ", re.sub(r"<[^>]+>", " ", html)).strip()
-
-
-def wavelength():
-    section("Wavelength: event page")
-    h = S.get(f"{W}/event/animatist-cute-stacks-wavelength/", timeout=30).text
-    print("generator:", re.findall(r'<meta name="generator" content="([^"]+)"', h))
-    t = text_of(h)
-    i = t.lower().find("animatist")
-    print("page text near title:", t[max(0, i - 200):i + 900])
-    print("script srcs:", sorted(set(re.findall(r'<script[^>]+src="([^"]+)"', h)))[:15])
-    print("inline script hints:", [m for m in ("tribe", "mec-", "eventon", "wp-event", "sugar_calendar", "fullcalendar", "eventbrite") if m in h.lower()])
-    print("wp-json links:", re.findall(r'href="([^"]*wp-json[^"]*)"', h)[:5])
-    print("outbound ticket links:", [u for u in re.findall(r'href="(https?://[^"]+)"', h) if W not in u and any(k in u for k in ("ticket", "eventbrite", "showpass", "dice", "universe", "tix"))][:5])
-    section("Wavelength: events page")
-    h = S.get(f"{W}/events/", timeout=30).text
-    print("script srcs:", sorted(set(re.findall(r'<script[^>]+src="([^"]+)"', h)))[:15])
-    print("all internal hrefs (first 40):", sorted(set(re.findall(r'href="(https://www\.wavelengthmusic\.ca[^"#]*)"', h)))[:40])
-    print("text sample:", text_of(h)[:700])
-    section("Wavelength: WordPress REST")
-    r = S.get(f"{W}/wp-json/", timeout=30)
-    print("root:", r.status_code, r.headers.get("content-type"))
-    if r.ok:
-        try:
-            j = r.json()
-            print("namespaces:", j.get("namespaces"))
-            print("routes with event:", [k for k in j.get("routes", {}) if "event" in k.lower()][:15])
-        except ValueError:
-            print(r.text[:200])
-    for p in ["/wp-json/wp/v2/types", "/wp-json/wp/v2/event?per_page=3", "/wp-json/wp/v2/events?per_page=3"]:
-        r = S.get(W + p, timeout=30)
-        print(p, r.status_code, r.text[:350].replace("\n", " "))
-
-
-def bandcamp():
-    section("Bandcamp: recommendations on a track page")
-    h = S.get("https://animatist.bandcamp.com/track/space-cadet", timeout=30).text
-    i = h.find("recommended-album")
-    block = h[i - 200:i + 6000]
-    anchors = re.findall(r'<a[^>]+class="[^"]*recommended-album[^"]*"[^>]*href="([^"]+)"[^>]*>(.*?)</a>', block, re.S)
-    print("anchors via class-first:", len(anchors))
-    for m in re.finditer(r'recommended-album', h):
-        seg = h[m.start() - 150:m.start() + 450]
-        print("  ...", re.sub(r"\s+", " ", seg)[:420])
-        break
-    names = re.findall(r'class="[^"]*(?:recommended-album-title|recommended-album-artist|recommended-album-info)[^"]*"[^>]*>(.*?)<', h, re.S)
-    print("titles/artists:", [re.sub(r"\s+", " ", n).strip() for n in names][:20])
-    print("data-recommended / tralbum json keys:", re.findall(r'data-(?:recommended|tralbum|embed)[a-z-]*', h)[:6])
-    m = re.search(r'&quot;(?:supporters|thumbs|shown_thumbs)&quot;', h)
-    print("supporter JSON present:", bool(m), "| 'more_thumbs_count' =", re.findall(r'&quot;more_thumbs_count&quot;:(\d+)', h)[:2])
-    print("supporter fan links:", re.findall(r'href="(https://bandcamp\.com/[^"?]+)"[^>]*class="[^"]*fan', h)[:5], re.findall(r'class="[^"]*fan[^"]*"[^>]*href="(https://bandcamp\.com/[^"?]+)"', h)[:5])
-    section("Bandcamp Subsonic: what does it ask for? (no credentials sent)")
-    base = "https://bandcamp.com/api/subsonic/rest"
-    for ep in ["getOpenSubsonicExtensions", "getLicense", "getArtists", "getStarred2", "getAlbumList2&type=newest", "search3&query=animatist"]:
-        r = S.get(f"{base}/{ep.split('&')[0]}?v=1.16.1&c=probe&f=json" + ("&" + ep.split("&", 1)[1] if "&" in ep else ""), timeout=30)
-        print(f"- {ep}: HTTP {r.status_code} {r.text[:350]!r}")
-
-
-def listenbrainz():
-    section("ListenBrainz on a bigger band (retrying MusicBrainz)")
-    algo = "session_based_days_9000_session_300_contribution_5_threshold_15_limit_50_skip_30"
-    for name in ["Angine de Poitrine", "Horse Lords"]:
-        arts = []
-        for _ in range(4):
-            time.sleep(2)
-            r = S.get("https://musicbrainz.org/ws/2/artist", params={"query": f'artist:"{name}"', "limit": 3, "fmt": "json"}, timeout=30)
-            if r.ok:
-                arts = r.json().get("artists", [])
-                break
-            print(f"  MB {name}: HTTP {r.status_code}, retrying")
-        if not arts:
-            print(f"- {name}: no MusicBrainz match")
+def wavelength_events(today):
+    r = S.get(f"{W}/wp-json/wp/v2/event", params={"per_page": 100, "orderby": "date", "order": "desc",
+                                                   "_fields": "id,link,title,date"}, timeout=30)
+    items = r.json()
+    print(f"Wavelength REST: {len(items)} event posts (newest published first)")
+    out, skipped_past = [], 0
+    for it in items:
+        time.sleep(0.4)
+        h = S.get(it["link"], timeout=30).text
+        m = DATE_RE.search(text_of(h))
+        if not m:
+            print("  no date found:", it["link"])
             continue
-        a = arts[0]
-        print(f"- {name}: MB {a['name']} {a['id']} score={a.get('score')}")
-        r = S.get("https://labs.api.listenbrainz.org/similar-artists/json", params={"artist_mbids": a["id"], "algorithm": algo}, timeout=60)
-        rows = r.json() if r.ok else []
-        rows = rows if isinstance(rows, list) else rows.get("data", [])
-        print(f"  ListenBrainz HTTP {r.status_code}, {len(rows)} rows:", [(x.get("name"), x.get("score")) for x in rows[:12]])
-        print("  Animatist among them:", any("animatist" in (x.get("name") or "").lower() for x in rows))
+        d = datetime.strptime(f"{m.group(1)} {m.group(2)}", "%B %d, %Y %I:%M %p")
+        if d.date() < today:
+            skipped_past += 1
+            continue
+        vm = re.match(r"^(.*?)\s+\d{2,}\s", m.group(3) + " ")
+        venue = (vm.group(1) if vm else m.group(3)).strip()
+        out.append({"id": it["id"], "title": html.unescape(it["title"]["rendered"]), "url": it["link"],
+                    "starts_at": d.isoformat(timespec="minutes"), "venue": venue, "raw": m.group(3),
+                    "acts": acts_from_title(it["title"]["rendered"]), "text": text_of(h)})
+    print(f"  upcoming: {len(out)}; already past: {skipped_past}")
+    return sorted(out, key=lambda e: e["starts_at"])
 
 
-for fn in (wavelength, bandcamp, listenbrainz):
-    safe(fn)
+def main():
+    today = date.today()
+    wl = wavelength_events(today)
+    print("\n===== Upcoming Wavelength shows (parsed) =====")
+    for e in wl:
+        print(f"- {e['starts_at']} | {e['venue']!r} | {e['title']} -> {e['acts']}")
+        print(f"    raw after date: {e['raw']!r}")
+
+    lastfm = LastFM()
+    history = hist.load()
+    excluded, _ = exclusions.effective(history, lastfm, CONFIG.known_min_days)
+    loves = exclusions.load_loves()
+    attended, seen, venues = {}, {}, set()
+    if CONFIG.setlistfm_api_key:
+        slm = SetlistFM()
+        known = hist.known(history, excluded=excluded)
+        attended = {k: v for k, v in slm.attended_artists().items() if k in known or k in loves}
+        seen, venues = slm.attended_seen(), slm.attended_venue_names()
+    print("\nbuilding taste graph (cached Last.fm answers where the cache restored)", flush=True)
+    taste = Taste(history, lastfm, excluded=excluded, attended=attended, loves=loves, attended_seen=seen)
+
+    events = []
+    for e in wl:
+        cap = next((c for k, c in CAPACITY_GUESS.items() if k in e["venue"].lower()), None)
+        events.append(Event(id=f"wl-{e['id']}", starts_at=e["starts_at"], venue=Venue(e["venue"], "Toronto", capacity=cap),
+                            lineup=e["acts"], url=e["url"], source="wavelength", region="Toronto"))
+    picks = score_events(events, history, set(), affinity=taste.affinity, artist_info=lastfm.artist_info,
+                         velocity=lambda k, l: None, regions={"Toronto": "all"}, is_noise=taste.is_noise,
+                         excluded=excluded, attended_venues=venues or None, sf_rooms=sf_rooms())
+    tier_of = {(p.tier, normalize_name(p.artist)): p for p in picks}
+
+    try:
+        digest = json.loads(DIGEST_PATH.read_text())
+        in_digest = {normalize_name(a["artist"]) for ev in digest["calendar"] for a in ev["acts"]}
+    except (OSError, ValueError, KeyError):
+        in_digest = set()
+
+    print("\n===== Every act, scored =====")
+    rows = []
+    for ev in events:
+        for name in ev.lineup:
+            key = normalize_name(name)
+            row = history["artists"].get(key)
+            days = row["days"] if row else 0
+            if key in excluded:
+                rows.append((ev, name, "EXCLUDED", 0, None, [], [], days)); continue
+            noise = taste.is_noise(name)
+            aff, why = taste.affinity(name)
+            info = lastfm.artist_info(name)
+            tags = [t for t in lastfm.top_tags(name) if t not in NOISE_TAGS and t not in GENERIC_TAGS][:6]
+            tier = next((t for t in ("know", "next_big_thing", "would_like") if (t, key) in tier_of), "-")
+            rows.append((ev, name, tier + (" (noise)" if noise else ""), aff, info["listeners"] if info else None, why, tags, days))
+    for ev, name, tier, aff, listeners, why, tags, days in rows:
+        shared = [t for t in tags if taste.tag_profile.get(t)]
+        print(f"{ev.starts_at[:10]} {ev.venue.name[:22]:22} | {name[:30]:30} | tier={tier:22} aff={aff:.2f} "
+              f"listeners={listeners if listeners is not None else 'none'} days={days} "
+              f"inTM-digest={normalize_name(name) in in_digest}")
+        print(f"      why={why} tags={tags} in-your-profile={shared}")
+
+    print("\n===== Summary =====")
+    acts = [r for r in rows if r[2] != "EXCLUDED"]
+    count = lambda pred: sum(1 for r in acts if pred(r))
+    print(f"shows: {len(events)}; acts: {len(rows)}")
+    print("know:", count(lambda r: r[2].startswith("know")), "| next_big_thing:", count(lambda r: r[2].startswith("next_big_thing")),
+          "| would_like:", count(lambda r: r[2].startswith("would_like")))
+    print("acts with affinity >0 but no tier:", [(r[1], round(r[3], 2), r[4]) for r in acts if r[3] > 0 and r[2].startswith("-")])
+    print("acts with no Last.fm page:", [r[1] for r in acts if r[4] is None])
+    print("acts already visible via Ticketmaster digest:", [r[1] for r in acts if normalize_name(r[1]) in in_digest])
+    print("picks:")
+    for p in picks:
+        print(f"  {p.tier:15} {p.score:.2f} {p.artist} @ {p.event.starts_at[:10]} — {'; '.join(p.reasons)}")
+
+
+main()
