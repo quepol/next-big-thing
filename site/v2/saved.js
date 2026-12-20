@@ -62,6 +62,35 @@ const shortlist = (() => {
     return [...dates.values()].sort((a,b) => a.starts_at.localeCompare(b.starts_at));
   }
 
+  // Remember event IDs locally. A newly followed artist's existing dates
+  // should not appear to be new announcements.
+  const seenKey = "nbt.v2.following.seen";
+  const highlighted = new Set();
+  function updateNotice(tier) {
+    const dates = matches();
+    const today = localDay();
+    const previous = store.get(seenKey, null);
+    const seen = Object.fromEntries(Object.entries(previous || {}).filter(([, day]) => day >= today));
+    if (tier !== "following") highlighted.clear();
+    const fresh = previous ? dates.filter(ev => !seen[ev.id]) : [];
+    const reading = tier === "following" && !document.hidden;
+    if (reading) fresh.forEach(ev => highlighted.add(ev.id));
+    const unread = new Set(reading ? [] : fresh.map(ev => ev.id));
+    // Wait for the profile before marking non-matches seen. Otherwise a
+    // first render with stale follows can swallow a notification.
+    if (Yours.status !== "local" && digest.calendar?.length) {
+      for (const row of digest.calendar) {
+        const day = row.starts_at.slice(0, 10);
+        if (day >= today && !unread.has(row.id)) seen[row.id] = day;
+      }
+      store.set(seenKey, seen);
+    }
+    const tab = document.querySelector('#tabs [data-tier="saved"]');
+    tab.querySelector(".show-new")?.remove();
+    if (unread.size) tab.append(el("span", "show-new", "New shows from artists you follow"));
+    return { dates, unread };
+  }
+
   function showDates(list, shows, heading) {
     if (heading) {
       const title = el("h2", "week-title", heading);
@@ -73,6 +102,9 @@ const shortlist = (() => {
       card.classList.add("shortlist");
       fillDate(card, ev.starts_at);
       card.querySelector(".head").replaceChildren(el("h2", "artist", ev.artist));
+      if (currentTab() === "following" && highlighted.has(ev.id)) {
+        card.querySelector(".head").append(el("span", "show-new", "New"));
+      }
       card.querySelector(".where").textContent = [venueName(ev.venue.name), ev.venue.city].filter(Boolean).join(" · ");
       const others = ev.lineup.filter(a => !(ev.artists || [ev.artist]).includes(a));
       if (others.length) card.querySelector(".why").append(el("li", "", "Also on the bill · " + others.join(", ")));
@@ -105,11 +137,11 @@ const shortlist = (() => {
     list.append(manage);
   }
 
-  function render(list, tier) {
-    const dates = matches();
+  function render(list, tier, { dates, unread }) {
     const button = document.querySelector('#your-filters [data-tier="following"]');
     button.textContent = "Following";
-    if (dates.length) {
+    if (unread.size) button.append(el("span", "show-new", "· " + unread.size + " new"));
+    else if (dates.length) {
       const count = el("span", "date-count", dates.length);
       count.setAttribute("aria-label", dates.length + " upcoming Toronto shows");
       button.append(count);
@@ -156,5 +188,8 @@ const shortlist = (() => {
     if (status) status.textContent = ({ synced: "Synced", saving: "Saving…", error: "Sync failed", badkey: "Check your GitHub key" })[Yours.status] || "";
   }
   Yours.onChange(updateStatus);
-  return { attach, render, matches, showDates };
+  document.addEventListener("visibilitychange", () => {
+    if (!document.hidden && digest && currentTab() === "following") select("following");
+  });
+  return { attach, render, matches, showDates, updateNotice };
 })();

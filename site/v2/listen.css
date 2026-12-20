@@ -42,3 +42,17 @@
 .quiet-artists li + li { border-top: 1px solid var(--line); }
 .manage-follows { font-size: 14px; color: var(--ticket-text); padding: 8px 0; }
 .date-count { background: var(--accent-soft); color: var(--text); border-radius: 10px; margin-left: 5px; padding: 1px 6px; font-size: 12px; }
+#tabs .show-new {
+  display: inline-block;
+  width: 7px;
+  height: 7px;
+  margin-left: 4px;
+  vertical-align: super;
+  overflow: hidden;
+  font-size: 0;
+  border-radius: 50%;
+  background: var(--accent-fill);
+}
+#your-filters .show-new { margin-left: 4px; color: var(--ticket-text); }
+.shortlist .head { flex-direction: row; align-items: center; }
+.shortlist .show-new { margin-left: auto; color: var(--ticket-text); font-size: 12px; font-weight: 600; }

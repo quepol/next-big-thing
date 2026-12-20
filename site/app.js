@@ -196,7 +196,8 @@ function select(tier) {
   document.getElementById("toolbar").hidden = personal;
   document.getElementById("roombar").hidden = tier !== "rooms";
   document.getElementById("follow").hidden = true;
-  if (personal) return shortlist.render(list, tier);
+  const notice = isV2 && shortlist.updateNotice(tier);
+  if (personal) return shortlist.render(list, tier, notice);
   const discovering = tier === "discover";
   if (nbtOption) nbtOption.hidden = nbtOption.disabled = !discovering;
   const defaultSort = discovering ? "nbt" : showing && tier !== "rooms" ? "date" : "score";
@@ -271,6 +272,7 @@ const visible = (p) => voteOf(p) !== "hide" || justHidden.has(keyOf(p.artist));
 
 function setVote(p, v) {
   Yours.setBand(p.artist, v, p.tier === "rooms" ? undefined : p.tier);
+  if (isV2) shortlist.updateNotice(currentTab());
   if (voteOf(p) === "hide") justHidden.add(keyOf(p.artist));
 }
 
