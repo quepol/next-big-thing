@@ -67,18 +67,7 @@
   border: 1px solid var(--line);
   border-radius: 8px;
 }
-.history-search::-webkit-search-cancel-button { display: none; }
-.history-clear {
-  position: absolute;
-  inset: 0 0 0 auto;
-  width: 44px;
-  border: none;
-  background: transparent;
-  color: var(--muted);
-  font-size: 24px;
-  cursor: pointer;
-}
-.history-clear:hover, #your-filters a:hover { color: var(--text); }
+#your-filters a:hover { color: var(--text); }
 .history-search::placeholder { color: var(--muted); }
 .history-results { display: grid; gap: 10px; }
 .history-results .body { align-self: center; }

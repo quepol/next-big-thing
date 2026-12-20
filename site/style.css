@@ -406,7 +406,21 @@ svg.mini circle { fill: var(--accent-fill); }
 .seg.rp-filters button[aria-checked="true"] { border-color: var(--accent-fill); }
 .bandcard .foot { margin-top: 12px; }
 /* Explore: header search, tabs and the band sheet */
-.lookupwrap { margin: 8px 0 12px; }
+.lookupwrap { position: relative; margin: 8px 0 12px; }
+.lookupwrap .lookup { padding-right: 44px; }
+.lookup:placeholder-shown + .history-clear { display: none; }
+input[type="search"]::-webkit-search-cancel-button { display: none; }
+.history-clear {
+  position: absolute;
+  inset: 0 0 0 auto;
+  width: 44px;
+  border: none;
+  background: transparent;
+  color: var(--muted);
+  font-size: 24px;
+  cursor: pointer;
+}
+.history-clear:hover { color: var(--text); }
 .explore .lookup { max-width: none; }
 #tab-rooms .rsec:first-child, #tab-climb .rsec:first-child { margin-top: 12px; }
 body.sheet-open { overflow: hidden; }

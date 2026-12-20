@@ -269,6 +269,15 @@ const TABS_X = predictions.active ? ["predictions", "climb", "rivers", "bands", 
 const OLD_HASH = { rooms: "rivers" }; // Rooms moved to the picks page; its rivers stayed here
 
 function setupTabs() {
+  const lookup = document.getElementById("lookup");
+  const clear = document.getElementById("clear-lookup");
+  // Keep an exact artist match from opening its sheet on blur before the click.
+  clear.addEventListener("pointerdown", e => e.preventDefault());
+  clear.onclick = () => {
+    lookup.value = "";
+    lookup.dispatchEvent(new Event("input", { bubbles: true }));
+    lookup.focus();
+  };
   const fromHash = () => OLD_HASH[location.hash.slice(1)] || location.hash.slice(1);
   const initial = TABS_X.includes(fromHash()) ? fromHash() : TABS_X[0];
   document.getElementById("xtabs").addEventListener("click", (e) => {
@@ -424,7 +433,7 @@ function openSheet() {
 function closeSheet() {
   document.getElementById("sheet").hidden = true;
   document.body.classList.remove("sheet-open");
-  document.getElementById("lookup").value = "";
+  if (!predictions.active || state.tab === "bands") document.getElementById("lookup").value = "";
   state.selected = null;
   highlight(null);
 }
