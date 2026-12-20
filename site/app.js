@@ -99,11 +99,13 @@ async function getJSON(url, fallback) {
 
 async function load() {
   let demo = false;
-  const [real, research, caps] = await Promise.all([
+  const [real, research, caps, tracks] = await Promise.all([
     getJSON("data/digest.json", null),
     getJSON("data/venue_research.json", null),
     getJSON("data/toronto_capacity.json", {}),
+    isV2 ? getJSON("v2/tracks.json", {}) : null,
   ]);
+  if (isV2) listening.tracks = tracks;
   digest = real;
   if (!digest) {
     digest = await getJSON("data/demo.json", {});
@@ -345,6 +347,7 @@ function renderCard(p) {
   for (const t of info.other) why.append(el("li", null, t));
 
   fillFoot(node, p);
+  if (isV2 && currentTab() === "discover") listening.decorate(node, p);
   return node;
 }
 

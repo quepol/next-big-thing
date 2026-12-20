@@ -1,0 +1,15 @@
+.card.discovery { display: block; padding: 16px; }
+.discovery .artist { font-size: 24px; }
+.discovery .chips { margin: 10px 0; }
+.discovery .foot { border: 0; padding: 0; }
+.discovery .listen .txt { position: static; width: auto; height: auto; overflow: visible; }
+.discovery .listen { font-size: 13px; }
+.discovery .direct-only .listen a { color: var(--ticket-text); min-height: 42px; }
+.gig { display: grid; grid-template-columns: 46px minmax(0,1fr) auto; gap: 12px; align-items: center; border-top: 1px solid var(--line); margin-top: 14px; padding-top: 12px; font-size: 14px; }
+.gig .where { margin: 0; }
+@media (max-width: 480px) {
+  .discovery .head { align-items: flex-start; flex-direction: column; gap: 4px; }
+  .discovery .vote .txt { position: absolute; width: 1px; height: 1px; overflow: hidden; }
+}
+.sample { margin: 14px 0; display: grid; gap: 6px; font-size: 15px; }
+.sample iframe { border: 0; border-radius: 10px; width: 100%; height: 175px; }
