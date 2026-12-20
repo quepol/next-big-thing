@@ -137,6 +137,61 @@ const shortlist = (() => {
     list.append(manage);
   }
 
+  function renderHistory(list) {
+    const grouped = new Map();
+    for (const row of digest.attended_ledger || []) {
+      const [day, month, year] = row.date.split("-");
+      const date = [year, month, day].join("-");
+      const key = JSON.stringify([date, row.venue, row.city]);
+      if (!grouped.has(key)) grouped.set(key, { date, venue: row.venue, city: row.city, artists: new Map() });
+      grouped.get(key).artists.set(row.artist, row.listeners_now ?? -1);
+    }
+    const shows = [...grouped.values()].sort((a, b) => b.date.localeCompare(a.date));
+    // Estimate billing from current popularity. Stable sort keeps source order for ties and missing counts.
+    for (const show of shows) {
+      show.lineup = [...show.artists].sort((a, b) => b[1] - a[1]).map(([name]) => name).join(" · ");
+    }
+    if (!shows.length) return list.append(el("p", "empty", "No attended shows available from setlist.fm."));
+    const heading = el("h2", "week-title", "Seen live");
+    const count = el("span");
+    count.setAttribute("aria-live", "polite");
+    heading.append(count);
+    const search = el("input", "history-search");
+    search.type = "search";
+    search.placeholder = "Search artist, venue, city or year";
+    search.setAttribute("aria-label", search.placeholder);
+    const results = el("div", "history-results");
+    list.append(heading, search, results);
+    const normalize = value => value.normalize("NFD").replace(/\p{M}/gu, "").toLowerCase();
+    function filter() {
+      results.replaceChildren();
+      const query = normalize(search.value.trim());
+      let year, total = 0;
+      for (const show of shows) {
+        const artists = show.lineup;
+        const place = [show.venue, show.city].filter(Boolean).join(", ");
+        if (!normalize([artists, place, show.date].join(" ")).includes(query)) continue;
+        if (year !== show.date.slice(0, 4)) {
+          year = show.date.slice(0, 4);
+          results.append(el("h3", "week-title", year));
+        }
+        const card = el("article", "card");
+        const when = document.querySelector("#card").content.querySelector(".when").cloneNode(true);
+        fillDate(when, show.date + "T12:00:00");
+        when.querySelector(".rel").remove();
+        const body = el("div", "body");
+        body.append(el("h4", "artist", artists), el("p", "where", place));
+        card.append(when, body);
+        results.append(card);
+        total++;
+      }
+      count.textContent = total + (total === 1 ? " show" : " shows");
+      if (!total) results.append(el("p", "empty", "No matching shows."));
+    }
+    search.oninput = filter;
+    filter();
+  }
+
   function render(list, tier, { dates, unread }) {
     const button = document.querySelector('#your-filters [data-tier="following"]');
     button.textContent = "Following";
@@ -146,6 +201,7 @@ const shortlist = (() => {
       count.setAttribute("aria-label", dates.length + " upcoming Toronto shows");
       button.append(count);
     }
+    if (tier === "history") return renderHistory(list);
     if (tier === "following") return following(list, dates);
     const shows = upcoming(events());
     const top = el("div", "title-row");

@@ -56,3 +56,16 @@
 #your-filters .show-new { margin-left: 4px; color: var(--ticket-text); }
 .shortlist .head { flex-direction: row; align-items: center; }
 .shortlist .show-new { margin-left: auto; color: var(--ticket-text); font-size: 12px; font-weight: 600; }
+#your-filters { flex-wrap: wrap; }
+.history-search {
+  width: 100%;
+  font: inherit;
+  padding: 10px 12px;
+  background: var(--surface);
+  color: var(--text);
+  border: 1px solid var(--line);
+  border-radius: 8px;
+}
+.history-search::placeholder { color: var(--muted); }
+.history-results { display: grid; gap: 10px; }
+.history-results .body { align-self: center; }
