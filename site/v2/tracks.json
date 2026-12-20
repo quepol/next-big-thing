@@ -1,16 +1,4 @@
 {
-  "Jonathan Roy": {
-    "title": "Keeping Me Alive",
-    "url": "https://music.apple.com/ca/album/keeping-me-alive/1499391448?i=1499391449"
-  },
-  "Isabel van Gelder": {
-    "title": "Die for You",
-    "url": "https://music.apple.com/ca/album/die-for-you/1803623778?i=1803623779"
-  },
-  "Wes Parker": {
-    "title": "Salute (The Show)",
-    "url": "https://music.apple.com/ca/album/salute-the-show/6766502419?i=6766502420"
-  },
   "Death From Above 1979": {
     "title": "Escape From Steeltown",
     "url": "https://music.apple.com/ca/album/escape-from-steeltown/6805979953?i=6805979961"
@@ -18,5 +6,17 @@
   "Gracie Abrams": {
     "title": "Hit the Wall",
     "url": "https://music.apple.com/ca/album/hit-the-wall/6766750836?i=6766750846"
+  },
+  "Isabel van Gelder": {
+    "title": "Die for You",
+    "url": "https://music.apple.com/ca/album/die-for-you/1803623778?i=1803623779"
+  },
+  "Jonathan Roy": {
+    "title": "Keeping Me Alive",
+    "url": "https://music.apple.com/ca/album/keeping-me-alive/1499391448?i=1499391449"
+  },
+  "Wes Parker": {
+    "title": "Salute (The Show)",
+    "url": "https://music.apple.com/ca/album/salute-the-show/6766502419?i=6766502420"
   }
 }

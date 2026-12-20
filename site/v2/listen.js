@@ -1,4 +1,4 @@
-// Only the five prototype tracks have catalog metadata. All others keep direct links.
+// Matched Discover artists get Apple embeds. Others keep their direct links.
 const listening = {
   tracks: {},
   decorate(card, pick) {

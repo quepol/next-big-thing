@@ -38,3 +38,9 @@ Record taps, time and points of confusion. Prefer V2 if discovery gets faster wi
 Prototype under site/v2/ with the existing JSON and score conversion. Keep main serving V1 and collecting snapshots. Compare on phone and desktop in both themes before switching the homepage. Preserve old links and a route back to V1 during migration.
 
 Defer new feeds, ranking changes, momentum predictions, accounts and a separate deployment. Revisit them after the comparison so the effect of the interface is clear.
+
+## Discover playback
+
+After the daily digest, `python -m nbt.apple` searches Apple’s Canadian song catalog once per uncached Discover artist. It sends the artist name and fixed catalog parameters. It never sends listening history or scores. An exact name with a single artist ID among the first ten results qualifies. The first matching song with a preview and valid track link supplies the embed. Namesakes can still cause mistakes.
+
+Cache titles and links for 30 days and retry missing matches after seven days. On service errors keep previous links for current picks and retry on the next run. The published file `site/v2/tracks.json` contains only current matches. Apple hosts the media and receives browser requests as cards load. Existing listening links remain available on every card.
