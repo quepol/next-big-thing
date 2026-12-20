@@ -41,7 +41,7 @@
       <button class="roomchip" data-tier="saved">Saved</button>
       <button class="roomchip" data-tier="following">Following</button>
       <button class="roomchip" data-tier="history">History</button>
-      <a href="yours.html#saving" title="Settings" aria-label="Settings">
+      <a href="v2/#settings" title="Settings" aria-label="Settings">
         <svg aria-hidden="true" width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round">
           <path d="M10 2h4l.6 2.7 2 .9 2.4-1.4L21 7.7l-2 1.9v4.8l2 1.9-2 3.5-2.4-1.4-2 .9L14 22h-4l-.6-2.7-2-.9L5 19.8l-2-3.5 2-1.9V9.6L3 7.7l2-3.5 2.4 1.4 2-.9Z"/>
           <circle cx="12" cy="12" r="3.5"/>
@@ -78,6 +78,44 @@
   <main id="list" aria-live="polite"></main>
   <footer class="site-foot" data-page="v2"></footer>
 
+  <template id="settings-template">
+    <section class="preferences" aria-label="Settings">
+      <h2>Settings</h2>
+      <h3>Appearance</h3>
+      <div class="appearance"></div>
+      <h3>Preferences</h3>
+      <div class="settings-box">
+        <details data-group="follow"><summary>Followed artists <span></span></summary><ul class="ylist"></ul></details>
+        <details data-group="hide"><summary>Hidden artists <span></span></summary><ul class="ylist"></ul></details>
+        <details data-group="rooms"><summary>Followed rooms <span></span></summary><ul class="ylist"></ul></details>
+      </div>
+      <h3>Data &amp; sync</h3>
+      <div class="settings-box">
+        <div class="connection">
+          <p id="status" role="status"></p>
+          <p class="muted small">GitHub sync makes artist and room preferences public. New show indicators stay on this device.</p>
+      <details id="keybox" class="keybox">
+        <summary>GitHub key for this device</summary>
+        <ol class="muted small steps">
+          <li>On GitHub, open <a href="https://github.com/settings/personal-access-tokens/new" target="_blank" rel="noopener">a new fine-grained token</a>.</li>
+          <li>Repository access: <b>Only select repositories</b>, then <b>quepol/next-big-thing</b>.</li>
+          <li>Permissions: <b>Contents</b>, <b>Read and write</b>. Nothing else.</li>
+          <li>Expiration: up to a year. Generate, copy it, and paste it here.</li>
+        </ol>
+        <div class="keyrow">
+          <input id="key" type="password" autocomplete="off" placeholder="github_pat_…" aria-label="GitHub key">
+          <button type="button" id="savekey">Save key</button>
+        </div>
+        <p class="muted small">The key stays in this browser. You only need it to write to GitHub. <button type="button" id="forget" class="linkish">Remove the key from this device</button></p>
+      </details>
+        </div>
+        <div class="storage"></div>
+      </div>
+      <h3>About</h3>
+      <p class="muted small">Next Big Thing · V2<br><span class="updated"></span></p>
+      <p class="muted small">Ticketmaster · Last.fm · setlist.fm · Apple Music · MusicBrainz</p>
+    </section>
+  </template>
   <template id="card">
     <article class="card">
       <div class="when">
@@ -120,6 +158,7 @@
   <script src="rooms.js"></script>
   <script src="v2/listen.js"></script>
   <script src="v2/saved.js"></script>
+  <script src="v2/settings.js"></script>
   <script src="app.js"></script>
 </body>
 </html>

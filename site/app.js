@@ -7,7 +7,7 @@ const SHOW_KEY = "nbt.v2.shows.last";
 const TAB_KEY = isV2 ? "nbt.v2.tab" : "nbt.tab";
 const SORT_KEY = "nbt.sort";
 const TIERS = ["next_big_thing", "would_like", "know"];
-const TABS = isV2 ? ["discover", "saved", "following", "history", ...SHOW_TABS] : ["soon", ...TIERS, "rooms"];
+const TABS = isV2 ? ["discover", "saved", "following", "history", "settings", ...SHOW_TABS] : ["soon", ...TIERS, "rooms"];
 const FOLLOWED = "__followed"; // the default view: every room you follow
 const EVERY = "__every"; // every room with upcoming shows, from the dropdown
 const ROOM_LIMIT = 25; // shows on the Your rooms tab before "Show all"
@@ -171,7 +171,7 @@ function sortKey(tier) {
 }
 
 function select(tier) {
-  const personal = ["saved", "following", "history"].includes(tier);
+  const personal = ["saved", "following", "history", "settings"].includes(tier);
   const showing = isV2 && SHOW_TABS.includes(tier);
   if (isV2) {
     for (const link of document.querySelectorAll(".foot-pages [data-page]")) {
@@ -187,6 +187,9 @@ function select(tier) {
       };
     }
     yourFilters.hidden = !personal;
+    const gear = yourFilters.querySelector("a");
+    if (tier === "settings") gear.setAttribute("aria-current", "page");
+    else gear.removeAttribute("aria-current");
     for (const b of yourFilters.querySelectorAll("button")) {
       b.setAttribute("aria-pressed", b.dataset.tier === tier);
     }

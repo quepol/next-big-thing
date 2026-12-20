@@ -57,7 +57,17 @@
     sw.insertAdjacentHTML("beforeend",
       `<button type="button" role="radio" data-choice="${t}" aria-label="${LABELS[t]}" title="${LABELS[t]}"><svg viewBox="0 0 16 16" aria-hidden="true">${ICONS[t]}</svg></button>`);
   }
-  const buttons = [...sw.querySelectorAll("button")];
+  const switches = [sw];
+  const appearance = document.querySelector("#settings-template")?.content.querySelector(".appearance");
+  if (appearance) {
+    const full = sw.cloneNode(true);
+    for (const b of full.querySelectorAll("button")) {
+      b.append(b.dataset.choice === "auto" ? "System" : LABELS[b.dataset.choice]);
+    }
+    appearance.append(full);
+    switches.push(full);
+  }
+  const buttons = switches.flatMap(group => [...group.querySelectorAll("button")]);
   const read = () => { try { return JSON.parse(localStorage.getItem(THEME_KEY)) || "auto"; } catch { return "auto"; } };
   function apply(t) {
     if (t !== "light" && t !== "dark") t = "auto";
@@ -69,22 +79,26 @@
       b.tabIndex = on ? 0 : -1; // radiogroup: one tab stop, arrows move between options
     }
   }
-  function choose(t, focus) {
+  function choose(t) {
     try { localStorage.setItem(THEME_KEY, JSON.stringify(t)); } catch {}
     apply(t);
-    if (focus) buttons.find((b) => b.dataset.choice === t)?.focus();
   }
-  sw.addEventListener("click", (e) => {
-    const b = e.target.closest("button");
-    if (b) choose(b.dataset.choice);
-  });
-  sw.addEventListener("keydown", (e) => {
-    const step = { ArrowRight: 1, ArrowDown: 1, ArrowLeft: -1, ArrowUp: -1 }[e.key];
-    if (!step) return;
-    e.preventDefault();
-    const i = buttons.findIndex((b) => b.getAttribute("aria-checked") === "true");
-    choose(buttons[(i + step + buttons.length) % buttons.length].dataset.choice, true);
-  });
+  for (const group of switches) {
+    group.addEventListener("click", (e) => {
+      const b = e.target.closest("button");
+      if (b) choose(b.dataset.choice);
+    });
+    group.addEventListener("keydown", (e) => {
+      const step = { ArrowRight: 1, ArrowDown: 1, ArrowLeft: -1, ArrowUp: -1 }[e.key];
+      if (!step) return;
+      e.preventDefault();
+      const buttons = [...group.querySelectorAll("button")];
+      const i = buttons.findIndex((b) => b.getAttribute("aria-checked") === "true");
+      const next = buttons[(i + step + buttons.length) % buttons.length];
+      choose(next.dataset.choice);
+      next.focus();
+    });
+  }
   apply(read());
 
   row.append(loaded, " · ", btn, sw);

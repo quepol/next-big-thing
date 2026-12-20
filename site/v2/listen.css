@@ -91,3 +91,20 @@
 .extra-date { display: flex; flex-wrap: wrap; align-items: center; gap: 6px 12px; border-top: 1px solid var(--line); margin-top: 9px; padding-top: 10px; font-size: 14px; }
 .extra-date > div { flex: 1 1 150px; }
 .extra-date .vote { margin-left: auto; }
+#your-filters a[aria-current] { color: var(--ticket-text); }
+.preferences h2 { font-size: 22px; margin: 12px 0 0; }
+.preferences h3 { margin: 20px 0 9px; font-size: 16px; }
+.preferences .theme-switch button { width: auto; padding: 0 13px; height: 34px; gap: 6px; font: inherit; font-size: 14px; }
+.settings-box { border: 1px solid var(--line); border-radius: 10px; background: var(--surface); padding: 0 14px; font-size: 15px; }
+.settings-box > * + * { border-top: 1px solid var(--line); }
+.settings-box summary { cursor: pointer; padding: 14px 0; }
+.settings-box summary::marker { color: var(--muted); }
+.settings-box summary span { color: var(--muted); font-size: 14px; margin-left: 5px; }
+.settings-box .save-settings { padding: 0 0 2px; color: var(--text); }
+.settings-box .save-settings[open], .settings-box .keybox[open] { padding-bottom: 14px; }
+.settings-box .save-settings p { margin-top: 0; color: var(--muted); }
+.settings-box .save-settings a, .keybox a { color: var(--ticket-text); }
+.preferences #status { margin: 14px 0 4px; font-weight: 600; }
+.preferences .muted.small { line-height: 1.55; }
+.preferences .ylist li:last-child { border-bottom: none; }
+@media (max-width: 355px) { .preferences .theme-switch button { padding: 0 8px; } }

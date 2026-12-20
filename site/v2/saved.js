@@ -172,7 +172,11 @@ const shortlist = (() => {
       list.append(names);
     }
     const manage = el("a", "manage-follows", "Manage followed artists and rooms");
-    manage.href = "yours.html#following";
+    manage.href = "v2/#settings";
+    manage.onclick = e => {
+      e.preventDefault();
+      preferences.open('[data-group="follow"]');
+    };
     list.append(manage);
   }
 
@@ -251,6 +255,7 @@ const shortlist = (() => {
       count.setAttribute("aria-label", dates.length + " upcoming Toronto shows");
       button.append(count);
     }
+    if (tier === "settings") return preferences.render(list);
     if (tier === "history") return renderHistory(list);
     if (tier === "following") return following(list, dates);
     const shows = upcoming(events());
@@ -261,8 +266,20 @@ const shortlist = (() => {
     list.append(top);
     if (!shows.length) list.append(el("p", "empty", "Bookmark a show in Discover or Shows to find its ticket link here."));
     showDates(list, shows);
+    storageControls(list);
+  }
+
+  function keepLocal() {
+    if (syncing()) {
+      store.set(localKey, Yours.saved());
+      store.set(syncKey, false);
+    }
+  }
+
+  function storageControls(list) {
+    const shows = upcoming(events());
     const settings = el("details", "save-settings");
-    settings.append(el("summary", "", syncing() ? "Public GitHub sync" : "Saved on this device"));
+    settings.append(el("summary", "", syncing() ? "Saved shows · Public GitHub sync" : "Saved shows · This device"));
     settings.append(el("p", "", "Sync publishes saved show details in your public GitHub history. Turning it off keeps a local copy and leaves published entries online."));
     if (Yours.hasKey) {
       const toggle = el("button", "roomchip", syncing() ? "Use this device only" : "Publish and sync saved shows");
@@ -271,14 +288,18 @@ const shortlist = (() => {
         if (enable) {
           const entries = Object.fromEntries(shows.map(ev => [ev.id, ev]));
           if (shows.length) Yours.updateSaved(entries);
-        } else store.set(localKey, Yours.saved());
-        store.set(syncKey, enable);
-        select("saved");
+          store.set(syncKey, true);
+        } else keepLocal();
+        select(currentTab());
       };
       settings.append(toggle);
     } else {
       const setup = el("a", "", "Set up GitHub access");
-      setup.href = "yours.html#saving";
+      setup.href = "v2/#settings";
+      setup.onclick = e => {
+        e.preventDefault();
+        preferences.open("#keybox");
+      };
       settings.append(setup);
     }
     list.append(settings);
@@ -297,5 +318,5 @@ const shortlist = (() => {
   document.addEventListener("visibilitychange", () => {
     if (!document.hidden && digest && currentTab() === "following") select("following");
   });
-  return { attach, moreDates, render, matches, showDates, updateNotice };
+  return { storageControls, keepLocal, attach, moreDates, render, matches, showDates, updateNotice };
 })();
