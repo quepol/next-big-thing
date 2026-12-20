@@ -71,7 +71,7 @@ function parseReasons(reasons) {
     } else if ((m = r.match(/^played (.+) in SF$/))) {
       out.chips.push({ text: `Played ${m[1]} (SF)` });
     } else if ((m = r.match(/^\+(\d+) more dates? nearby$/))) {
-      out.chips.push({ text: `+${m[1]} more date${m[1] === "1" ? "" : "s"}` });
+      out.chips.push({ dates: true, text: `+${m[1]} more date${m[1] === "1" ? "" : "s"}` });
     } else if ((m = r.match(/^listeners growing ([+-][\d.]+%)\/week over (\d+) weeks$/))) {
       out.chips.push({ text: `Growing ${m[1]}/wk`, hot: true });
     } else {
@@ -174,6 +174,18 @@ function select(tier) {
   const personal = ["saved", "following", "history"].includes(tier);
   const showing = isV2 && SHOW_TABS.includes(tier);
   if (isV2) {
+    for (const link of document.querySelectorAll(".foot-pages [data-page]")) {
+      const page = link.dataset.page;
+      if (page === (personal ? "saved" : showing ? "shows" : tier)) link.setAttribute("aria-current", "page");
+      else link.removeAttribute("aria-current");
+      if (page === "shows" && showing) link.hash = tier;
+      if (page !== "explore") link.onclick = e => {
+        if (e.ctrlKey || e.metaKey || e.shiftKey || e.altKey) return;
+        e.preventDefault();
+        tabs.querySelector(`[data-tier="${page}"]`).click();
+        window.scrollTo(0, 0);
+      };
+    }
     yourFilters.hidden = !personal;
     for (const b of yourFilters.querySelectorAll("button")) {
       b.setAttribute("aria-pressed", b.dataset.tier === tier);
@@ -337,7 +349,11 @@ function renderCard(p) {
   if (p.soon || p.showTier) chips.append(el("li", "hot", TIER_NAMES[p.tier]));
   const listeners = p.listeners ?? info.listeners;
   if (listeners != null && p.tier !== "know") chips.append(el("li", null, `${fmtCompact(listeners)} listeners`));
-  for (const c of info.chips) chips.append(el("li", c.hot ? "hot" : null, c.text));
+  for (const c of info.chips) {
+    const chip = el("li", c.hot ? "hot" : null, c.text);
+    chips.append(chip);
+    if (isV2 && c.dates) shortlist.moreDates(node, p, chip);
+  }
 
   // Why: similarity (with weights), tags, bill sharing, anything unparsed
   const why = node.querySelector(".why");

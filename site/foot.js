@@ -20,9 +20,14 @@
   const nav = document.createElement("nav");
   nav.className = "foot-pages";
   nav.setAttribute("aria-label", "Pages");
-  for (const [key, href, label] of PAGES) {
+  const pages = here === "v2" ? [
+    ["discover", "v2/#discover", "Discover"], ["shows", "v2/#soon", "Shows"],
+    ["saved", "v2/#saved", "Yours"], ["explore", "explore.html", "Backstage"],
+  ] : PAGES;
+  for (const [key, href, label] of pages) {
     const a = document.createElement("a");
-    a.href = key === "yours" && foot.dataset.shortlist ? foot.dataset.shortlist : href;
+    a.href = href;
+    if (here === "v2") a.dataset.page = key;
     a.textContent = label;
     if (key === here) a.setAttribute("aria-current", "page");
     nav.append(a);

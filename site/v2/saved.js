@@ -46,6 +46,45 @@ const shortlist = (() => {
     node.querySelector(".vote").append(button);
   }
 
+  function moreDates(node, p, chip) {
+    const today = localDay();
+    const dates = (digest.calendar || []).filter(row =>
+      row.id !== p.event.id && row.starts_at.slice(0, 10) >= today &&
+      row.acts.some(act => Yours.keyOf(act.artist) === Yours.keyOf(p.artist)));
+    if (!dates.length) return;
+    const local = p.event.region !== "Toronto" && dates.some(row => row.region === "Toronto");
+    const panel = el("div", "extra-dates");
+    panel.hidden = !local;
+    const toggle = el("button", "date-toggle", local ? (dates.length === 1 ? "Toronto date" : "Toronto dates") : chip.textContent);
+    toggle.type = "button";
+    toggle.setAttribute("aria-expanded", !panel.hidden);
+    toggle.onclick = () => {
+      panel.hidden = !panel.hidden;
+      toggle.setAttribute("aria-expanded", !panel.hidden);
+    };
+    chip.className = "date-chip";
+    chip.replaceChildren(toggle);
+    for (const row of dates) {
+      const item = el("div", "extra-date");
+      const details = el("div");
+      const venue = venueName(row.venue.name);
+      const place = venue.includes(row.region) ? venue : venue + " · " + row.region;
+      details.append(el("strong", "", fmtDate(row.starts_at)),
+        el("div", "muted", place));
+      item.append(details);
+      if (/^https:\/\//i.test(row.url)) {
+        const tickets = node.querySelector(".tickets").cloneNode(true);
+        tickets.href = row.url;
+        tickets.setAttribute("aria-label", "Tickets · " + place + " · " + fmtDate(row.starts_at));
+        item.append(tickets);
+      }
+      item.append(el("span", "vote"));
+      attach(item, { ...row, lineup: row.acts.map(act => act.artist) }, p.artist);
+      panel.append(item);
+    }
+    node.querySelector(".foot").after(panel);
+  }
+
   function matches() {
     const followed = new Set(Yours.bands("follow").map(b => Yours.keyOf(b.artist)));
     const dates = new Map();
@@ -161,10 +200,21 @@ const shortlist = (() => {
     search.placeholder = "Search artist, venue, city or year";
     search.setAttribute("aria-label", search.placeholder);
     const results = el("div", "history-results");
-    list.append(heading, search, results);
+    const field = el("div", "history-field");
+    const clear = el("button", "history-clear", "×");
+    clear.type = "button";
+    clear.setAttribute("aria-label", "Clear search");
+    clear.onclick = () => {
+      search.value = "";
+      filter();
+      search.focus();
+    };
+    field.append(search, clear);
+    list.append(heading, field, results);
     const normalize = value => value.normalize("NFD").replace(/\p{M}/gu, "").toLowerCase();
     function filter() {
       results.replaceChildren();
+      clear.hidden = !search.value;
       const query = normalize(search.value.trim());
       let year, total = 0;
       for (const show of shows) {
@@ -247,5 +297,5 @@ const shortlist = (() => {
   document.addEventListener("visibilitychange", () => {
     if (!document.hidden && digest && currentTab() === "following") select("following");
   });
-  return { attach, render, matches, showDates, updateNotice };
+  return { attach, moreDates, render, matches, showDates, updateNotice };
 })();

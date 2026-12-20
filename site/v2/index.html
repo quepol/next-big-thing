@@ -24,7 +24,6 @@
   <header>
     <div class="title-row">
       <h1>Next Big Thing</h1>
-      <a href="explore.html" class="muted">Backstage</a>
     </div>
     <p id="meta" class="muted"></p>
   </header>
@@ -42,12 +41,17 @@
       <button class="roomchip" data-tier="saved">Saved</button>
       <button class="roomchip" data-tier="following">Following</button>
       <button class="roomchip" data-tier="history">History</button>
-      <a href="yours.html#saving">Settings</a>
+      <a href="yours.html#saving" title="Settings" aria-label="Settings">
+        <svg aria-hidden="true" width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round">
+          <path d="M10 2h4l.6 2.7 2 .9 2.4-1.4L21 7.7l-2 1.9v4.8l2 1.9-2 3.5-2.4-1.4-2 .9L14 22h-4l-.6-2.7-2-.9L5 19.8l-2-3.5 2-1.9V9.6L3 7.7l2-3.5 2.4 1.4 2-.9Z"/>
+          <circle cx="12" cy="12" r="3.5"/>
+        </svg>
+      </a>
     </div>
     <div id="show-filters" role="group" aria-label="Show filters" hidden>
       <button class="roomchip" data-tier="soon">Soon</button>
       <button class="roomchip" data-tier="discoveries">Discoveries</button>
-      <button class="roomchip" data-tier="know">Know</button>
+      <button class="roomchip" data-tier="know">Known</button>
       <button class="roomchip" data-tier="rooms">Rooms</button>
     </div>
   </div>
@@ -72,7 +76,7 @@
     </label>
   </div>
   <main id="list" aria-live="polite"></main>
-  <footer class="site-foot" data-page="picks" data-shortlist="v2/#saved"></footer>
+  <footer class="site-foot" data-page="v2"></footer>
 
   <template id="card">
     <article class="card">
