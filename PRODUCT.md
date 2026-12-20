@@ -9,8 +9,10 @@ On a phone, with half a minute to spare, can I find one act worth hearing? Start
 | Destination | Question | First release |
 | --- | --- | --- |
 | Discover | Who should I try? | Default to NBT first. Show Next big thing followed by You’d probably like in one labelled list. Keep the 1–10 score and named similarities visible. |
-| Shows | When can I go? | A sortable list of familiar bands including trips, with access to the full Toronto room calendar. |
+| Shows | When can I go? | Soon covers today and the next six calendar days. Discoveries combines both discovery tiers. Know includes trips for familiar bands. Rooms opens the venue calendar. Remember the last filter and each sort separately. Default to Soonest except in Rooms, which starts with Best match. |
 | Yours | What did I want to remember? | Followed artists and rooms, hidden acts and undo. Keep existing preferences across devices. |
+
+Soon lists personal picks first, then other shows at followed rooms. Sort each section separately. Keep scores visible, including 0.0, along with available similarity weights and reasons.
 
 Keep Follow independent of scoring. Respect hides everywhere. When there are no emerging picks, say so and show the broader matches without relabelling them.
 

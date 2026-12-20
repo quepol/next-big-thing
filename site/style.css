@@ -130,6 +130,11 @@ nav button[aria-selected="true"], #tabs button[aria-pressed="true"] { color: var
 #roombar { max-width: 760px; margin: 0 auto; padding: 14px 16px 0; }
 #roombar[hidden] { display: none; }
 #roombar .muted { margin: 0 0 10px; font-size: 13px; }
+#show-filters:not([hidden]) { display: flex; gap: 6px; max-width: 728px; margin: auto; padding: 12px 0 4px; }
+#show-filters button { min-height: 36px; }
+@media (max-width: 360px) {
+  #show-filters button { padding-inline: 6px; }
+}
 #roombar .roomchips { margin: 0; }
 main .muted.small { font-size: 13px; margin: 0; }
 .more { justify-self: center; background: none; border: 1px solid var(--line); border-radius: 999px; padding: 8px 16px; font: inherit; font-size: 14px; color: var(--accent); cursor: pointer; }
@@ -458,3 +463,6 @@ body.sheet-open { overflow: hidden; }
 .keyrow button { font: inherit; font-size: 14px; padding: 7px 12px; border: 1px solid var(--line); border-radius: 6px; background: var(--surface-2); color: var(--text); cursor: pointer; }
 
 .yours .ytab { margin-top: 12px; }
+
+.week-title { display: flex; align-items: baseline; gap: 8px; margin: 12px 0 0; font-size: 17px; letter-spacing: -.01em; }
+.week-title span { color: var(--muted); font-size: 14px; font-weight: 500; }

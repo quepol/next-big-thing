@@ -1,10 +1,12 @@
 const nbtOption = document.querySelector('#sort option[value="nbt"]');
-const discoveryView = !!nbtOption;
-const DISCOVER_SORT_KEY = "nbt.v2.discover.sort";
-const TAB_KEY = discoveryView ? "nbt.v2.tab" : "nbt.tab";
+const isV2 = !!nbtOption;
+const showFilters = document.getElementById("show-filters");
+const SHOW_TABS = ["soon", "discoveries", "know", "rooms"];
+const SHOW_KEY = "nbt.v2.shows.last";
+const TAB_KEY = isV2 ? "nbt.v2.tab" : "nbt.tab";
 const SORT_KEY = "nbt.sort";
 const TIERS = ["next_big_thing", "would_like", "know"];
-const TABS = discoveryView ? ["discover", "know"] : ["soon", ...TIERS, "rooms"];
+const TABS = isV2 ? ["discover", ...SHOW_TABS] : ["soon", ...TIERS, "rooms"];
 const FOLLOWED = "__followed"; // the default view: every room you follow
 const EVERY = "__every"; // every room with upcoming shows, from the dropdown
 const ROOM_LIMIT = 25; // shows on the Your rooms tab before "Show all"
@@ -26,12 +28,13 @@ const fmtCompact = (n) => new Intl.NumberFormat(undefined, { notation: "compact"
 const keyOf = (name) => name.toLowerCase().normalize("NFKD").replace(/[^a-z0-9]+/g, " ").trim();
 
 const EMPTY = {
+  discoveries: "No upcoming discovery shows right now.",
   discover: "No discovery picks right now. Check Shows for bands you know.",
   next_big_thing: "No up-and-comers flagged right now. Check back after the next daily run.",
   would_like: "Nothing here yet.",
   know: "None of your artists are playing nearby in the next 90 days.",
   rooms: "No upcoming shows found here.",
-  soon: "None of your picks are playing tonight or tomorrow.",
+  soon: isV2 ? "No picks in the next 7 days. Try Rooms for more shows." : "None of your picks are playing tonight or tomorrow.",
 };
 
 
@@ -145,7 +148,7 @@ const currentTab = () => {
   const h = location.hash.slice(1);
   if (TABS.includes(h)) return h;
   const t = store.get(TAB_KEY, null);
-  return TABS.includes(t) ? t : discoveryView ? "discover" : TIERS[0];
+  return TABS.includes(t) ? t : isV2 ? "discover" : TIERS[0];
 };
 window.addEventListener("hashchange", () => { if (TABS.includes(location.hash.slice(1)) && digest) select(location.hash.slice(1)); });
 
@@ -160,10 +163,22 @@ function sorted(picks) {
   return cmp ? list.sort(cmp) : list; // "score": the digest is already in best-match order
 }
 
+function sortKey(tier) {
+  return isV2 ? `nbt.v2.${tier}.sort` : SORT_KEY;
+}
+
 function select(tier) {
+  const showing = isV2 && tier !== "discover";
+  if (isV2) {
+    showFilters.hidden = !showing;
+    if (showing) store.set(SHOW_KEY, tier);
+    for (const b of showFilters.querySelectorAll("button")) {
+      b.setAttribute("aria-pressed", b.dataset.tier === tier);
+    }
+  }
   for (const b of tabs.querySelectorAll("button")) {
-    const on = b.dataset.tier === tier;
-    b.setAttribute(discoveryView ? "aria-pressed" : "aria-selected", on);
+    const on = b.dataset.tier === (showing ? "shows" : tier);
+    b.setAttribute(isV2 ? "aria-pressed" : "aria-selected", on);
     if (on) b.scrollIntoView({ block: "nearest", inline: "nearest" });
   }
   store.set(TAB_KEY, tier);
@@ -175,10 +190,13 @@ function select(tier) {
   document.getElementById("follow").hidden = true;
   const discovering = tier === "discover";
   if (nbtOption) nbtOption.hidden = nbtOption.disabled = !discovering;
-  sortSel.value = discovering ? store.get(DISCOVER_SORT_KEY, "nbt") : store.get(SORT_KEY, "score");
+  const defaultSort = discovering ? "nbt" : showing && tier !== "rooms" ? "date" : "score";
+  sortSel.value = store.get(sortKey(tier), defaultSort);
   if (tier === "rooms") return renderRooms(list);
-  const picks = (tier === "discover" ? discoveryPicks() : tier === "soon" ? soonPicks() : digest.picks?.[tier] || []).filter(visible);
-  document.getElementById("count").textContent = `${picks.length} pick${picks.length === 1 ? "" : "s"}`;
+  const picks = (discovering || tier === "discoveries" ? discoveryPicks() : tier === "soon" ? soonPicks() : digest.picks?.[tier] || []).filter(visible);
+  const count = `${picks.length} pick${picks.length === 1 ? "" : "s"}`;
+  document.getElementById("count").textContent = showing && tier === "soon" ? "Next 7 days" : count;
+  if (showing && tier === "soon") return renderWeek(list, picks);
   if (!picks.length) return list.append(el("p", "empty", EMPTY[tier]));
   if (tier === "discover" && !picks.some(p => p.tier === "next_big_thing")) {
     list.append(el("p", "empty", "No Next big thing picks today. Showing You’d probably like."));
@@ -196,15 +214,36 @@ function discoveryPicks() {
   return picks.sort((a, b) => scoreOf10(b.tier, b.score) - scoreOf10(a.tier, a.score));
 }
 
-// Soon: picks from all three tiers playing tonight or tomorrow. Tier scores are on
-// different scales, so "Best match" here means tonight first, then tier order, then score.
+function renderWeek(list, picks) {
+  const first = localDay(0), last = localDay(6);
+  const extras = rooms.followed.flatMap(key => rooms.byRoom.get(key)?.rows || [])
+    .filter(row => {
+      const day = row.starts_at.slice(0, 10);
+      return day >= first && day <= last && !pickFor(row);
+    })
+    .map(showItem).filter(visible)
+    .sort((a, b) => b.score - a.score);
+  if (!extras.length && !picks.length) return list.append(el("p", "empty", EMPTY.soon));
+  const section = (title, items) => {
+    const heading = el("h2", "week-title", title);
+    heading.append(el("span", "", items.length));
+    list.append(heading);
+    sorted(items).forEach(p => list.append(renderPick(p)));
+  };
+  if (picks.length) section("Your picks", picks);
+  else list.append(el("p", "muted small", "No personal picks in the next 7 days."));
+  if (extras.length) section(picks.length ? "Also playing at your rooms" : "Playing at your rooms", extras);
+}
+
+// V2 includes today and the following six calendar days. V1 keeps its two-day window.
 function soonPicks() {
-  const days = [localDay(0), localDay(1)];
+  const days = Array.from({ length: isV2 ? 7 : 2 }, (_, i) => localDay(i));
   return TIERS.flatMap((tier) => digest.picks?.[tier] || [])
     .filter((p) => days.includes(p.event.starts_at.slice(0, 10)))
-    // Tonight first, then the 1–10 score, which means the same on every tier.
-    .sort((a, b) => a.event.starts_at.slice(0, 10).localeCompare(b.event.starts_at.slice(0, 10))
-      || strengthOf(b.tier, b.score).n - strengthOf(a.tier, a.score).n)
+    .sort((a, b) => {
+      const day = isV2 ? 0 : a.event.starts_at.slice(0, 10).localeCompare(b.event.starts_at.slice(0, 10));
+      return day || scoreOf10(b.tier, b.score) - scoreOf10(a.tier, a.score);
+    })
     .map((p) => ({ ...p, soon: true }));
 }
 
@@ -564,18 +603,24 @@ function renderShowCard(p) {
 
 const sortSel = document.getElementById("sort");
 sortSel.addEventListener("change", () => {
-  store.set(currentTab() === "discover" ? DISCOVER_SORT_KEY : SORT_KEY, sortSel.value);
+  store.set(sortKey(currentTab()), sortSel.value);
   select(currentTab());
 });
 
-tabs.addEventListener("click", (e) => {
-  const tier = e.target.closest("button")?.dataset.tier;
-  if (!tier) return;
+function navigate(e) {
+  let tier = e.target.closest("button")?.dataset.tier;
+  if (!tier || !digest) return;
+  if (tier === "shows") {
+    const last = store.get(SHOW_KEY, "soon");
+    tier = SHOW_TABS.includes(last) ? last : "soon";
+  }
   const stuck = tabbar.getBoundingClientRect().top <= 0;
   select(tier);
   // If the tab bar is frozen at the top, start the new tab's list just under it, not mid-way.
   if (stuck) window.scrollTo({ top: tabbarMark.getBoundingClientRect().top + window.scrollY });
-});
+}
+tabs.addEventListener("click", navigate);
+showFilters?.addEventListener("click", navigate);
 
 // Where the tab bar rests before it sticks: an empty marker just above it never moves.
 const tabbar = document.getElementById("tabbar");
