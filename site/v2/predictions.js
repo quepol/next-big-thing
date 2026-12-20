@@ -22,11 +22,11 @@ const predictions = (() => {
   const input = document.querySelector("#lookup");
   let query = "";
   function tab(t) {
-    if (t === "climb") {
+    if (t === "climb" || t === "rivers") {
       input.removeAttribute("list");
-      input.placeholder = "Search momentum";
+      input.placeholder = t === "rivers" ? "Search Toronto rooms" : "Search momentum";
       input.setAttribute("aria-label", input.placeholder);
-      input.value = momentum.query;
+      input.value = t === "rivers" ? venueGuide.query : momentum.query;
       return;
     }
     const on = t === "predictions";

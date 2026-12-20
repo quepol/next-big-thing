@@ -114,6 +114,15 @@ async function load() {
   }
   setCaps(caps);
   Object.assign(rooms, roomsByKey(digest), { ctx: showContext(digest, research), followed: Yours.rooms(store.get(ROOMS_KEY, DEFAULT_ROOMS)) });
+  if (isV2) {
+    const url = new URL(location.href);
+    const requested = url.searchParams.get("room");
+    if (requested && rooms.byRoom.has(requested) && currentTab() === "rooms") {
+      rooms.room = requested;
+      url.searchParams.delete("room");
+      history.replaceState(null, "", url);
+    }
+  }
   // Rooms with no upcoming shows still need to be findable, or one unfollowed while it's quiet
   // can never be followed again: the starter rooms, every Toronto room with a known capacity,
   // and every room ever followed.

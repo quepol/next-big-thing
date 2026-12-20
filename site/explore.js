@@ -72,7 +72,10 @@ async function load() {
   state.align = "aligned"; // every band starts at 0, so lines fan out instead of crossing
   D.next = nextShows(digest);
   if (predictions.active) predictions.render(digest, bands);
-  if (predictions.active) momentum.render();
+  if (predictions.active) {
+    momentum.render();
+    venueGuide.render(digest, bands);
+  }
   else {
     setupControls();
     renderPace();
@@ -85,7 +88,7 @@ async function load() {
   let w = document.getElementById("chart").clientWidth;
   window.addEventListener("resize", () => {
     const nw = document.getElementById("chart").clientWidth;
-    if (nw !== w) { w = nw; if (!predictions.active) renderClimb(); if (state.tab === "rivers") renderRivers(); }
+    if (nw !== w) { w = nw; if (!predictions.active) renderClimb(); if (!predictions.active && state.tab === "rivers") renderRivers(); }
   });
 }
 
@@ -287,7 +290,7 @@ function showTab(t) {
   document.querySelectorAll("#xtabs button").forEach((b) => b.setAttribute("aria-selected", b.dataset.tab === t));
   for (const id of TABS_X) document.getElementById(`tab-${id}`).hidden = id !== t;
   if (!D) return; // research still loading, or missing; load() calls back
-  if (t === "rivers") {
+  if (t === "rivers" && !predictions.active) {
     const w = document.getElementById("rivers").clientWidth;
     if (w !== state.riversWidth) { state.riversWidth = w; renderRivers(); }
   } else if (t === "climb" && document.getElementById("chartwrap").open) renderChart();
@@ -599,7 +602,7 @@ function setupLookup() {
   for (const n of names) list.append(new Option(n));
   const input = document.getElementById("lookup");
   input.addEventListener("change", () => {
-    if (state.tab === "predictions" || (predictions.active && state.tab === "climb")) return;
+    if (state.tab === "predictions" || (predictions.active && ["climb", "rivers"].includes(state.tab))) return;
     const a = D.shared.get(norm(input.value));
     if (a && a.artist !== state.selected) select(a.artist);
   });
