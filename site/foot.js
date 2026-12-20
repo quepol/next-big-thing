@@ -22,7 +22,7 @@
   nav.setAttribute("aria-label", "Pages");
   for (const [key, href, label] of PAGES) {
     const a = document.createElement("a");
-    a.href = href;
+    a.href = key === "yours" && foot.dataset.shortlist ? foot.dataset.shortlist : href;
     a.textContent = label;
     if (key === here) a.setAttribute("aria-current", "page");
     nav.append(a);

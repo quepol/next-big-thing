@@ -79,6 +79,7 @@ const Yours = (() => {
       const { data, sha: s } = await fetchRemote();
       sha = s;
       state = data ? { ...empty(), ...data } : state;
+      pending.forEach(fn => fn(state));
       const changed = migrate(state);
       ls.set(LOCAL, state);
       status = token() ? "synced" : "nokey";
@@ -109,14 +110,14 @@ const Yours = (() => {
     const ops = pending;
     pending = [];
     try {
-      const body = { message: `Yours: update ${PROFILE}'s follows and hides`, content: encode(state), ...(sha ? { sha } : {}) };
+      const body = { message: `Yours: update ${PROFILE}'s preferences`, content: encode(state), ...(sha ? { sha } : {}) };
       const r = await api(PATH, { method: "PUT", body: JSON.stringify(body) });
       if ((r.status === 409 || r.status === 422) && attempt < 3) {
         const { data, sha: s } = await fetchRemote();
         sha = s;
         state = data ? { ...empty(), ...data } : empty();
-        ops.forEach((fn) => fn(state));
         pending = ops.concat(pending);
+        pending.forEach(fn => fn(state));
         return save(attempt + 1);
       }
       if (r.status === 401 || r.status === 403) throw Object.assign(new Error("bad key"), { badKey: true });
@@ -154,6 +155,16 @@ const Yours = (() => {
       const target = which && state.bands[k]?.state !== which ? which : null;
       const entry = target && { artist, state: target, at: new Date().toISOString(), ...(tier ? { tier } : {}) };
       change((s) => { if (entry) s.bands[k] = entry; else delete s.bands[k]; });
+    },
+    saved() { return state.saved || {}; },
+    updateSaved(entries) {
+      change(s => {
+        s.saved ||= {};
+        for (const [id, event] of Object.entries(entries)) {
+          if (event) s.saved[id] = event;
+          else delete s.saved[id];
+        }
+      });
     },
     rooms(fallback) { return state.rooms || fallback; },
     setRooms(list) { change((s) => { s.rooms = [...list]; }); },

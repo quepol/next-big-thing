@@ -6,7 +6,7 @@ const SHOW_KEY = "nbt.v2.shows.last";
 const TAB_KEY = isV2 ? "nbt.v2.tab" : "nbt.tab";
 const SORT_KEY = "nbt.sort";
 const TIERS = ["next_big_thing", "would_like", "know"];
-const TABS = isV2 ? ["discover", ...SHOW_TABS] : ["soon", ...TIERS, "rooms"];
+const TABS = isV2 ? ["discover", "saved", ...SHOW_TABS] : ["soon", ...TIERS, "rooms"];
 const FOLLOWED = "__followed"; // the default view: every room you follow
 const EVERY = "__every"; // every room with upcoming shows, from the dropdown
 const ROOM_LIMIT = 25; // shows on the Your rooms tab before "Show all"
@@ -170,7 +170,7 @@ function sortKey(tier) {
 }
 
 function select(tier) {
-  const showing = isV2 && tier !== "discover";
+  const showing = isV2 && SHOW_TABS.includes(tier);
   if (isV2) {
     showFilters.hidden = !showing;
     if (showing) store.set(SHOW_KEY, tier);
@@ -187,9 +187,10 @@ function select(tier) {
   if (location.hash.slice(1) !== tier) history.replaceState(null, "", `${location.pathname}${location.search}#${tier}`);
   const list = document.getElementById("list");
   list.replaceChildren();
-  document.getElementById("toolbar").hidden = false;
+  document.getElementById("toolbar").hidden = tier === "saved";
   document.getElementById("roombar").hidden = tier !== "rooms";
   document.getElementById("follow").hidden = true;
+  if (tier === "saved") return shortlist.render(list);
   const discovering = tier === "discover";
   if (nbtOption) nbtOption.hidden = nbtOption.disabled = !discovering;
   const defaultSort = discovering ? "nbt" : showing && tier !== "rooms" ? "date" : "score";
@@ -394,15 +395,16 @@ function fillFoot(node, p) {
     b.title = b.dataset.v === "follow" ? (following ? `Following ${p.artist}` : `Follow ${p.artist}`) : `Hide ${p.artist}`;
     b.setAttribute("aria-pressed", voteOf(p) === b.dataset.v);
   };
-  node.querySelectorAll(".vote button").forEach((b) => {
+  node.querySelectorAll("button[data-v]").forEach((b) => {
     label(b);
     b.addEventListener("click", () => {
       setVote(p, b.dataset.v);
       if (voteOf(p) === "hide") return replaceWith(node, p);
-      node.querySelectorAll(".vote button").forEach(label);
+      node.querySelectorAll("button[data-v]").forEach(label);
       if (b.dataset.v === "follow") toast(voteOf(p) === "follow" ? `★ Following ${p.artist} · see Yours` : `No longer following ${p.artist}`);
     });
   });
+  if (isV2 && ev.id) shortlist.attach(node, ev, p.artist);
 }
 
 // A short message at the bottom of the screen.

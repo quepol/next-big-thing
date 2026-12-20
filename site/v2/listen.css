@@ -13,3 +13,25 @@
 }
 .sample { margin: 14px 0; display: grid; gap: 6px; font-size: 15px; }
 .sample iframe { border: 0; border-radius: 10px; width: 100%; height: 175px; }
+
+.vote .bookmark svg { fill: none; }
+.vote .bookmark[aria-pressed="true"] svg { fill: currentColor; }
+.shortlist .bookmark .txt { position: static; width: auto; height: auto; clip: auto; }
+#list .title-row a, .save-settings { font-size: 14px; color: var(--muted); }
+.save-settings { padding: 14px 0; }
+.save-settings summary { cursor: pointer; }
+@media (max-width: 480px) {
+  .discovery .listen { gap: 7px; font-size: 12px; }
+  .card .vote button { min-height: 34px; padding: 5px 8px; }
+}
+
+/* Reserve the corner even when the name wraps or the score moves to its own line. */
+.card:not(.shortlist) .head { position: relative; padding-right: 38px; }
+.head [data-v="hide"] {
+  position: absolute; right: -8px; top: -9px; width: 40px; height: 40px;
+  display: grid; place-items: center; padding: 0; border: 0; border-radius: 50%;
+  background: transparent; color: var(--muted); cursor: pointer;
+}
+.head [data-v="hide"]:is(:hover, :focus-visible) { color: var(--text); background: var(--bg); }
+.head [data-v="hide"] svg { width: 17px; height: 17px; }
+.head [data-v="hide"] .txt { display: none; }

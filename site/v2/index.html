@@ -35,7 +35,7 @@
     <nav id="tabs" aria-label="Main">
       <button aria-pressed="false" data-tier="discover">Discover</button>
       <button aria-pressed="false" data-tier="shows">Shows</button>
-      <a href="yours.html">Yours</a>
+      <button aria-pressed="false" data-tier="saved">Yours</button>
     </nav>
     </div>
     <div id="show-filters" role="group" aria-label="Show filters" hidden>
@@ -66,7 +66,7 @@
     </label>
   </div>
   <main id="list" aria-live="polite"></main>
-  <footer class="site-foot" data-page="picks"></footer>
+  <footer class="site-foot" data-page="picks" data-shortlist="v2/#saved"></footer>
 
   <template id="card">
     <article class="card">
@@ -76,6 +76,7 @@
       <div class="body">
         <div class="head">
           <h2 class="artist"></h2>
+          <button type="button" data-v="hide">Hide</button>
           <span class="strength">
             <span class="pips"><i></i><i></i><i></i></span>
             <span class="label"></span>
@@ -90,7 +91,6 @@
           <a class="tickets" target="_blank" rel="noopener">Tickets <svg aria-hidden="true" width="12" height="12" viewBox="0 0 12 12"><path d="M2 10L10 2M3 2H10V9" fill="none" stroke="currentColor" stroke-width="1.4"/></svg></a>
           <span class="vote">
             <button type="button" data-v="follow"></button>
-            <button type="button" data-v="hide">Hide</button>
           </span>
         </div>
       </div>
@@ -109,6 +109,7 @@
   <script src="ladder.js"></script>
   <script src="rooms.js"></script>
   <script src="v2/listen.js"></script>
+  <script src="v2/saved.js"></script>
   <script src="app.js"></script>
 </body>
 </html>
