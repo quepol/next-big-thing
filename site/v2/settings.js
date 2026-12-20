@@ -9,35 +9,114 @@ const preferences = (() => {
     error: "Couldn’t reach GitHub. Showing this device’s copy."
   };
 
-  function draw() {
-    if (!panel.isConnected) return;
-    rooms.followed = Yours.rooms(rooms.followed);
-    for (const kind of ["follow", "hide", "rooms"]) {
-      const group = find('[data-group="' + kind + '"]');
-      const isRoom = kind === "rooms";
-      const items = isRoom ? rooms.followed : Yours.bands(kind).map(b => b.artist);
-      group.querySelector("span").textContent = items.length;
-      const list = group.querySelector("ul");
+  const groups = [...panel.querySelectorAll("[data-group]")];
+  const routes = groups.map(group => "settings-" + group.dataset.group);
+  let manager;
+
+  function itemsFor(kind) {
+    if (kind !== "rooms") return Yours.bands(kind);
+    return rooms.followed.map(key => ({ key, artist: rooms.names.get(key) || key }))
+      .sort((a, b) => a.artist.localeCompare(b.artist));
+  }
+
+  function management(kind) {
+    const room = kind === "rooms";
+    const hidden = kind === "hide";
+    const group = groups.find(g => g.dataset.group === kind);
+    const view = el("section", "management");
+    const back = el("a", "manage-follows", "‹ Settings");
+    back.href = "v2/#settings";
+    const title = el("h2", "week-title", group.firstChild.textContent);
+    const count = el("span");
+    count.setAttribute("aria-live", "polite");
+    title.append(count);
+    const field = el("div", "history-field");
+    const search = el("input", "history-search");
+    search.type = "search";
+    search.placeholder = room ? "Search rooms" : "Search artists";
+    search.setAttribute("aria-label", search.placeholder);
+    const clear = el("button", "history-clear", "×");
+    clear.setAttribute("aria-label", "Clear search");
+    field.append(search, clear);
+    view.append(back, title, field);
+    const sort = el("select");
+    if (!room) {
+      const label = el("label", "sort", "Sort by");
+      sort.add(new Option("A–Z", "name"));
+      sort.add(new Option(hidden ? "Recently hidden" : "Recently followed", "recent"));
+      sort.value = hidden ? "recent" : "name";
+      label.append(sort);
+      view.append(label);
+    }
+    const list = el("ul", "ylist settings-box");
+    view.append(list);
+    let timer;
+    const notice = el("div", "toast on undo-pref");
+    notice.setAttribute("role", "status");
+
+    function remove(item) {
+      const index = rooms.followed.indexOf(item.key);
+      if (room) {
+        const known = store.get(ROOMS_KNOWN_KEY, []);
+        if (!known.includes(item.key)) store.set(ROOMS_KNOWN_KEY, [...known, item.key]);
+        Yours.setRooms(rooms.followed.filter(k => k !== item.key));
+      } else {
+        Yours.setBand(item.artist, null);
+        shortlist.updateNotice(currentTab());
+      }
+      const undo = el("button", "linkish", "Undo");
+      undo.onclick = () => {
+        notice.remove();
+        if (room) {
+          const restored = [...rooms.followed];
+          if (!restored.includes(item.key)) restored.splice(index, 0, item.key);
+          Yours.setRooms(restored);
+        } else {
+          Yours.restoreBand(item);
+          shortlist.updateNotice(currentTab());
+        }
+      };
+      notice.replaceChildren(el("span", "", (hidden ? "Unhidden" : "Unfollowed") + " · " + item.artist), undo);
+      view.append(notice);
+      clearTimeout(timer);
+      timer = setTimeout(() => notice.remove(), 8000);
+    }
+
+    const normalize = text => text.normalize("NFD").replace(/\p{M}/gu, "").toLowerCase();
+    function refresh() {
+      const query = normalize(search.value.trim());
+      clear.hidden = !search.value;
+      const items = itemsFor(kind).filter(item => normalize(item.artist).includes(query));
+      if (sort.value === "recent") items.sort((a, b) => (Date.parse(b.at) || 0) - (Date.parse(a.at) || 0));
+      count.textContent = items.length;
       list.replaceChildren();
-      if (!items.length) list.append(el("li", "empty", "None yet."));
-      for (const key of items) {
-        const name = isRoom ? rooms.names.get(key) || key : key;
+      if (!items.length) list.append(el("li", "empty", query ? "No matches." : "None yet."));
+      for (const item of items) {
         const row = el("li");
-        const undo = el("button", "linkish", kind === "hide" ? "Unhide" : "Unfollow");
-        undo.setAttribute("aria-label", undo.textContent + " " + name);
-        undo.onclick = () => {
-          if (isRoom) {
-            const known = store.get(ROOMS_KNOWN_KEY, []);
-            if (!known.includes(key)) store.set(ROOMS_KNOWN_KEY, [...known, key]);
-            Yours.setRooms(rooms.followed.filter(k => k !== key));
-          } else {
-            Yours.setBand(key, null);
-            shortlist.updateNotice("settings");
-          }
-        };
-        row.append(el("span", "yname", name), undo);
+        const name = el("span", "yname", item.artist);
+        const date = new Date(item.at);
+        if (item.at && !isNaN(date)) {
+          const formatted = date.toLocaleDateString(undefined, { month: "short", day: "numeric", year: "numeric" });
+          name.append(el("span", "ywhen", (hidden ? "Hidden " : "Followed ") + formatted));
+        }
+        const action = el("button", "linkish", hidden ? "Unhide" : "Unfollow");
+        action.setAttribute("aria-label", action.textContent + " " + item.artist);
+        action.onclick = () => remove(item);
+        row.append(name, action);
         list.append(row);
       }
+    }
+    search.oninput = sort.onchange = refresh;
+    clear.onclick = () => { search.value = ""; refresh(); search.focus(); };
+    return { kind, view, refresh };
+  }
+
+  function draw() {
+    if (!panel.isConnected && !manager?.view.isConnected) return;
+    rooms.followed = Yours.rooms(rooms.followed);
+    if (manager?.view.isConnected) return manager.refresh();
+    for (const group of groups) {
+      group.querySelector("span").textContent = itemsFor(group.dataset.group).length;
     }
     find("#status").textContent = status[Yours.status];
     find("#forget").hidden = !Yours.hasKey;
@@ -63,7 +142,15 @@ const preferences = (() => {
   };
   Yours.onChange(draw);
 
-  function render(list) {
+  function render(list, tier) {
+    if (routes.includes(tier)) {
+      const kind = tier.slice("settings-".length);
+      if (manager?.kind !== kind) manager = management(kind);
+      list.append(manager.view);
+      draw();
+      return;
+    }
+    manager = null;
     list.append(panel);
     find(".updated").textContent = digest.generated_at
       ? "Shows updated " + new Date(digest.generated_at).toLocaleString() : "Demo data";
@@ -76,5 +163,5 @@ const preferences = (() => {
     section.querySelector("summary").focus({ preventScroll: true });
     section.scrollIntoView({ block: "center" });
   }
-  return { render, open };
+  return { render, open, routes };
 })();

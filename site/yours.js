@@ -156,6 +156,11 @@ const Yours = (() => {
       const entry = target && { artist, state: target, at: new Date().toISOString(), ...(tier ? { tier } : {}) };
       change((s) => { if (entry) s.bands[k] = entry; else delete s.bands[k]; });
     },
+    // Undo restores the original date and tier without toggling a newer preference.
+    restoreBand(entry) {
+      const key = keyOf(entry.artist);
+      change(s => { s.bands[key] ??= entry; });
+    },
     saved() { return state.saved || {}; },
     updateSaved(entries) {
       change(s => {

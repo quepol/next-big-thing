@@ -171,12 +171,8 @@ const shortlist = (() => {
       for (const band of quiet) names.append(el("li", "", band.artist));
       list.append(names);
     }
-    const manage = el("a", "manage-follows", "Manage followed artists and rooms");
-    manage.href = "v2/#settings";
-    manage.onclick = e => {
-      e.preventDefault();
-      preferences.open('[data-group="follow"]');
-    };
+    const manage = el("a", "manage-follows", "Manage followed artists");
+    manage.href = "v2/#settings-follow";
     list.append(manage);
   }
 
@@ -255,7 +251,7 @@ const shortlist = (() => {
       count.setAttribute("aria-label", dates.length + " upcoming Toronto shows");
       button.append(count);
     }
-    if (tier === "settings") return preferences.render(list);
+    if (tier === "settings" || preferences.routes.includes(tier)) return preferences.render(list, tier);
     if (tier === "history") return renderHistory(list);
     if (tier === "following") return following(list, dates);
     const shows = upcoming(events());

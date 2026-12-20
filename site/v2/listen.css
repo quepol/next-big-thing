@@ -108,3 +108,15 @@
 .preferences .muted.small { line-height: 1.55; }
 .preferences .ylist li:last-child { border-bottom: none; }
 @media (max-width: 355px) { .preferences .theme-switch button { padding: 0 8px; } }
+.pref-link { display: flex; align-items: center; padding: 13px 0; color: var(--text); text-decoration: none; }
+.pref-link span { margin-left: auto; color: var(--muted); font-size: 14px; }
+.pref-link::after { content: "›"; margin-left: 12px; font-size: 20px; line-height: 1; color: var(--muted); }
+.management { display: grid; gap: 12px; min-width: 0; }
+.management .manage-follows { justify-self: start; text-decoration: none; }
+.management .week-title { margin: 0; font-size: 20px; }
+.management .ylist li { align-items: center; border-bottom: none; }
+.management .ywhen { display: block; margin-top: 4px; }
+.management .linkish { min-height: 36px; color: var(--ticket-text); }
+.management .undo-pref { display: flex; align-items: center; gap: 12px; pointer-events: auto; width: max-content; padding: 4px 16px; }
+.undo-pref span { overflow: hidden; text-overflow: ellipsis; }
+.management .undo-pref button { color: inherit; font-weight: 600; }
