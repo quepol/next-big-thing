@@ -130,8 +130,8 @@ nav button[aria-selected="true"], #tabs button[aria-pressed="true"] { color: var
 #roombar { max-width: 760px; margin: 0 auto; padding: 14px 16px 0; }
 #roombar[hidden] { display: none; }
 #roombar .muted { margin: 0 0 10px; font-size: 13px; }
-#show-filters:not([hidden]) { display: flex; gap: 6px; max-width: 728px; margin: auto; padding: 12px 0 4px; }
-#show-filters button { min-height: 36px; }
+#your-filters:not([hidden]), #show-filters:not([hidden]) { display: flex; gap: 6px; max-width: 728px; margin: auto; padding: 12px 0 4px; }
+#your-filters button, #show-filters button { min-height: 36px; }
 @media (max-width: 360px) {
   #show-filters button { padding-inline: 6px; }
 }

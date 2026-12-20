@@ -27,7 +27,7 @@ const shortlist = (() => {
       const saved = events();
       const add = !saved[ev.id];
       const entry = add ? {
-        id: ev.id, artist, starts_at: ev.starts_at, lineup: ev.lineup, url: ev.url,
+        id: ev.id, artist, artists: ev.artists, starts_at: ev.starts_at, lineup: ev.lineup, url: ev.url,
         venue: { name: ev.venue.name, city: ev.venue.city },
       } : null;
       if (syncing()) Yours.updateSaved({ [ev.id]: entry });
@@ -46,23 +46,35 @@ const shortlist = (() => {
     node.querySelector(".vote").append(button);
   }
 
-  function render(list) {
-    const shows = upcoming(events());
-    const top = el("div", "title-row");
-    const title = el("h2", "week-title", "Saved shows");
-    title.append(el("span", "", shows.length));
-    const manage = el("a", "", "Following & settings");
-    manage.href = "yours.html";
-    top.append(title, manage);
-    list.append(top);
-    if (!shows.length) list.append(el("p", "empty", "Bookmark a show in Discover or Shows to find its ticket link here."));
+  function matches() {
+    const followed = new Set(Yours.bands("follow").map(b => Yours.keyOf(b.artist)));
+    const dates = new Map();
+    const today = localDay();
+    for (const row of digest.calendar || []) {
+      if (row.starts_at.slice(0, 10) < today || dates.has(row.id)) continue;
+      const lineup = row.acts.map(a => a.artist);
+      const artists = lineup.filter(name => followed.has(Yours.keyOf(name)));
+      if (artists.length) dates.set(row.id, {
+        id: row.id, starts_at: row.starts_at, venue: row.venue, url: row.url,
+        lineup, artists, artist: artists.join(" · "),
+      });
+    }
+    return [...dates.values()].sort((a,b) => a.starts_at.localeCompare(b.starts_at));
+  }
+
+  function showDates(list, shows, heading) {
+    if (heading) {
+      const title = el("h2", "week-title", heading);
+      title.append(el("span", "", shows.length));
+      list.append(title);
+    }
     for (const ev of shows) {
       const card = document.getElementById("card").content.firstElementChild.cloneNode(true);
       card.classList.add("shortlist");
       fillDate(card, ev.starts_at);
       card.querySelector(".head").replaceChildren(el("h2", "artist", ev.artist));
       card.querySelector(".where").textContent = [venueName(ev.venue.name), ev.venue.city].filter(Boolean).join(" · ");
-      const others = ev.lineup.filter(a => a !== ev.artist);
+      const others = ev.lineup.filter(a => !(ev.artists || [ev.artist]).includes(a));
       if (others.length) card.querySelector(".why").append(el("li", "", "Also on the bill · " + others.join(", ")));
       const tickets = card.querySelector(".tickets");
       if (/^https:\/\//i.test(ev.url)) tickets.href = ev.url;
@@ -72,6 +84,45 @@ const shortlist = (() => {
       attach(card, ev, ev.artist);
       list.append(card);
     }
+  }
+
+  function following(list, dates) {
+    const touring = new Set(dates.flatMap(ev => ev.artists.map(Yours.keyOf)));
+    const artists = Yours.bands("follow");
+    const quiet = artists.filter(b => !touring.has(Yours.keyOf(b.artist)));
+    if (dates.length) showDates(list, dates, "Coming to Toronto");
+    else list.append(el("p", "muted", artists.length ? "No upcoming Toronto dates in this calendar." : "Star an artist in Discover or Shows to track their Toronto dates."));
+    if (quiet.length) {
+      const heading = el("h2", "week-title", "No Toronto dates listed");
+      heading.append(el("span", "", quiet.length));
+      list.append(heading);
+      const names = el("ul", "quiet-artists");
+      for (const band of quiet) names.append(el("li", "", band.artist));
+      list.append(names);
+    }
+    const manage = el("a", "manage-follows", "Manage followed artists and rooms");
+    manage.href = "yours.html#following";
+    list.append(manage);
+  }
+
+  function render(list, tier) {
+    const dates = matches();
+    const button = document.querySelector('#your-filters [data-tier="following"]');
+    button.textContent = "Following";
+    if (dates.length) {
+      const count = el("span", "date-count", dates.length);
+      count.setAttribute("aria-label", dates.length + " upcoming Toronto shows");
+      button.append(count);
+    }
+    if (tier === "following") return following(list, dates);
+    const shows = upcoming(events());
+    const top = el("div", "title-row");
+    const title = el("h2", "week-title", "Saved shows");
+    title.append(el("span", "", shows.length));
+    top.append(title);
+    list.append(top);
+    if (!shows.length) list.append(el("p", "empty", "Bookmark a show in Discover or Shows to find its ticket link here."));
+    showDates(list, shows);
     const settings = el("details", "save-settings");
     settings.append(el("summary", "", syncing() ? "Public GitHub sync" : "Saved on this device"));
     settings.append(el("p", "", "Sync publishes saved show details in your public GitHub history. Turning it off keeps a local copy and leaves published entries online."));
@@ -105,5 +156,5 @@ const shortlist = (() => {
     if (status) status.textContent = ({ synced: "Synced", saving: "Saving…", error: "Sync failed", badkey: "Check your GitHub key" })[Yours.status] || "";
   }
   Yours.onChange(updateStatus);
-  return { attach, render };
+  return { attach, render, matches, showDates };
 })();

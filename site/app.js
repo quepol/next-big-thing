@@ -1,12 +1,13 @@
 const nbtOption = document.querySelector('#sort option[value="nbt"]');
 const isV2 = !!nbtOption;
 const showFilters = document.getElementById("show-filters");
+const yourFilters = document.getElementById("your-filters");
 const SHOW_TABS = ["soon", "discoveries", "know", "rooms"];
 const SHOW_KEY = "nbt.v2.shows.last";
 const TAB_KEY = isV2 ? "nbt.v2.tab" : "nbt.tab";
 const SORT_KEY = "nbt.sort";
 const TIERS = ["next_big_thing", "would_like", "know"];
-const TABS = isV2 ? ["discover", "saved", ...SHOW_TABS] : ["soon", ...TIERS, "rooms"];
+const TABS = isV2 ? ["discover", "saved", "following", ...SHOW_TABS] : ["soon", ...TIERS, "rooms"];
 const FOLLOWED = "__followed"; // the default view: every room you follow
 const EVERY = "__every"; // every room with upcoming shows, from the dropdown
 const ROOM_LIMIT = 25; // shows on the Your rooms tab before "Show all"
@@ -170,8 +171,13 @@ function sortKey(tier) {
 }
 
 function select(tier) {
+  const personal = tier === "saved" || tier === "following";
   const showing = isV2 && SHOW_TABS.includes(tier);
   if (isV2) {
+    yourFilters.hidden = !personal;
+    for (const b of yourFilters.querySelectorAll("button")) {
+      b.setAttribute("aria-pressed", b.dataset.tier === tier);
+    }
     showFilters.hidden = !showing;
     if (showing) store.set(SHOW_KEY, tier);
     for (const b of showFilters.querySelectorAll("button")) {
@@ -179,7 +185,7 @@ function select(tier) {
     }
   }
   for (const b of tabs.querySelectorAll("button")) {
-    const on = b.dataset.tier === (showing ? "shows" : tier);
+    const on = b.dataset.tier === (personal ? "saved" : showing ? "shows" : tier);
     b.setAttribute(isV2 ? "aria-pressed" : "aria-selected", on);
     if (on) b.scrollIntoView({ block: "nearest", inline: "nearest" });
   }
@@ -187,10 +193,10 @@ function select(tier) {
   if (location.hash.slice(1) !== tier) history.replaceState(null, "", `${location.pathname}${location.search}#${tier}`);
   const list = document.getElementById("list");
   list.replaceChildren();
-  document.getElementById("toolbar").hidden = tier === "saved";
+  document.getElementById("toolbar").hidden = personal;
   document.getElementById("roombar").hidden = tier !== "rooms";
   document.getElementById("follow").hidden = true;
-  if (tier === "saved") return shortlist.render(list);
+  if (personal) return shortlist.render(list, tier);
   const discovering = tier === "discover";
   if (nbtOption) nbtOption.hidden = nbtOption.disabled = !discovering;
   const defaultSort = discovering ? "nbt" : showing && tier !== "rooms" ? "date" : "score";
@@ -219,14 +225,16 @@ function discoveryPicks() {
 
 function renderWeek(list, picks) {
   const first = localDay(0), last = localDay(6);
+  const followed = shortlist.matches().filter(ev => ev.starts_at.slice(0, 10) <= last
+    && !picks.some(p => p.event.id === ev.id));
   const extras = rooms.followed.flatMap(key => rooms.byRoom.get(key)?.rows || [])
     .filter(row => {
       const day = row.starts_at.slice(0, 10);
-      return day >= first && day <= last && !pickFor(row);
+      return day >= first && day <= last && !pickFor(row) && !followed.some(ev => ev.id === row.id);
     })
     .map(showItem).filter(visible)
     .sort((a, b) => b.score - a.score);
-  if (!extras.length && !picks.length) return list.append(el("p", "empty", EMPTY.soon));
+  if (!extras.length && !picks.length && !followed.length) return list.append(el("p", "empty", EMPTY.soon));
   const section = (title, items) => {
     const heading = el("h2", "week-title", title);
     heading.append(el("span", "", items.length));
@@ -234,7 +242,8 @@ function renderWeek(list, picks) {
     sorted(items).forEach(p => list.append(renderPick(p)));
   };
   if (picks.length) section("Your picks", picks);
-  else list.append(el("p", "muted small", "No personal picks in the next 7 days."));
+  else if (!followed.length) list.append(el("p", "muted small", "No personal picks in the next 7 days."));
+  if (followed.length) shortlist.showDates(list, followed, "Artists you follow");
   if (extras.length) section(picks.length ? "Also playing at your rooms" : "Playing at your rooms", extras);
 }
 
@@ -626,6 +635,7 @@ function navigate(e) {
 }
 tabs.addEventListener("click", navigate);
 showFilters?.addEventListener("click", navigate);
+yourFilters?.addEventListener("click", navigate);
 
 // Where the tab bar rests before it sticks: an empty marker just above it never moves.
 const tabbar = document.getElementById("tabbar");

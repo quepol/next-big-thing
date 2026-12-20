@@ -35,3 +35,10 @@
 .head [data-v="hide"]:is(:hover, :focus-visible) { color: var(--text); background: var(--bg); }
 .head [data-v="hide"] svg { width: 17px; height: 17px; }
 .head [data-v="hide"] .txt { display: none; }
+
+#your-filters a { margin-left: auto; align-self: center; font-size: 14px; color: var(--muted); }
+.quiet-artists { list-style: none; margin: 0; padding: 0 14px; border: 1px solid var(--line); border-radius: 6px; background: var(--surface); }
+.quiet-artists li { padding: 11px 0; font-size: 15px; font-weight: 500; }
+.quiet-artists li + li { border-top: 1px solid var(--line); }
+.manage-follows { font-size: 14px; color: var(--ticket-text); padding: 8px 0; }
+.date-count { background: var(--accent-soft); color: var(--text); border-radius: 10px; margin-left: 5px; padding: 1px 6px; font-size: 12px; }
