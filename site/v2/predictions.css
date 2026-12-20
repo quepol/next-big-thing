@@ -1,0 +1,33 @@
+.backstage #xtabs { justify-content: space-between; }
+.backstage #xtabs button { padding-inline: 5px; }
+.backstage .foot-pages { flex-wrap: wrap; gap: 10px; justify-content: center; }
+.backstage .foot-pages a { font-size: 14px; }
+.prediction-bar, .prediction-title { display: flex; justify-content: space-between; align-items: baseline; gap: 10px; }
+.prediction-bar { margin: 16px 0 12px; align-items: center; }
+.prediction-list { display: grid; gap: 10px; }
+.prediction, .momentum-card { background: var(--surface); border: 1px solid var(--line); border-radius: 10px; }
+.prediction summary { cursor: pointer; list-style: none; padding: 14px 16px; }
+.prediction summary::-webkit-details-marker { display: none; }
+.prediction-title { font-size: 18px; overflow-wrap: anywhere; }
+.prediction-date, .prediction-info { font-size: 13px; color: var(--muted); }
+.prediction-date { margin: 3px 0 10px; }
+.growth { color: var(--ticket-text); white-space: nowrap; font-size: 16px; }
+.comparison { font-size: 15px; font-variant-numeric: tabular-nums; }
+.comparison::after { content: "›"; float: right; color: var(--muted); font-size: 20px; line-height: 1; }
+.prediction[open] .comparison::after { transform: rotate(90deg); }
+.prediction-info { border-top: 1px solid var(--line); padding: 0 16px; line-height: 1.5; }
+.prediction-info strong { color: var(--text); }
+.prediction-info ul { padding-left: 16px; }
+@media (max-width: 375px) { .backstage #xtabs button { font-size: 12px; padding-inline: 2px; } }
+.momentum-note { color: var(--muted); font-size: 13px; }
+.momentum-note summary { cursor: pointer; }
+.momentum-card { padding: 14px 16px; }
+.momentum-card button { color: inherit; background: none; border: none; padding: 0; font: inherit; font-weight: 700; cursor: pointer; text-align: left; overflow-wrap: anywhere; }
+.momentum-card button:hover { color: var(--ticket-text); }
+.momentum-step { display: grid; grid-template-columns: 76px 1fr; font-size: 14px; margin-top: 6px; }
+.momentum-step span:first-child { color: var(--muted); font-size: 13px; }
+.momentum-next { border-top: 1px solid var(--line); margin-top: 12px; padding-top: 10px; display: flex; justify-content: space-between; gap: 8px; font-size: 14px; }
+.momentum-taste { display: flex; flex-wrap: wrap; align-items: center; gap: 4px 12px; margin: 5px 0 12px; }
+.momentum-taste .why { font-size: 13px; }
+.momentum-taste .strength .label { color: var(--text); }
+.momentum-taste .seenbadge { font-size: 13px; }

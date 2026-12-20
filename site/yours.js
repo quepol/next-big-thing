@@ -135,6 +135,13 @@ const Yours = (() => {
   return {
     keyOf,
     load,
+    // Backstage reads the profile without running migrations or publishing changes.
+    async readBands() {
+      const cached = ls.get(LOCAL, null);
+      if (cached) return cached.bands || {};
+      try { return (await fetchRemote()).data?.bands || {}; }
+      catch { return {}; }
+    },
     onChange(f) { listeners.add(f); },
     get status() { return status; },
     get hasKey() { return !!token(); },

@@ -20,9 +20,16 @@
   const nav = document.createElement("nav");
   nav.className = "foot-pages";
   nav.setAttribute("aria-label", "Pages");
-  const pages = here === "v2" ? [
+  const backstage = ["explore", "sf"].includes(here) && new URLSearchParams(location.search).has("v2");
+  if (backstage && here === "sf") {
+    const [home, back] = document.querySelectorAll(".crumb a");
+    home.href = "v2/";
+    home.textContent = "← Next Big Thing";
+    back.href = "explore.html?v2#rivers";
+  }
+  const pages = here === "v2" || backstage ? [
     ["discover", "v2/#discover", "Discover"], ["shows", "v2/#soon", "Shows"],
-    ["saved", "v2/#saved", "Yours"], ["explore", "explore.html", "Backstage"],
+    ["saved", "v2/#saved", "Yours"], ["explore", "explore.html?v2#predictions", "Backstage"],
   ] : PAGES;
   for (const [key, href, label] of pages) {
     const a = document.createElement("a");
@@ -37,7 +44,11 @@
   // with a throwaway query so the page itself is refetched, not resumed from cache.
   // The hash is kept, so Backstage reopens on the same tab.
   const loadedAt = Date.now();
-  const refresh = () => location.replace(`${location.pathname}?r=${Date.now()}${location.hash}`);
+  const refresh = () => {
+    const url = new URL(location.href);
+    url.searchParams.set("r", Date.now());
+    location.replace(url);
+  };
   const row = document.createElement("div");
   row.className = "foot-row";
   const loaded = document.createElement("span");
@@ -122,5 +133,9 @@
   const refreshIfStale = () => { if (Date.now() - loadedAt > STALE_MS) refresh(); };
   document.addEventListener("visibilitychange", () => { if (document.visibilityState === "visible") refreshIfStale(); });
   window.addEventListener("pageshow", (e) => { if (e.persisted) refreshIfStale(); });
-  if (location.search.includes("r=")) history.replaceState(null, "", location.pathname + location.hash);
+  const url = new URL(location.href);
+  if (url.searchParams.has("r")) {
+    url.searchParams.delete("r");
+    history.replaceState(null, "", url);
+  }
 })();

@@ -38,17 +38,19 @@ async function getJSON(url, fallback) {
 }
 
 async function load() {
-  const [research, caps, ladder, digest] = await Promise.all([
+  const [research, caps, ladder, digest, bands] = await Promise.all([
     getJSON("data/venue_research.json", null),
     getJSON("data/toronto_capacity.json", {}),
     getJSON("data/ladder_study.json", null),
     getJSON("data/digest.json", {}),
+    predictions.active ? Yours.readBands() : null,
   ]);
-  renderLedger(digest);
+  if (!predictions.active) renderLedger(digest);
   renderAttended(digest);
   renderBands(digest);
   setupTabs();
   if (!research) {
+    if (predictions.active) predictions.render(digest, bands);
     document.getElementById("chart").append(el("p", "empty", "No research data yet."));
     return;
   }
@@ -69,9 +71,13 @@ async function load() {
   D = { research, ladder, seen, repeat, shared, picks };
   state.align = "aligned"; // every band starts at 0, so lines fan out instead of crossing
   D.next = nextShows(digest);
-  setupControls();
-  renderPace();
-  renderClimb();
+  if (predictions.active) predictions.render(digest, bands);
+  if (predictions.active) momentum.render();
+  else {
+    setupControls();
+    renderPace();
+    renderClimb();
+  }
   document.getElementById("chartwrap").addEventListener("toggle", (e) => { if (e.target.open) renderChart(); });
   setupLookup();
   setupSheet();
@@ -79,7 +85,7 @@ async function load() {
   let w = document.getElementById("chart").clientWidth;
   window.addEventListener("resize", () => {
     const nw = document.getElementById("chart").clientWidth;
-    if (nw !== w) { w = nw; renderClimb(); if (state.tab === "rivers") renderRivers(); }
+    if (nw !== w) { w = nw; if (!predictions.active) renderClimb(); if (state.tab === "rivers") renderRivers(); }
   });
 }
 
@@ -256,12 +262,12 @@ function renderClimb() {
 // The tab is mirrored in the URL hash, so a link or bookmark can open any of them. Rivers are drawn when their tab first shows,
 // since a hidden tab has no width to lay out in.
 
-const TABS_X = ["climb", "rivers", "ledger", "attended", "bands"];
+const TABS_X = predictions.active ? ["predictions", "climb", "rivers", "bands", "attended"] : ["climb", "rivers", "ledger", "attended", "bands"];
 const OLD_HASH = { rooms: "rivers" }; // Rooms moved to the picks page; its rivers stayed here
 
 function setupTabs() {
   const fromHash = () => OLD_HASH[location.hash.slice(1)] || location.hash.slice(1);
-  const initial = TABS_X.includes(fromHash()) ? fromHash() : "climb";
+  const initial = TABS_X.includes(fromHash()) ? fromHash() : TABS_X[0];
   document.getElementById("xtabs").addEventListener("click", (e) => {
     const t = e.target.closest("button")?.dataset.tab;
     if (!t) return;
@@ -277,6 +283,7 @@ function setupTabs() {
 function showTab(t) {
   state.tab = t;
   if (location.hash.slice(1) !== t) history.replaceState(null, "", `#${t}`);
+  if (predictions.active) predictions.tab(t);
   document.querySelectorAll("#xtabs button").forEach((b) => b.setAttribute("aria-selected", b.dataset.tab === t));
   for (const id of TABS_X) document.getElementById(`tab-${id}`).hidden = id !== t;
   if (!D) return; // research still loading, or missing; load() calls back
@@ -592,6 +599,7 @@ function setupLookup() {
   for (const n of names) list.append(new Option(n));
   const input = document.getElementById("lookup");
   input.addEventListener("change", () => {
+    if (state.tab === "predictions" || (predictions.active && state.tab === "climb")) return;
     const a = D.shared.get(norm(input.value));
     if (a && a.artist !== state.selected) select(a.artist);
   });
