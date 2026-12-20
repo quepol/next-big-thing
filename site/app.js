@@ -1,7 +1,10 @@
-const TAB_KEY = "nbt.tab";
+const nbtOption = document.querySelector('#sort option[value="nbt"]');
+const discoveryView = !!nbtOption;
+const DISCOVER_SORT_KEY = "nbt.v2.discover.sort";
+const TAB_KEY = discoveryView ? "nbt.v2.tab" : "nbt.tab";
 const SORT_KEY = "nbt.sort";
 const TIERS = ["next_big_thing", "would_like", "know"];
-const TABS = ["soon", ...TIERS, "rooms"];
+const TABS = discoveryView ? ["discover", "know"] : ["soon", ...TIERS, "rooms"];
 const FOLLOWED = "__followed"; // the default view: every room you follow
 const EVERY = "__every"; // every room with upcoming shows, from the dropdown
 const ROOM_LIMIT = 25; // shows on the Your rooms tab before "Show all"
@@ -23,6 +26,7 @@ const fmtCompact = (n) => new Intl.NumberFormat(undefined, { notation: "compact"
 const keyOf = (name) => name.toLowerCase().normalize("NFKD").replace(/[^a-z0-9]+/g, " ").trim();
 
 const EMPTY = {
+  discover: "No discovery picks right now. Check Shows for bands you know.",
   next_big_thing: "No up-and-comers flagged right now. Check back after the next daily run.",
   would_like: "Nothing here yet.",
   know: "None of your artists are playing nearby in the next 90 days.",
@@ -140,16 +144,16 @@ async function load() {
 const currentTab = () => {
   const h = location.hash.slice(1);
   if (TABS.includes(h)) return h;
-  const t = store.get(TAB_KEY, TIERS[0]);
-  return TABS.includes(t) ? t : TIERS[0];
+  const t = store.get(TAB_KEY, null);
+  return TABS.includes(t) ? t : discoveryView ? "discover" : TIERS[0];
 };
 window.addEventListener("hashchange", () => { if (TABS.includes(location.hash.slice(1)) && digest) select(location.hash.slice(1)); });
 
 function sorted(picks) {
-  const by = store.get(SORT_KEY, "score");
+  const by = sortSel.value;
   const list = [...picks];
   const cmp = {
-    date: (a, b) => a.event.starts_at.localeCompare(b.event.starts_at) || b.score - a.score,
+    date: (a, b) => a.event.starts_at.localeCompare(b.event.starts_at) || (a.showTier ? 0 : b.score - a.score),
     venue: (a, b) => a.event.venue.name.localeCompare(b.event.venue.name) || a.event.starts_at.localeCompare(b.event.starts_at),
     artist: (a, b) => a.artist.localeCompare(b.artist, undefined, { sensitivity: "base" }),
   }[by];
@@ -159,21 +163,37 @@ function sorted(picks) {
 function select(tier) {
   for (const b of tabs.querySelectorAll("button")) {
     const on = b.dataset.tier === tier;
-    b.setAttribute("aria-selected", on);
+    b.setAttribute(discoveryView ? "aria-pressed" : "aria-selected", on);
     if (on) b.scrollIntoView({ block: "nearest", inline: "nearest" });
   }
   store.set(TAB_KEY, tier);
-  if (location.hash.slice(1) !== tier) history.replaceState(null, "", `#${tier}`);
+  if (location.hash.slice(1) !== tier) history.replaceState(null, "", `${location.pathname}${location.search}#${tier}`);
   const list = document.getElementById("list");
   list.replaceChildren();
   document.getElementById("toolbar").hidden = false;
   document.getElementById("roombar").hidden = tier !== "rooms";
   document.getElementById("follow").hidden = true;
+  const discovering = tier === "discover";
+  if (nbtOption) nbtOption.hidden = nbtOption.disabled = !discovering;
+  sortSel.value = discovering ? store.get(DISCOVER_SORT_KEY, "nbt") : store.get(SORT_KEY, "score");
   if (tier === "rooms") return renderRooms(list);
-  const picks = (tier === "soon" ? soonPicks() : digest.picks?.[tier] || []).filter(visible);
+  const picks = (tier === "discover" ? discoveryPicks() : tier === "soon" ? soonPicks() : digest.picks?.[tier] || []).filter(visible);
   document.getElementById("count").textContent = `${picks.length} pick${picks.length === 1 ? "" : "s"}`;
   if (!picks.length) return list.append(el("p", "empty", EMPTY[tier]));
+  if (tier === "discover" && !picks.some(p => p.tier === "next_big_thing")) {
+    list.append(el("p", "empty", "No Next big thing picks today. Showing You’d probably like."));
+  }
   sorted(picks).forEach((p) => list.append(renderPick(p)));
+}
+
+// Compare the displayed scores because the two raw scales differ.
+function discoveryPicks() {
+  const picks = ["next_big_thing", "would_like"]
+    .flatMap(tier => digest.picks?.[tier] || [])
+    .map(p => ({ ...p, showTier: true }));
+  // Keep the digest's ranked groups intact unless a combined sort is requested.
+  if (sortSel.value === "nbt") return picks;
+  return picks.sort((a, b) => scoreOf10(b.tier, b.score) - scoreOf10(a.tier, a.score));
 }
 
 // Soon: picks from all three tiers playing tonight or tomorrow. Tier scores are on
@@ -261,7 +281,7 @@ function renderCard(p) {
 
   // Chips: the scannable facts, led by the tier on Soon
   const chips = node.querySelector(".chips");
-  if (p.soon) chips.append(el("li", "hot", TIER_NAMES[p.tier]));
+  if (p.soon || p.showTier) chips.append(el("li", "hot", TIER_NAMES[p.tier]));
   const listeners = p.listeners ?? info.listeners;
   if (listeners != null && p.tier !== "know") chips.append(el("li", null, `${fmtCompact(listeners)} listeners`));
   for (const c of info.chips) chips.append(el("li", c.hot ? "hot" : null, c.text));
@@ -543,9 +563,8 @@ function renderShowCard(p) {
 }
 
 const sortSel = document.getElementById("sort");
-sortSel.value = store.get(SORT_KEY, "score");
 sortSel.addEventListener("change", () => {
-  store.set(SORT_KEY, sortSel.value);
+  store.set(currentTab() === "discover" ? DISCOVER_SORT_KEY : SORT_KEY, sortSel.value);
   select(currentTab());
 });
 

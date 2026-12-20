@@ -8,8 +8,8 @@ On a phone, with half a minute to spare, can I find one act worth hearing? Start
 
 | Destination | Question | First release |
 | --- | --- | --- |
-| Discover | Who should I try? | Emerging acts first, then broader taste matches. Keep the 1–10 score and named similarities visible. |
-| Shows | When can I go? | A chronological view of familiar bands including trips, with access to the full Toronto room calendar. |
+| Discover | Who should I try? | Default to NBT first. Show Next big thing followed by You’d probably like in one labelled list. Keep the 1–10 score and named similarities visible. |
+| Shows | When can I go? | A sortable list of familiar bands including trips, with access to the full Toronto room calendar. |
 | Yours | What did I want to remember? | Followed artists and rooms, hidden acts and undo. Keep existing preferences across devices. |
 
 Keep Follow independent of scoring. Respect hides everywhere. When there are no emerging picks, say so and show the broader matches without relabelling them.
@@ -20,7 +20,9 @@ Give research a separate entrance and navigation on the same site. Keep The Clim
 
 ## First comparison
 
-Use the same digest, preferences, scores and recommendation order as V1 for Discover. Compare both versions on the same phone. Try the following tasks without coaching.
+Reuse the existing typography, cards, date blocks and score treatments. Keep Best match and Soonest available on both views and remember the choice. Best match compares both tiers using their displayed 1–10 scores. Soonest orders the combined list by show time.
+
+Use the same digest, preferences, scores and recommendations as V1 for Discover. Compare both versions on the same phone. Try the following tasks without coaching.
 
 - In 30 seconds, name a pick, explain the connection to your taste and start listening.
 - Find the venue, date and ticket page without opening research.
