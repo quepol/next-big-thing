@@ -22,6 +22,13 @@ const predictions = (() => {
   const input = document.querySelector("#lookup");
   let query = "";
   function tab(t) {
+    if (t === "bands") {
+      input.removeAttribute("list");
+      input.placeholder = "Search your artists";
+      input.setAttribute("aria-label", input.placeholder);
+      input.value = myTaste.query;
+      return;
+    }
     if (t === "climb" || t === "rivers") {
       input.removeAttribute("list");
       input.placeholder = t === "rivers" ? "Search Toronto rooms" : "Search momentum";

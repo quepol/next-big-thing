@@ -152,6 +152,15 @@ async function load() {
   Yours.load().then(() => {
     rooms.followed = Yours.rooms(rooms.followed);
     select(currentTab());
+    const url = new URL(location.href);
+    const artist = url.searchParams.get("artist");
+    if (isV2 && artist && currentTab() === "discover") {
+      const name = [...document.querySelectorAll("#list .artist")].find(n => n.textContent === artist);
+      if (name) name.scrollIntoView({block: "center"});
+      else toast("This pick is no longer available.");
+      url.searchParams.delete("artist");
+      history.replaceState(null, "", url);
+    }
   });
 }
 

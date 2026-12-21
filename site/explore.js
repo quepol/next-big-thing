@@ -47,7 +47,8 @@ async function load() {
   ]);
   if (!predictions.active) renderLedger(digest);
   renderAttended(digest);
-  renderBands(digest);
+  if (predictions.active) myTaste.render(digest, bands);
+  else renderBands(digest);
   setupTabs();
   if (!research) {
     if (predictions.active) predictions.render(digest, bands);
@@ -82,7 +83,7 @@ async function load() {
     renderClimb();
   }
   document.getElementById("chartwrap").addEventListener("toggle", (e) => { if (e.target.open) renderChart(); });
-  setupLookup();
+  if (!predictions.active) setupLookup();
   setupSheet();
   showTab(state.tab); // draw whatever needed the data
   let w = document.getElementById("chart").clientWidth;
