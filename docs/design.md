@@ -53,3 +53,23 @@ iOS text inflation: `html { -webkit-text-size-adjust: 100% }` in `style.css` sto
 Home-screen icon: two beamed eighth notes, white on `#FF1493`, with the beam rising into an arrow (chosen 2026-10-18). The source is `site/icons/icon.svg`, which is also the favicon. `apple-touch-icon.png` (180px) and `favicon-32.png` are rendered from it with Playwright. All three pages link them and set `apple-mobile-web-app-title` to "NBT". There's deliberately no `theme-color`: it would tint Safari's toolbar pink. iOS caches the icon, so after a change, delete the home-screen app and add it again.
 
 The Climb's pace references (`site/data/ladder_study.json`, written by `research/ladder_study.py`): the "for pace" box gives each aughts favourite's time from a small room to 2,300+, and the "from first show" chart draws them as dashed staircases (biggest room so far, the same rule as the bands' lines). Long setlist.fm venue names are shortened with `VENUE_NICK` in `explore.js`. Labels that would land on top of each other are spaced apart.
+
+## V2 preference persistence
+
+The browser keeps a working profile in `nbt.yours` and a queue of edits in
+`nbt.yours.pending`. Follow, Hide, Undo and room membership changes work without
+a key. A fresh profile read replays pending edits over the remote data. Adding a
+GitHub key publishes those pending preferences to the public profile. The queue
+is local to the browser origin, so edits made on the private preview do not
+automatically move to GitHub Pages.
+
+A keyed write reads the latest profile and uses its SHA. Conflicts trigger a
+fresh read and replay. Only acknowledged edits leave the queue. Failed writes
+retry when the app loads, the browser comes online, or another change is made.
+Backstage only reads preferences. Clearing browser storage loses pending edits.
+
+Show bookmarks remain in `nbt.saved.local` unless the user enables public
+bookmark sync. Turning it off copies bookmarks locally and drops unsent bookmark
+edits. It cannot retract an in-flight write or remove published history.
+
+Run `node tests/yours.test.js` for isolated profile tests with a fake remote.

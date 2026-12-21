@@ -269,6 +269,7 @@ const shortlist = (() => {
     if (syncing()) {
       store.set(localKey, Yours.saved());
       store.set(syncKey, false);
+      Yours.stopSavedSync();
     }
   }
 

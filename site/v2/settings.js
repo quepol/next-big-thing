@@ -4,9 +4,9 @@ const preferences = (() => {
   const find = selector => panel.querySelector(selector);
   const status = {
     local: "Loading profile…", synced: "Synced with GitHub", saving: "Saving…",
-    nokey: "No GitHub key on this device",
+    nokey: "Preferences saved on this device",
     badkey: "Check your GitHub key and repository permissions.",
-    error: "Couldn’t reach GitHub. Showing this device’s copy."
+    error: "GitHub unavailable. Changes stay here until sync succeeds."
   };
 
   const groups = [...panel.querySelectorAll("[data-group]")];

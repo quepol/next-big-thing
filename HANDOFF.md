@@ -69,3 +69,11 @@ Already decided, don't re-ask:
 - **#5:** follows, the watchlist and alerts; moving votes and follows out of the browser.
 - **#13:** per-deploy version tag so phones never run stale scripts.
 - **#7:** bigger feature ideas: email digest, a musicals tier, DICE/box-office rooms, and the plan for a public version (talk first).
+
+### V2 review on redesign/v2
+
+V2 opens at `v2/` and Backstage at `explore.html?v2`. V1 still opens at the root.
+The review covered reloads, navigation, network failures, delayed Backstage
+search and small phones. See docs/design.md for the sync model. Before migration,
+check Apple playback on a real phone and GitHub sync across devices. The local
+tests mock both external services. No main deployment or V1 archive yet.

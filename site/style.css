@@ -348,7 +348,7 @@ td.date, th.date { white-space: nowrap; }
 .roomchip { font: inherit; font-size: 13px; padding: 5px 10px; border-radius: 999px; border: 1px solid var(--line); background: var(--surface); color: var(--text); cursor: pointer; }
 .roomchip .n { color: var(--muted); font-variant-numeric: tabular-nums; }
 .roomchip[aria-pressed="true"] { background: var(--surface-2); border-color: var(--accent-fill); font-weight: 600; }
-.roomadd { font: inherit; font-size: 13px; padding: 4px 6px; border: 1px solid var(--line); border-radius: 4px; background: var(--surface); color: var(--text); }
+.roomadd { max-width: 100%; min-width: 0; font: inherit; font-size: 13px; padding: 4px 6px; border: 1px solid var(--line); border-radius: 4px; background: var(--surface); color: var(--text); }
 .roompanel { background: var(--surface); border: 1px solid var(--line); border-radius: 6px; padding: 12px 14px; }
 .roomhead { display: flex; align-items: baseline; justify-content: space-between; gap: 10px; }
 .roomhead h3 { margin: 0; font-size: 17px; }

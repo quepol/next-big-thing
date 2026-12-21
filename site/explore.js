@@ -49,9 +49,9 @@ async function load() {
   renderAttended(digest);
   if (predictions.active) myTaste.render(digest, bands);
   else renderBands(digest);
-  setupTabs();
   if (!research) {
     if (predictions.active) predictions.render(digest, bands);
+    setupTabs();
     document.getElementById("chart").append(el("p", "empty", "No research data yet."));
     return;
   }
@@ -85,7 +85,7 @@ async function load() {
   document.getElementById("chartwrap").addEventListener("toggle", (e) => { if (e.target.open) renderChart(); });
   if (!predictions.active) setupLookup();
   setupSheet();
-  showTab(state.tab); // draw whatever needed the data
+  setupTabs();
   let w = document.getElementById("chart").clientWidth;
   window.addEventListener("resize", () => {
     const nw = document.getElementById("chart").clientWidth;
@@ -290,7 +290,13 @@ function setupTabs() {
     if (stuck) window.scrollTo({ top: document.getElementById("tabbar-mark").getBoundingClientRect().top + window.scrollY });
   });
   window.addEventListener("hashchange", () => { const t = fromHash(); if (TABS_X.includes(t)) showTab(t); });
+  // The search box is interactive while the data files are still loading.
+  const typed = lookup.value;
   showTab(initial);
+  if (predictions.active && typed) {
+    lookup.value = typed;
+    lookup.dispatchEvent(new Event("input", { bubbles: true }));
+  }
 }
 
 function showTab(t) {

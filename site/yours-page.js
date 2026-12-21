@@ -13,7 +13,7 @@
   const STATUS = {
     synced: "Saved to GitHub. Every device sees these lists.",
     saving: "Saving…",
-    nokey: "Showing the saved lists. To change them from this device, add a GitHub key below.",
+    nokey: "Changes stay in this browser. Adding a GitHub key publishes pending preferences to the public profile.",
     error: "Couldn't reach GitHub. Changes are kept on this device and saved next time.",
     badkey: "GitHub didn't accept this device's key: it may have expired, or lack Contents: read and write for this repo. Changes are kept on this device until a new key is saved.",
     local: "Loading…",
