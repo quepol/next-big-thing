@@ -70,9 +70,9 @@ Already decided, don't re-ask:
 - **#13:** per-deploy version tag so phones never run stale scripts.
 - **#7:** bigger feature ideas: email digest, a musicals tier, DICE/box-office rooms, and the plan for a public version (talk first).
 
-### V2 migration preview on redesign/v2
+### V2 launch
 
 Root opens V2, v1/ opens Classic. See docs/design.md for routing and rollback.
-No main deployment yet. Daily Apple matching is approved for both Discover tiers.
+Rollback tag pre-v2-857313b is the second parent of the launch merge. Daily Apple matching is approved for both Discover tiers.
 Test live GitHub sync in the existing Home Screen
 app after switching. Local tests mock external services.
