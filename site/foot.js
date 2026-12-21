@@ -3,7 +3,7 @@
 // page is research, so it's linked only from Backstage.
 
 (() => {
-  const PAGES = [["picks", "./", "Picks"], ["yours", "yours.html", "Yours"], ["explore", "explore.html", "Backstage"]];
+  const PAGES = [["picks", "v1/", "Picks"], ["yours", "yours.html", "Yours"], ["explore", "explore.html", "Backstage"]];
   const THEME_KEY = "nbt.theme";
   const STALE_MS = 60 * 60 * 1000;
   const ICONS = {
@@ -23,13 +23,13 @@
   const backstage = ["explore", "sf"].includes(here) && new URLSearchParams(location.search).has("v2");
   if (backstage && here === "sf") {
     const [home, back] = document.querySelectorAll(".crumb a");
-    home.href = "v2/";
+    home.href = "./";
     home.textContent = "← Next Big Thing";
     back.href = "explore.html?v2#rivers";
   }
   const pages = here === "v2" || backstage ? [
-    ["discover", "v2/#discover", "Discover"], ["shows", "v2/#soon", "Shows"],
-    ["saved", "v2/#saved", "Yours"], ["explore", "explore.html?v2#predictions", "Backstage"],
+    ["discover", "./#discover", "Discover"], ["shows", "./#soon", "Shows"],
+    ["saved", "./#saved", "Yours"], ["explore", "explore.html?v2#predictions", "Backstage"],
   ] : PAGES;
   for (const [key, href, label] of pages) {
     const a = document.createElement("a");
@@ -127,7 +127,14 @@
   code.href = "https://github.com/quepol/next-big-thing";
   code.innerHTML = '<svg viewBox="0 0 16 16" aria-hidden="true"><path d="M8 0C3.58 0 0 3.58 0 8c0 3.54 2.29 6.53 5.47 7.59.4.07.55-.17.55-.38 0-.19-.01-.82-.01-1.49-2.01.37-2.53-.49-2.69-.94-.09-.23-.48-.94-.82-1.13-.28-.15-.68-.52-.01-.53.63-.01 1.08.58 1.23.82.72 1.21 1.87.87 2.33.66.07-.52.28-.87.51-1.07-1.78-.2-3.64-.89-3.64-3.95 0-.87.31-1.59.82-2.15-.08-.2-.36-1.02.08-2.12 0 0 .67-.21 2.2.82.64-.18 1.32-.27 2-.27.68 0 1.36.09 2 .27 1.53-1.04 2.2-.82 2.2-.82.44 1.1.16 1.92.08 2.12.51.56.82 1.27.82 2.15 0 3.07-1.87 3.75-3.65 3.95.29.25.54.73.54 1.48 0 1.07-.01 1.93-.01 2.2 0 .21.15.46.55.38A8.013 8.013 0 0 0 16 8c0-4.42-3.58-8-8-8z"/></svg>Code on GitHub';
 
-  foot.replaceChildren(mark, nav, row, code);
+  const modern = here === "v2" || backstage;
+  const version = document.createElement("a");
+  version.className = "foot-code";
+  version.href = modern ? "v1/" : "./";
+  version.textContent = modern ? "Classic" : "Next Big Thing";
+  const links = document.createElement("div");
+  links.append(version, " · ", code);
+  foot.replaceChildren(mark, nav, row, links);
 
   // Reopening the app after an hour or more reloads it on its own.
   const refreshIfStale = () => { if (Date.now() - loadedAt > STALE_MS) refresh(); };

@@ -89,7 +89,7 @@ const myTaste = (() => {
       for (const link of links.get(norm(r.artist)) || []) {
         const line = el("div","momentum-next");
         const a = el("a","tickets",link.artist + " ›");
-        a.href = "v2/?artist=" + encodeURIComponent(link.artist) + "#discover";
+        a.href = "./?artist=" + encodeURIComponent(link.artist) + "#discover";
         line.append(el("span","","Discover"),a);
         a.title = "Similarity " + link.weight;
         item.append(line);

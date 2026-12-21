@@ -172,7 +172,7 @@ const shortlist = (() => {
       list.append(names);
     }
     const manage = el("a", "manage-follows", "Manage followed artists");
-    manage.href = "v2/#settings-follow";
+    manage.href = "./#settings-follow";
     list.append(manage);
   }
 
@@ -292,7 +292,7 @@ const shortlist = (() => {
       settings.append(toggle);
     } else {
       const setup = el("a", "", "Set up GitHub access");
-      setup.href = "v2/#settings";
+      setup.href = "./#settings";
       setup.onclick = e => {
         e.preventDefault();
         preferences.open("#keybox");

@@ -82,7 +82,7 @@ const venueGuide = (() => {
           const next = shows[0];
           const date = new Date(next.starts_at).toLocaleDateString(undefined, {month:"short",day:"numeric"});
           const link = el("a", "tickets", shows.length + (shows.length === 1 ? " show" : " shows") + " ›");
-          link.href = "v2/?room=" + encodeURIComponent(key) + "#rooms";
+          link.href = "./?room=" + encodeURIComponent(key) + "#rooms";
           link.setAttribute("aria-label", "View shows at " + venue.name);
           const line = el("div", "momentum-next");
           line.append(el("span", "", date + " · " + next.acts[0].artist), link);

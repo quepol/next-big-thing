@@ -3,7 +3,7 @@ const predictions = (() => {
   if (!active) return { active };
   document.body.classList.add("backstage");
   const home = document.querySelector(".crumb a");
-  home.href = "v2/";
+  home.href = "./";
   home.textContent = "← Next Big Thing";
   home.parentElement.replaceChildren(home);
   document.querySelector("#tab-rivers a")?.setAttribute("href", "venues.html?v2");

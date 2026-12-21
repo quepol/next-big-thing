@@ -73,3 +73,17 @@ bookmark sync. Turning it off copies bookmarks locally and drops unsent bookmark
 edits. It cannot retract an in-flight write or remove published history.
 
 Run `node tests/yours.test.js` for isolated profile tests with a fake remote.
+
+## Homepage migration
+
+The root loads Discover on first use and remembers the last V2 tab. Classic
+lives at v1/ with a parent base URL so both versions read the same assets and
+digest. Keep Classic research at explore.html and V2 Backstage at explore.html?v2.
+The v2/ entry redirects to the root with its query and hash intact. Old
+#next_big_thing and #would_like bookmarks reopen the corresponding Classic list.
+Both versions use the existing origin, profile, token and theme keys.
+
+Before launch, tag the current main commit and integrate the latest daily data.
+To roll back, revert the isolated migration merge on main, retaining later
+snapshots, profile edits and site/data updates. Verify the Pages deploy and
+the next scheduled run. Never reset main to the tag.

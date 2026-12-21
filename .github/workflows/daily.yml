@@ -93,7 +93,7 @@ jobs:
           fi
           python -m nbt run
       - name: Match Discover tracks on Apple Music
-        if: env.DEPLOY_ONLY != 'true' && steps.fresh.outputs.skip != 'true'
+        if: vars.APPLE_TRACK_MATCHING == 'true' && env.DEPLOY_ONLY != 'true' && steps.fresh.outputs.skip != 'true'
         continue-on-error: true
         run: python -m nbt.apple
       # Rebase onto whatever landed on main during the run, so the push isn't

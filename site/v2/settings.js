@@ -25,7 +25,7 @@ const preferences = (() => {
     const group = groups.find(g => g.dataset.group === kind);
     const view = el("section", "management");
     const back = el("a", "manage-follows", "‹ Settings");
-    back.href = "v2/#settings";
+    back.href = "./#settings";
     const title = el("h2", "week-title", group.firstChild.textContent);
     const count = el("span");
     count.setAttribute("aria-live", "polite");
