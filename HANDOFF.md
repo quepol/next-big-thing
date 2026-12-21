@@ -73,6 +73,6 @@ Already decided, don't re-ask:
 ### V2 migration preview on redesign/v2
 
 Root opens V2, v1/ opens Classic. See docs/design.md for routing and rollback.
-No main deployment yet. Keep APPLE_TRACK_MATCHING disabled pending approval
-for broader artist lookups. Test live GitHub sync in the existing Home Screen
+No main deployment yet. Daily Apple matching is approved for both Discover tiers.
+Test live GitHub sync in the existing Home Screen
 app after switching. Local tests mock external services.
