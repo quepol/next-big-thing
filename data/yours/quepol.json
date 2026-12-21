@@ -76,5 +76,33 @@
     "history toronto",
     "danforth music hall",
     "drake hotel"
-  ]
+  ],
+  "saved": {
+    "tm:1A8Zk4JGkeMuN4z": {
+      "id": "tm:1A8Zk4JGkeMuN4z",
+      "artist": "Ani DiFranco",
+      "starts_at": "2027-02-03T19:00:00",
+      "lineup": [
+        "Ani DiFranco",
+        "Sweet Petunia"
+      ],
+      "url": "https://www.ticketmaster.ca/ani-difranco-toronto-ontario-02-03-2027/event/10006566B7363578",
+      "venue": {
+        "name": "The Concert Hall",
+        "city": "Toronto"
+      }
+    },
+    "tm:1k7ZvPfvGA29JEO": {
+      "id": "tm:1k7ZvPfvGA29JEO",
+      "artist": "CHVRCHES",
+      "starts_at": "2027-02-23T19:00:00",
+      "lineup": [
+        "CHVRCHES"
+      ],
+      "url": "https://www.ticketmaster.ca/chvrches-live-2027-toronto-ontario-02-23-2027/event/100065501F5E69E0",
+      "venue": {
+        "name": "History Toronto"
+      }
+    }
+  }
 }
