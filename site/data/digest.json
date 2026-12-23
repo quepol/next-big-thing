@@ -6174,29 +6174,6 @@
     {
       "acts": [
         {
-          "affinity": 0.0027,
-          "artist": "Night Lovell",
-          "listeners": 603738,
-          "why": "tags match your taste: trap, all"
-        },
-        {
-          "affinity": 0.0,
-          "artist": "1nonly",
-          "listeners": 773032
-        }
-      ],
-      "id": "tm:1A8ZkfzGkdO2XVY",
-      "region": "Toronto",
-      "starts_at": "2026-12-22T19:00:00",
-      "url": "https://www.ticketmaster.ca/night-lovell-toronto-ontario-12-22-2026/event/10006538E03FED30",
-      "venue": {
-        "capacity": 1400,
-        "name": "The Danforth Music Hall"
-      }
-    },
-    {
-      "acts": [
-        {
           "affinity": 0.0,
           "artist": "Michael White & the White - Tribute To Led Zeppelin"
         }
@@ -7092,6 +7069,23 @@
     {
       "acts": [
         {
+          "affinity": 0.0,
+          "artist": "Cristina Lazic",
+          "listeners": 3625
+        }
+      ],
+      "id": "tm:rZ7HnEZ1A47zad",
+      "region": "Toronto",
+      "starts_at": "2027-01-09T22:00:00",
+      "url": "https://www.ticketweb.ca/event/cristina-lazic-4am-license-coda-tickets/15138243",
+      "venue": {
+        "capacity": 700,
+        "name": "CODA"
+      }
+    },
+    {
+      "acts": [
+        {
           "affinity": 0.0136,
           "artist": "Wooli",
           "listeners": 75841,
@@ -7612,6 +7606,22 @@
     {
       "acts": [
         {
+          "affinity": 0.0,
+          "artist": "Bangerz Only: 2010s Dance Party at Sneaky Dee's - Jan 16 2027"
+        }
+      ],
+      "id": "tm:rZ7HnEZ1A4740S",
+      "region": "Toronto",
+      "starts_at": "2027-01-16T22:30:00",
+      "url": "https://www.ticketweb.ca/event/bangerz-only-2010s-dance-party-sneaky-dees-concert-venue-tickets/15115933",
+      "venue": {
+        "capacity": 300,
+        "name": "Sneaky Dee's Concert Venue"
+      }
+    },
+    {
+      "acts": [
+        {
           "affinity": 0.3312,
           "artist": "Anna Von Hausswolff",
           "listeners": 290731,
@@ -7917,6 +7927,24 @@
     {
       "acts": [
         {
+          "affinity": 0.017,
+          "artist": "Third Party",
+          "listeners": 94994,
+          "why": "similar to Avicii (0.13)"
+        }
+      ],
+      "id": "tm:rZ7HnEZ1A47kFK",
+      "region": "Toronto",
+      "starts_at": "2027-01-22T22:30:00",
+      "url": "https://www.ticketweb.ca/event/third-party-dprtmnt-tickets/15106213",
+      "venue": {
+        "capacity": null,
+        "name": "DPRTMNT"
+      }
+    },
+    {
+      "acts": [
+        {
           "affinity": 0.0,
           "artist": "Emo Night Toronto at Sneaky Dee's"
         }
@@ -7993,6 +8021,22 @@
       "venue": {
         "capacity": null,
         "name": "The Cave"
+      }
+    },
+    {
+      "acts": [
+        {
+          "affinity": 0.0,
+          "artist": "Smile- The Ultimate 90's Experience, Just Say Maybe: A Tribute To The Smashing Pumpkins"
+        }
+      ],
+      "id": "tm:rZ7HnEZ1A47sxd",
+      "region": "Toronto",
+      "starts_at": "2027-01-23T19:00:00",
+      "url": "https://www.ticketweb.ca/event/smile-the-ultimate-90s-rockpile-rock-bar-tickets/15131883",
+      "venue": {
+        "capacity": 350,
+        "name": "Rockpile Rock Bar"
       }
     },
     {
@@ -8077,6 +8121,22 @@
       "venue": {
         "capacity": 200,
         "name": "Hard Luck Bar"
+      }
+    },
+    {
+      "acts": [
+        {
+          "affinity": 0.0,
+          "artist": "Indie Sleaze Dance Party at Sneaky Dee's - Jan 23 2027"
+        }
+      ],
+      "id": "tm:rZ7HnEZ1A4740d",
+      "region": "Toronto",
+      "starts_at": "2027-01-23T22:30:00",
+      "url": "https://www.ticketweb.ca/event/indie-sleaze-dance-party-at-sneaky-dees-concert-venue-tickets/15115903",
+      "venue": {
+        "capacity": 300,
+        "name": "Sneaky Dee's Concert Venue"
       }
     },
     {
@@ -8191,6 +8251,12 @@
           "artist": "The Womack Sisters",
           "listeners": 26866,
           "why": "similar to Meshell Ndegeocello (0.52), Leon Bridges (0.42), Alabama Shakes (0.35)"
+        },
+        {
+          "affinity": 0.0568,
+          "artist": "The Charities",
+          "listeners": 95308,
+          "why": "tags match your taste: rnb, soul, funk"
         }
       ],
       "id": "tm:16vZZ_9r6G7M3H1",
@@ -8910,6 +8976,23 @@
       "acts": [
         {
           "affinity": 0.0,
+          "artist": "Twilight Symphony",
+          "listeners": 1707
+        }
+      ],
+      "id": "tm:rZ7HnEZ1A4vIvN",
+      "region": "Toronto",
+      "starts_at": "2027-02-05T19:30:00",
+      "url": "https://www.ticketweb.ca/event/twilight-symphony-rock-casa-loma-tickets/15068063",
+      "venue": {
+        "capacity": null,
+        "name": "Casa Loma"
+      }
+    },
+    {
+      "acts": [
+        {
+          "affinity": 0.0,
           "artist": "Yamato Drummers of Japan",
           "listeners": 2
         }
@@ -9170,6 +9253,23 @@
       "venue": {
         "capacity": null,
         "name": "The Arena at Pickering Casino Resort"
+      }
+    },
+    {
+      "acts": [
+        {
+          "affinity": 0.0,
+          "artist": "Twilight Symphony",
+          "listeners": 1707
+        }
+      ],
+      "id": "tm:rZ7HnEZ1A4vI7S",
+      "region": "Toronto",
+      "starts_at": "2027-02-06T19:30:00",
+      "url": "https://www.ticketweb.ca/event/twilight-symphony-broadway-casa-loma-tickets/15068133",
+      "venue": {
+        "capacity": null,
+        "name": "Casa Loma"
       }
     },
     {
@@ -9554,6 +9654,23 @@
       "acts": [
         {
           "affinity": 0.0,
+          "artist": "WARMACHINE",
+          "listeners": 7678
+        }
+      ],
+      "id": "tm:rZ7HnEZ1A47gxK",
+      "region": "Toronto",
+      "starts_at": "2027-02-12T19:00:00",
+      "url": "https://www.ticketweb.ca/event/warmachine-rockpile-rock-bar-tickets/15135893",
+      "venue": {
+        "capacity": 350,
+        "name": "Rockpile Rock Bar"
+      }
+    },
+    {
+      "acts": [
+        {
+          "affinity": 0.0,
           "artist": "NieR: Orchestra Concert",
           "listeners": 3
         }
@@ -9565,6 +9682,23 @@
       "venue": {
         "capacity": 3191,
         "name": "Meridian Hall"
+      }
+    },
+    {
+      "acts": [
+        {
+          "affinity": 0.0,
+          "artist": "Twilight Symphony",
+          "listeners": 1707
+        }
+      ],
+      "id": "tm:rZ7HnEZ1A4vIed",
+      "region": "Toronto",
+      "starts_at": "2027-02-12T19:30:00",
+      "url": "https://www.ticketweb.ca/event/twilight-symphony-rock-casa-loma-tickets/15068083",
+      "venue": {
+        "capacity": null,
+        "name": "Casa Loma"
       }
     },
     {
@@ -9716,6 +9850,23 @@
       "acts": [
         {
           "affinity": 0.0,
+          "artist": "Twilight Symphony",
+          "listeners": 1707
+        }
+      ],
+      "id": "tm:rZ7HnEZ1A47dCK",
+      "region": "Toronto",
+      "starts_at": "2027-02-13T18:30:00",
+      "url": "https://www.ticketweb.ca/event/twilight-symphony-broadway-casa-loma-tickets/15103393",
+      "venue": {
+        "capacity": null,
+        "name": "Casa Loma"
+      }
+    },
+    {
+      "acts": [
+        {
+          "affinity": 0.0,
           "artist": "Jane's Party",
           "listeners": 40977
         }
@@ -9801,6 +9952,23 @@
     {
       "acts": [
         {
+          "affinity": 0.0,
+          "artist": "Twilight Symphony",
+          "listeners": 1707
+        }
+      ],
+      "id": "tm:rZ7HnEZ1A47dod",
+      "region": "Toronto",
+      "starts_at": "2027-02-13T21:00:00",
+      "url": "https://www.ticketweb.ca/event/twilight-symphony-rock-casa-loma-tickets/15103443",
+      "venue": {
+        "capacity": null,
+        "name": "Casa Loma"
+      }
+    },
+    {
+      "acts": [
+        {
           "affinity": 0.004,
           "artist": "Obskur",
           "listeners": 381557,
@@ -9866,6 +10034,23 @@
       "venue": {
         "capacity": 500,
         "name": "Jane Mallett Theatre"
+      }
+    },
+    {
+      "acts": [
+        {
+          "affinity": 0.0,
+          "artist": "Twilight Symphony",
+          "listeners": 1707
+        }
+      ],
+      "id": "tm:rZ7HnEZ1A47d8d",
+      "region": "Toronto",
+      "starts_at": "2027-02-14T18:30:00",
+      "url": "https://www.ticketweb.ca/event/twilight-symphony-broadway-casa-loma-tickets/15103403",
+      "venue": {
+        "capacity": null,
+        "name": "Casa Loma"
       }
     },
     {
@@ -9988,6 +10173,23 @@
       "venue": {
         "capacity": 50000,
         "name": "Rogers Centre"
+      }
+    },
+    {
+      "acts": [
+        {
+          "affinity": 0.0,
+          "artist": "Twilight Symphony",
+          "listeners": 1707
+        }
+      ],
+      "id": "tm:rZ7HnEZ1A47doK",
+      "region": "Toronto",
+      "starts_at": "2027-02-14T21:00:00",
+      "url": "https://www.ticketweb.ca/event/twilight-symphony-rock-casa-loma-tickets/15103453",
+      "venue": {
+        "capacity": null,
+        "name": "Casa Loma"
       }
     },
     {
@@ -10266,13 +10468,13 @@
         {
           "affinity": 0.0158,
           "artist": "Galdive",
-          "listeners": 195855,
+          "listeners": 197176,
           "why": "tags match your taste: chillout, indie pop, dream pop"
         },
         {
           "affinity": 0.1067,
           "artist": "rum.gold",
-          "listeners": 146789,
+          "listeners": 147030,
           "why": "tags match your taste: singer-songwriter, soul, rnb"
         }
       ],
@@ -10290,7 +10492,7 @@
         {
           "affinity": 0.028,
           "artist": "Romare",
-          "listeners": 328062,
+          "listeners": 328706,
           "why": "similar to Caribou (0.52)"
         }
       ],
@@ -10319,6 +10521,23 @@
       "venue": {
         "capacity": 300,
         "name": "The Garrison"
+      }
+    },
+    {
+      "acts": [
+        {
+          "affinity": 0.0,
+          "artist": "Twilight Symphony",
+          "listeners": 1707
+        }
+      ],
+      "id": "tm:rZ7HnEZ1A4vI7d",
+      "region": "Toronto",
+      "starts_at": "2027-02-19T19:30:00",
+      "url": "https://www.ticketweb.ca/event/twilight-symphony-rock-casa-loma-tickets/15068103",
+      "venue": {
+        "capacity": null,
+        "name": "Casa Loma"
       }
     },
     {
@@ -10416,6 +10635,23 @@
       "venue": {
         "capacity": 350,
         "name": "Rockpile Rock Bar"
+      }
+    },
+    {
+      "acts": [
+        {
+          "affinity": 0.0,
+          "artist": "Twilight Symphony",
+          "listeners": 1707
+        }
+      ],
+      "id": "tm:rZ7HnEZ1A4vIAK",
+      "region": "Toronto",
+      "starts_at": "2027-02-20T19:30:00",
+      "url": "https://www.ticketweb.ca/event/twilight-symphony-broadway-casa-loma-tickets/15068153",
+      "venue": {
+        "capacity": null,
+        "name": "Casa Loma"
       }
     },
     {
@@ -10883,16 +11119,14 @@
     {
       "acts": [
         {
-          "affinity": 0.1922,
-          "artist": "quickly, quickly",
-          "listeners": 362284,
-          "why": "similar to Derby (1.00), Bon Iver (0.34), Tennis (0.28)"
+          "affinity": 0.0,
+          "artist": "quickly, quickly Tour"
         }
       ],
       "id": "tm:rZ7HnEZ1AfoA8V",
       "region": "Toronto",
       "starts_at": "2027-02-25T19:30:00",
-      "url": "https://www.ticketweb.ca/event/quickly-quickly-with-special-guests-the-dance-cave-tickets/14445434",
+      "url": "https://www.ticketweb.ca/event/quickly-quickly-tour-the-dance-cave-tickets/14445434",
       "venue": {
         "capacity": 400,
         "name": "The Dance Cave"
@@ -10982,6 +11216,23 @@
       "venue": {
         "capacity": 1400,
         "name": "The Danforth Music Hall"
+      }
+    },
+    {
+      "acts": [
+        {
+          "affinity": 0.0,
+          "artist": "Twilight Symphony",
+          "listeners": 1707
+        }
+      ],
+      "id": "tm:rZ7HnEZ1A4vIvS",
+      "region": "Toronto",
+      "starts_at": "2027-02-26T19:30:00",
+      "url": "https://www.ticketweb.ca/event/twilight-symphony-rock-casa-loma-tickets/15068073",
+      "venue": {
+        "capacity": null,
+        "name": "Casa Loma"
       }
     },
     {
@@ -11289,6 +11540,23 @@
       "venue": {
         "capacity": 350,
         "name": "Rockpile Rock Bar"
+      }
+    },
+    {
+      "acts": [
+        {
+          "affinity": 0.0,
+          "artist": "Twilight Symphony",
+          "listeners": 1707
+        }
+      ],
+      "id": "tm:rZ7HnEZ1A4vIAd",
+      "region": "Toronto",
+      "starts_at": "2027-02-27T19:30:00",
+      "url": "https://www.ticketweb.ca/event/twilight-symphony-broadway-casa-loma-tickets/15068143",
+      "venue": {
+        "capacity": null,
+        "name": "Casa Loma"
       }
     },
     {
@@ -11939,6 +12207,23 @@
       "acts": [
         {
           "affinity": 0.0,
+          "artist": "Twilight Symphony",
+          "listeners": 1707
+        }
+      ],
+      "id": "tm:rZ7HnEZ1A4vIeK",
+      "region": "Toronto",
+      "starts_at": "2027-03-05T19:30:00",
+      "url": "https://www.ticketweb.ca/event/twilight-symphony-rock-casa-loma-tickets/15068093",
+      "venue": {
+        "capacity": null,
+        "name": "Casa Loma"
+      }
+    },
+    {
+      "acts": [
+        {
+          "affinity": 0.0,
           "artist": "Michael Jackson  - Legacy"
         }
       ],
@@ -12127,6 +12412,23 @@
       "venue": {
         "capacity": 2500,
         "name": "History Toronto"
+      }
+    },
+    {
+      "acts": [
+        {
+          "affinity": 0.0,
+          "artist": "Twilight Symphony",
+          "listeners": 1707
+        }
+      ],
+      "id": "tm:rZ7HnEZ1A4vIAS",
+      "region": "Toronto",
+      "starts_at": "2027-03-06T19:30:00",
+      "url": "https://www.ticketweb.ca/event/twilight-symphony-broadway-casa-loma-tickets/15068173",
+      "venue": {
+        "capacity": null,
+        "name": "Casa Loma"
       }
     },
     {
@@ -14205,13 +14507,206 @@
         "capacity": 250,
         "name": "The Drake Hotel"
       }
+    },
+    {
+      "acts": [
+        {
+          "affinity": 0.1268,
+          "artist": "Luke Chiang",
+          "listeners": 368810,
+          "why": "similar to Justin Bieber (0.42), Bruno Mars (0.36)"
+        }
+      ],
+      "id": "tm:16vZZ_b8FG7sElJ",
+      "region": "Toronto",
+      "starts_at": "2027-03-22T18:30:00",
+      "url": "https://www.ticketmaster.ca/luke-chiang-toronto-ontario-03-22-2027/event/1000658408C67AE6",
+      "venue": {
+        "capacity": 1400,
+        "name": "The Danforth Music Hall"
+      }
+    },
+    {
+      "acts": [
+        {
+          "affinity": 0.0002,
+          "artist": "Beast In Black",
+          "listeners": 213991,
+          "why": "tags match your taste: metal, hard rock"
+        },
+        {
+          "affinity": 0.0023,
+          "artist": "Gloryhammer",
+          "listeners": 161171,
+          "why": "tags match your taste: scottish, metal, scotland"
+        }
+      ],
+      "id": "tm:1A8Zk4KGkdOjl3V",
+      "region": "Toronto",
+      "starts_at": "2027-03-22T19:00:00",
+      "url": "https://www.ticketmaster.ca/beast-in-black-toronto-ontario-03-22-2027/event/10006553E072B4B4",
+      "venue": {
+        "capacity": 900,
+        "name": "The Opera House"
+      }
+    },
+    {
+      "acts": [
+        {
+          "affinity": 0.0,
+          "artist": "Skeete",
+          "listeners": 60579
+        }
+      ],
+      "id": "tm:1A8ZkpeGkeE2JW4",
+      "region": "Toronto",
+      "starts_at": "2027-03-22T19:00:00",
+      "url": "https://www.ticketmaster.ca/skeete-unfinished-business-tour-toronto-ontario-03-22-2027/event/10006582A73E6F55",
+      "venue": {
+        "capacity": 250,
+        "name": "The Drake Hotel"
+      }
+    },
+    {
+      "acts": [
+        {
+          "affinity": 0.0,
+          "artist": "Castlevania Orchestral Concert"
+        }
+      ],
+      "id": "tm:1A8Zk4zGkdRZqB4",
+      "region": "Toronto",
+      "starts_at": "2027-03-22T20:00:00",
+      "url": "https://www.ticketmaster.ca/castlevania-40th-anniversary-an-orchestral-concert-toronto-ontario-03-22-2027/event/10006578EF01DE95",
+      "venue": {
+        "capacity": 3191,
+        "name": "Meridian Hall"
+      }
+    },
+    {
+      "acts": [
+        {
+          "affinity": 0.0012,
+          "artist": "Boundaries",
+          "listeners": 107489,
+          "why": "tags match your taste: hardcore, metalcore, hardcore punk"
+        },
+        {
+          "affinity": 0.0006,
+          "artist": "Spite",
+          "listeners": 109130,
+          "why": "tags match your taste: hardcore, metal, hardcore punk"
+        },
+        {
+          "affinity": 0.0496,
+          "artist": "The Callous Daoboys",
+          "listeners": 101750,
+          "why": "similar to The Dillinger Escape Plan (0.54)"
+        }
+      ],
+      "id": "tm:1AvZZ_bGkln3n6T",
+      "region": "Toronto",
+      "starts_at": "2027-03-23T18:00:00",
+      "url": "https://www.ticketmaster.ca/boundaries-toronto-ontario-03-23-2027/event/1000658AEA4AA1FF",
+      "venue": {
+        "capacity": 1400,
+        "name": "The Danforth Music Hall"
+      }
+    },
+    {
+      "acts": [
+        {
+          "affinity": 0.0442,
+          "artist": "Priya Ragu",
+          "listeners": 79279,
+          "why": "tags match your taste: rnb, soul"
+        }
+      ],
+      "id": "tm:1avZZ_p70oaZdC25",
+      "region": "Toronto",
+      "starts_at": "2027-03-23T19:00:00",
+      "url": "https://www.ticketmaster.ca/priya-ragu-toronto-ontario-03-23-2027/event/1000656124449DEA",
+      "venue": {
+        "capacity": 575,
+        "name": "The Mod Club"
+      }
+    },
+    {
+      "acts": [
+        {
+          "affinity": 0.0,
+          "artist": "Skeete",
+          "listeners": 60579
+        }
+      ],
+      "id": "tm:1A8Zk4YGkdLvCUY",
+      "region": "Toronto",
+      "starts_at": "2027-03-23T19:00:00",
+      "url": "https://www.ticketmaster.ca/skeete-unfinished-business-tour-toronto-ontario-03-23-2027/event/10006570DF04EDB0",
+      "venue": {
+        "capacity": 250,
+        "name": "The Drake Hotel"
+      }
+    },
+    {
+      "acts": [
+        {
+          "affinity": 0.0,
+          "artist": "Saint Levant",
+          "listeners": 282803
+        }
+      ],
+      "id": "tm:177Zv0G6CEmiqt_",
+      "region": "Toronto",
+      "starts_at": "2027-03-23T19:00:00",
+      "url": "https://www.ticketmaster.ca/saint-levant-afandi-world-tour-toronto-ontario-03-23-2027/event/100064E9EEB1DA59",
+      "venue": {
+        "capacity": 2500,
+        "name": "History Toronto"
+      }
+    },
+    {
+      "acts": [
+        {
+          "affinity": 0.0887,
+          "artist": "Dayseeker",
+          "listeners": 302209,
+          "why": "similar to Spiritbox (0.62)"
+        },
+        {
+          "affinity": 0.0055,
+          "artist": "Fit for a King",
+          "listeners": 271503,
+          "why": "tags match your taste: post-hardcore, hardcore, screamo"
+        },
+        {
+          "affinity": 0.0108,
+          "artist": "Rain City Drive",
+          "listeners": 179617,
+          "why": "tags match your taste: post-hardcore, progressive rock, hard rock"
+        },
+        {
+          "affinity": 0.0111,
+          "artist": "Colorblind",
+          "listeners": 92104,
+          "why": "tags match your taste: post-hardcore, nu metal, hard rock"
+        }
+      ],
+      "id": "tm:1A8Zk4yGkd0mW_D",
+      "region": "Toronto",
+      "starts_at": "2027-03-23T19:00:00",
+      "url": "https://www.ticketmaster.ca/dayseeker-the-creature-in-the-black-toronto-ontario-03-23-2027/event/10006579E4BBD67B",
+      "venue": {
+        "capacity": 2000,
+        "name": "The Theatre at Great Canadian Toronto"
+      }
     }
   ],
-  "generated_at": "2026-12-22T10:22:13+00:00",
+  "generated_at": "2026-12-23T10:14:23+00:00",
   "ledger": [
     {
       "artist": "Earth 2 Tiffany",
-      "checked": "2026-12-22",
+      "checked": "2026-12-23",
       "event": {
         "starts_at": "2027-03-21T19:00:00",
         "url": "https://www.ticketmaster.ca/baby-bugs-toronto-ontario-03-21-2027/event/1000647EF3F4C60B",
@@ -14230,7 +14725,7 @@
     },
     {
       "artist": "Wes Parker",
-      "checked": "2026-12-22",
+      "checked": "2026-12-23",
       "event": {
         "starts_at": "2027-01-31T19:00:00",
         "url": "https://www.ticketweb.ca/event/wes-parker-the-garrison-tickets/14450274",
@@ -14248,7 +14743,7 @@
     },
     {
       "artist": "Isabel van Gelder",
-      "checked": "2026-12-22",
+      "checked": "2026-12-23",
       "event": {
         "starts_at": "2027-01-21T19:00:00",
         "url": "https://www.ticketmaster.ca/isabel-van-gelder-moved-to-the-toronto-ontario-01-21-2027/event/100064F1A5F8A3B6",
@@ -14268,7 +14763,7 @@
     },
     {
       "artist": "Tailgate",
-      "checked": "2026-12-22",
+      "checked": "2026-12-23",
       "event": {
         "starts_at": "2026-12-18T21:00:00",
         "url": "https://www.ticketweb.ca/event/tailgate-lees-palace-tickets/14437084",
@@ -14303,7 +14798,7 @@
     },
     {
       "artist": "Hockey Academy",
-      "checked": "2026-12-22",
+      "checked": "2026-12-23",
       "event": {
         "starts_at": "2026-11-20T21:00:00",
         "url": "https://www.ticketweb.ca/event/around-the-corner-presents-man-lees-palace-tickets/14395614",
@@ -14322,7 +14817,7 @@
     },
     {
       "artist": "Mad Iris",
-      "checked": "2026-12-22",
+      "checked": "2026-12-23",
       "event": {
         "starts_at": "2026-11-20T21:00:00",
         "url": "https://www.ticketweb.ca/event/around-the-corner-presents-man-lees-palace-tickets/14395614",
@@ -14341,7 +14836,7 @@
     },
     {
       "artist": "OTNES",
-      "checked": "2026-12-22",
+      "checked": "2026-12-23",
       "event": {
         "starts_at": "2026-11-10T19:00:00",
         "url": "https://www.ticketmaster.ca/donny-benet-toronto-ontario-11-10-2026/event/1000648604E0EC43",
@@ -14360,7 +14855,7 @@
     },
     {
       "artist": "comehelpglo",
-      "checked": "2026-12-22",
+      "checked": "2026-12-23",
       "event": {
         "starts_at": "2026-11-10T19:00:00",
         "url": "https://www.ticketmaster.ca/pouya-the-forever-glades-tour-toronto-ontario-11-10-2026/event/100064C9B042E9DF",
@@ -14379,7 +14874,7 @@
     },
     {
       "artist": "Jackie Evans",
-      "checked": "2026-12-22",
+      "checked": "2026-12-23",
       "event": {
         "starts_at": "2026-11-08T19:00:00",
         "url": "https://www.ticketmaster.ca/jackie-evans-toronto-ontario-11-08-2026/event/100064DEA887A585",
@@ -14398,7 +14893,7 @@
     },
     {
       "artist": "Adam Cohen",
-      "checked": "2026-12-22",
+      "checked": "2026-12-23",
       "event": {
         "starts_at": "2026-11-07T20:00:00",
         "url": "https://www.ticketmaster.ca/everybody-knows-leonard-cohen-10th-anniversary-toronto-ontario-11-07-2026/event/100064E1E1815048",
@@ -14416,7 +14911,7 @@
     },
     {
       "artist": "AHI",
-      "checked": "2026-12-22",
+      "checked": "2026-12-23",
       "event": {
         "starts_at": "2026-10-22T19:00:00",
         "url": "https://www.ticketmaster.ca/allison-russell-with-very-special-guest-toronto-ontario-10-22-2026/event/10006547B0205A80",
@@ -14434,7 +14929,7 @@
     },
     {
       "artist": "Allison Russell",
-      "checked": "2026-12-22",
+      "checked": "2026-12-23",
       "event": {
         "starts_at": "2026-10-22T19:00:00",
         "url": "https://www.ticketmaster.ca/allison-russell-with-very-special-guest-toronto-ontario-10-22-2026/event/10006547B0205A80",
@@ -14453,7 +14948,7 @@
     },
     {
       "artist": "Ally Salort",
-      "checked": "2026-12-22",
+      "checked": "2026-12-23",
       "event": {
         "starts_at": "2026-10-26T19:00:00",
         "url": "https://www.ticketmaster.ca/lexi-jayde-toronto-ontario-10-26-2026/event/1000651B953A7C3B",
@@ -14472,7 +14967,7 @@
     },
     {
       "artist": "ARK IDENTITY",
-      "checked": "2026-12-22",
+      "checked": "2026-12-23",
       "event": {
         "starts_at": "2026-11-12T19:00:00",
         "url": "https://www.ticketweb.ca/event/ark-identity-the-sound-garage-tickets/14367184",
@@ -14490,7 +14985,7 @@
     },
     {
       "artist": "Band Of Silver",
-      "checked": "2026-12-22",
+      "checked": "2026-12-23",
       "event": {
         "starts_at": "2026-10-24T18:30:00",
         "url": "https://www.ticketmaster.ca/judah-the-lion-toronto-ontario-10-24-2026/event/100064CAD5EF8D62",
@@ -14508,7 +15003,7 @@
     },
     {
       "artist": "Caity Gyorgy",
-      "checked": "2026-12-22",
+      "checked": "2026-12-23",
       "event": {
         "starts_at": "2026-12-12T19:30:00",
         "url": "https://www.ticketmaster.ca/swing-into-the-holidays-ft-caity-toronto-ontario-12-12-2026/event/100064B24B04DD11",
@@ -14526,7 +15021,7 @@
     },
     {
       "artist": "Charlotte Cornfield",
-      "checked": "2026-12-22",
+      "checked": "2026-12-23",
       "event": {
         "starts_at": "2026-12-03T20:00:00",
         "url": "https://www.ticketweb.ca/event/charlotte-cornfield-and-friendship-with-lees-palace-tickets/14903453",
@@ -14545,7 +15040,7 @@
     },
     {
       "artist": "Colorblind",
-      "checked": "2026-12-22",
+      "checked": "2026-12-23",
       "event": {
         "starts_at": "2026-11-19T18:00:00",
         "url": "https://www.ticketmaster.ca/catch-your-breath-not-broken-enough-toronto-ontario-11-19-2026/event/100064BAD77E4385",
@@ -14563,7 +15058,7 @@
     },
     {
       "artist": "Devon Gabriella",
-      "checked": "2026-12-22",
+      "checked": "2026-12-23",
       "event": {
         "starts_at": "2026-12-07T18:30:00",
         "url": "https://www.ticketmaster.ca/devon-gabriella-toronto-ontario-12-07-2026/event/100065302201E92B",
@@ -14582,7 +15077,7 @@
     },
     {
       "artist": "Field Guide",
-      "checked": "2026-12-22",
+      "checked": "2026-12-23",
       "event": {
         "starts_at": "2026-11-20T19:00:00",
         "url": "https://www.ticketmaster.ca/boy-golden-good-goddamn-another-tour-toronto-ontario-11-20-2026/event/100065168FDDA025",
@@ -14602,7 +15097,7 @@
     },
     {
       "artist": "Kes",
-      "checked": "2026-12-22",
+      "checked": "2026-12-23",
       "event": {
         "starts_at": "2026-12-18T20:00:00",
         "url": "https://www.ticketmaster.ca/kesmas-with-kes-the-band-toronto-ontario-12-18-2026/event/10006549E31674D3",
@@ -14620,7 +15115,7 @@
     },
     {
       "artist": "Loviet",
-      "checked": "2026-12-22",
+      "checked": "2026-12-23",
       "event": {
         "starts_at": "2026-11-09T19:00:00",
         "url": "https://www.ticketmaster.ca/the-wldlfe-toronto-ontario-11-09-2026/event/100064CF43BE63DC",
@@ -14639,7 +15134,7 @@
     },
     {
       "artist": "Mamas Gun",
-      "checked": "2026-12-22",
+      "checked": "2026-12-23",
       "event": {
         "starts_at": "2026-11-19T20:00:00",
         "url": "https://www.ticketweb.ca/event/mamas-gun-the-garrison-tickets/14816073",
@@ -14657,7 +15152,7 @@
     },
     {
       "artist": "Mr. Fantasy",
-      "checked": "2026-12-22",
+      "checked": "2026-12-23",
       "event": {
         "starts_at": "2026-10-24T19:00:00",
         "url": "https://www.ticketmaster.ca/mr-fantasy-sexy-saturday-nights-tour-toronto-ontario-10-24-2026/event/10006528BD1EB11E",
@@ -14676,7 +15171,7 @@
     },
     {
       "artist": "Sam Quealy",
-      "checked": "2026-12-22",
+      "checked": "2026-12-23",
       "event": {
         "starts_at": "2026-12-04T19:00:00",
         "url": "https://www.ticketmaster.ca/sam-quealy-north-america-tour-toronto-ontario-12-04-2026/event/100064E7D333B647",
@@ -14695,7 +15190,7 @@
     },
     {
       "artist": "The Trews",
-      "checked": "2026-12-22",
+      "checked": "2026-12-23",
       "event": {
         "starts_at": "2026-12-05T18:30:00",
         "url": "https://www.ticketmaster.ca/the-trews-toronto-ontario-12-05-2026/event/1000652BDABA8714",
@@ -14713,7 +15208,7 @@
     },
     {
       "artist": "Venus & The Flytraps",
-      "checked": "2026-12-22",
+      "checked": "2026-12-23",
       "event": {
         "starts_at": "2026-11-03T19:00:00",
         "url": "https://www.ticketmaster.ca/dev-lemons-eat-the-pavement-tour-toronto-ontario-11-03-2026/event/100064E8A8117AF2",
@@ -14732,7 +15227,7 @@
     },
     {
       "artist": "The 4411",
-      "checked": "2026-12-22",
+      "checked": "2026-12-23",
       "event": {
         "starts_at": "2026-11-11T19:00:00",
         "url": "https://www.ticketmaster.ca/west-22nd-places-to-be-toronto-ontario-11-11-2026/event/10006487E12C8BA5",
@@ -14750,7 +15245,7 @@
     },
     {
       "artist": "54-40",
-      "checked": "2026-12-22",
+      "checked": "2026-12-23",
       "event": {
         "starts_at": "2026-11-28T19:00:00",
         "url": "https://www.ticketmaster.ca/5440-toronto-ontario-11-28-2026/event/1000648FE5A3BC17",
@@ -14768,7 +15263,7 @@
     },
     {
       "artist": "Boy Golden",
-      "checked": "2026-12-22",
+      "checked": "2026-12-23",
       "event": {
         "starts_at": "2026-11-20T19:00:00",
         "url": "https://www.ticketmaster.ca/boy-golden-good-goddamn-another-tour-toronto-ontario-11-20-2026/event/100065168FDDA025",
@@ -14787,7 +15282,7 @@
     },
     {
       "artist": "Bradley Hale",
-      "checked": "2026-12-22",
+      "checked": "2026-12-23",
       "event": {
         "starts_at": "2026-11-12T19:00:00",
         "url": "https://www.ticketmaster.ca/sully-burrows-the-leave-you-lonely-toronto-ontario-11-12-2026/event/10006523B5E9A6C3",
@@ -14805,7 +15300,7 @@
     },
     {
       "artist": "Clerel",
-      "checked": "2026-12-22",
+      "checked": "2026-12-23",
       "event": {
         "starts_at": "2026-11-19T20:00:00",
         "url": "https://www.ticketweb.ca/event/mamas-gun-the-garrison-tickets/14816073",
@@ -14822,7 +15317,7 @@
     },
     {
       "artist": "Dominique Way",
-      "checked": "2026-12-22",
+      "checked": "2026-12-23",
       "event": {
         "starts_at": "2026-10-17T19:00:00",
         "url": "https://www.ticketmaster.ca/anna-graves-americas-greatest-burnout-tour-toronto-ontario-10-17-2026/event/100064C9F1B9E130",
@@ -14840,7 +15335,7 @@
     },
     {
       "artist": "Ella Woolsey",
-      "checked": "2026-12-22",
+      "checked": "2026-12-23",
       "event": {
         "starts_at": "2026-10-25T19:00:00",
         "url": "https://www.ticketmaster.ca/the-army-the-navy-the-fake-toronto-ontario-10-25-2026/event/100064CBC7977C87",
@@ -14858,7 +15353,7 @@
     },
     {
       "artist": "Good Lovelies",
-      "checked": "2026-12-22",
+      "checked": "2026-12-23",
       "event": {
         "starts_at": "2026-12-17T20:00:00",
         "url": "https://www.ticketmaster.ca/good-lovelies-holiday-concert-toronto-ontario-12-17-2026/event/100064C2DE8DACA5",
@@ -14875,7 +15370,7 @@
     },
     {
       "artist": "Jonathan Roy",
-      "checked": "2026-12-22",
+      "checked": "2026-12-23",
       "event": {
         "starts_at": "2026-10-16T20:00:00",
         "url": "https://www.ticketmaster.ca/collective-soul-pickering-ontario-10-16-2026/event/100064DE913C6FA0",
@@ -14892,7 +15387,7 @@
     },
     {
       "artist": "Jordan Hart",
-      "checked": "2026-12-22",
+      "checked": "2026-12-23",
       "event": {
         "starts_at": "2026-12-20T19:00:00",
         "url": "https://www.ticketweb.ca/event/jordan-hart-longboat-hall-tickets/14322014",
@@ -14910,7 +15405,7 @@
     },
     {
       "artist": "Julian Taylor",
-      "checked": "2026-12-22",
+      "checked": "2026-12-23",
       "event": {
         "starts_at": "2026-10-16T19:00:00",
         "url": "https://www.ticketmaster.ca/sanctuary-park-tour-celebrating-40-years-toronto-ontario-10-16-2026/event/100064D1D94E7213",
@@ -14928,7 +15423,7 @@
     },
     {
       "artist": "Macy Todd",
-      "checked": "2026-12-22",
+      "checked": "2026-12-23",
       "event": {
         "starts_at": "2026-11-29T19:00:00",
         "url": "https://www.ticketmaster.ca/an-evening-with-sasha-alex-sloan-toronto-ontario-11-29-2026/event/1000654196337229",
@@ -14946,7 +15441,7 @@
     },
     {
       "artist": "Mike D",
-      "checked": "2026-12-22",
+      "checked": "2026-12-23",
       "event": {
         "starts_at": "2026-10-20T19:00:00",
         "url": "https://www.ticketmaster.ca/mike-d-5d-toronto-ontario-10-20-2026/event/100064F08ADE5798",
@@ -14963,7 +15458,7 @@
     },
     {
       "artist": "the olllam",
-      "checked": "2026-12-22",
+      "checked": "2026-12-23",
       "event": {
         "starts_at": "2026-11-12T19:00:00",
         "url": "https://www.ticketmaster.ca/the-olllam-toronto-ontario-11-12-2026/event/1000650506F2B686",
@@ -14981,7 +15476,7 @@
     },
     {
       "artist": "Raine Maida",
-      "checked": "2026-12-22",
+      "checked": "2026-12-23",
       "event": {
         "starts_at": "2026-11-22T18:30:00",
         "url": "https://www.ticketmaster.ca/an-evening-with-raine-maida-chantal-toronto-ontario-11-22-2026/event/100064A1A468B69F",
@@ -14999,7 +15494,7 @@
     },
     {
       "artist": "Rett Madison",
-      "checked": "2026-12-22",
+      "checked": "2026-12-23",
       "event": {
         "starts_at": "2026-10-17T19:00:00",
         "url": "https://www.ticketweb.ca/event/rett-madison-the-sound-garage-tickets/15001533",
@@ -15016,7 +15511,7 @@
     },
     {
       "artist": "Salin",
-      "checked": "2026-12-22",
+      "checked": "2026-12-23",
       "event": {
         "starts_at": "2026-10-19T19:00:00",
         "url": "https://www.ticketweb.ca/event/salin-the-garrison-tickets/15012983",
@@ -15033,7 +15528,7 @@
     },
     {
       "artist": "Telescreens",
-      "checked": "2026-12-22",
+      "checked": "2026-12-23",
       "event": {
         "starts_at": "2026-10-21T19:00:00",
         "url": "https://www.ticketweb.ca/event/telescreens-why-the-the-sound-garage-tickets/14980963",
@@ -15050,7 +15545,7 @@
     },
     {
       "artist": "Twin Fin",
-      "checked": "2026-12-22",
+      "checked": "2026-12-23",
       "event": {
         "starts_at": "2026-10-20T19:00:00",
         "url": "https://www.ticketweb.ca/event/twin-fin-monarch-tavern-tickets/15001983",
@@ -15068,7 +15563,7 @@
     },
     {
       "artist": "The Watchmen",
-      "checked": "2026-12-22",
+      "checked": "2026-12-23",
       "event": {
         "starts_at": "2026-11-21T19:00:00",
         "url": "https://www.ticketmaster.ca/the-watchmen-toronto-ontario-11-21-2026/event/10006489D43D10C3",
@@ -15086,7 +15581,7 @@
     },
     {
       "artist": "Whitmer Thomas",
-      "checked": "2026-12-22",
+      "checked": "2026-12-23",
       "event": {
         "starts_at": "2026-12-08T19:00:00",
         "url": "https://www.ticketweb.ca/event/whitmer-thomas-the-great-hall-tickets/15032263",
@@ -15646,7 +16141,7 @@
           "small venue (~1,000 cap.)",
           "you've never been to The Phoenix Concert Theatre"
         ],
-        "score": 0.2288,
+        "score": 0.2287,
         "tier": "next_big_thing"
       },
       {
@@ -15680,7 +16175,7 @@
           "small venue (~600 cap.)",
           "you've never been to The Great Hall"
         ],
-        "score": 0.2262,
+        "score": 0.2258,
         "tier": "next_big_thing"
       },
       {
@@ -15748,7 +16243,7 @@
           "listeners growing +1.3%/week over 4 weeks",
           "you've never been to The Garrison"
         ],
-        "score": 0.1665,
+        "score": 0.1645,
         "tier": "next_big_thing"
       }
     ],
@@ -15810,6 +16305,10 @@
           "days": 1,
           "first": "2025-01-08"
         },
+        "listen": {
+          "soundcloud": "https://soundcloud.com/gracie-abrams",
+          "youtube": "https://www.youtube.com/channel/UCVFRVXH1hRoWkmpKCRmLMiQ"
+        },
         "listeners": 1978306,
         "reasons": [
           "similar to Taylor Swift (0.91), Shawn Mendes (0.43), Harry Styles (0.30)",
@@ -15822,9 +16321,9 @@
     ]
   },
   "stats": {
-    "events": 476,
+    "events": 504,
     "known_artists": 1815,
-    "snapshot_days": 60
+    "snapshot_days": 61
   },
   "user": "quepol"
 }
