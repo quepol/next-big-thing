@@ -6256,19 +6256,19 @@
         {
           "affinity": 0.0228,
           "artist": "Rarity",
-          "listeners": 92546,
+          "listeners": 93453,
           "why": "tags match your taste: pop punk, post-hardcore, punk rock"
         },
         {
           "affinity": 0.0209,
           "artist": "Like Pacific",
-          "listeners": 57916,
+          "listeners": 58066,
           "why": "tags match your taste: pop punk, punk, punk rock"
         },
         {
           "affinity": 0.0156,
           "artist": "Meathead",
-          "listeners": 16631,
+          "listeners": 17315,
           "why": "tags match your taste: industrial, hardcore, industrial rock"
         },
         {
@@ -7766,7 +7766,7 @@
         {
           "affinity": 0.165,
           "artist": "Isabel van Gelder",
-          "listeners": 30652,
+          "listeners": 31664,
           "why": "similar to Teddy Swims (0.65), Anya Nami (0.40), Paolo Nutini (0.39)"
         }
       ],
@@ -7784,7 +7784,7 @@
         {
           "affinity": 0.0172,
           "artist": "Ninajirachi",
-          "listeners": 545056,
+          "listeners": 577983,
           "why": "similar to Charli xcx (0.23)"
         }
       ],
@@ -7802,7 +7802,7 @@
         {
           "affinity": 0.0811,
           "artist": "Dru Hill",
-          "listeners": 531572,
+          "listeners": 532823,
           "why": "similar to Shai (0.66), Mary J. Blige (0.46), Usher (0.44)"
         }
       ],
@@ -7820,7 +7820,7 @@
         {
           "affinity": 0.0,
           "artist": "Wolves In the Throne Room",
-          "listeners": 209899,
+          "listeners": 211040,
           "why": "tags match your taste: metal, ambient"
         }
       ],
@@ -7873,7 +7873,7 @@
         {
           "affinity": 0.0172,
           "artist": "Ninajirachi",
-          "listeners": 545056,
+          "listeners": 577983,
           "why": "similar to Charli xcx (0.23)"
         }
       ],
@@ -7923,7 +7923,7 @@
         {
           "affinity": 0.0222,
           "artist": "Dillinja",
-          "listeners": 243846,
+          "listeners": 244343,
           "why": "similar to Roni Size (0.36)"
         }
       ],
@@ -7959,7 +7959,7 @@
         {
           "affinity": 0.0623,
           "artist": "KREAM",
-          "listeners": 332359,
+          "listeners": 333485,
           "why": "similar to RÜFÜS DU SOL (0.33)"
         }
       ],
@@ -8210,7 +8210,7 @@
         {
           "affinity": 0.0,
           "artist": "Dancing with the Stars",
-          "listeners": 436
+          "listeners": 440
         }
       ],
       "id": "tm:1AvZZ_KGkS022rY",
@@ -8731,6 +8731,22 @@
       "venue": {
         "capacity": 700,
         "name": "CODA"
+      }
+    },
+    {
+      "acts": [
+        {
+          "affinity": 0.0,
+          "artist": "Sneaky 2000s Dance Party at Sneaky Dee's - Jan 30 2027"
+        }
+      ],
+      "id": "tm:rZ7HnEZ1A4740K",
+      "region": "Toronto",
+      "starts_at": "2027-01-30T22:30:00",
+      "url": "https://www.ticketweb.ca/event/sneaky-2000s-dance-party-at-sneaky-dees-concert-venue-tickets/15115913",
+      "venue": {
+        "capacity": 300,
+        "name": "Sneaky Dee's Concert Venue"
       }
     },
     {
@@ -10886,7 +10902,7 @@
           "affinity": 0.2585,
           "artist": "FLO",
           "days": 1,
-          "listeners": 706575,
+          "listeners": 716731,
           "why": "similar to Ariana Grande (0.69), Beyoncé (0.39), RAYE (0.37)"
         }
       ],
@@ -10904,7 +10920,7 @@
         {
           "affinity": 0.2374,
           "artist": "Mya",
-          "listeners": 391606,
+          "listeners": 393154,
           "why": "similar to Janet Jackson (0.61), Alicia Keys (0.61), Justin Timberlake (0.28)"
         },
         {
@@ -11519,10 +11535,9 @@
     {
       "acts": [
         {
-          "affinity": 0.0344,
-          "artist": "Aubory Bugg",
-          "listeners": 33968,
-          "why": "similar to Noah Kahan (0.29), The Civil Wars (0.15), Ray LaMontagne (0.12)"
+          "affinity": 0.0,
+          "artist": "Marie Dresselhuis",
+          "listeners": 10480
         }
       ],
       "id": "tm:rZ7HnEZ1AfGPkf",
@@ -12145,7 +12160,7 @@
       ],
       "id": "tm:1A8Zk4xGkd2RFtC",
       "region": "Toronto",
-      "starts_at": "2027-03-04T20:00:00",
+      "starts_at": "2027-03-04T19:30:00",
       "url": "https://www.ticketmaster.ca/michael-jackson-legacy-toronto-ontario-03-04-2027/event/10006562CFBC8A4E",
       "venue": {
         "capacity": null,
@@ -12253,6 +12268,22 @@
       "acts": [
         {
           "affinity": 0.0,
+          "artist": "Michael Jackson  - Legacy"
+        }
+      ],
+      "id": "tm:1A8Zk4xGkd2YFt3",
+      "region": "Toronto",
+      "starts_at": "2027-03-05T19:30:00",
+      "url": "https://www.ticketmaster.ca/michael-jackson-legacy-toronto-ontario-03-05-2027/event/10006562CFC08A52",
+      "venue": {
+        "capacity": null,
+        "name": "The Elgin & Winter Garden Theatres"
+      }
+    },
+    {
+      "acts": [
+        {
+          "affinity": 0.0,
           "artist": "Twilight Symphony",
           "listeners": 1707
         }
@@ -12264,22 +12295,6 @@
       "venue": {
         "capacity": null,
         "name": "Casa Loma"
-      }
-    },
-    {
-      "acts": [
-        {
-          "affinity": 0.0,
-          "artist": "Michael Jackson  - Legacy"
-        }
-      ],
-      "id": "tm:1A8Zk4xGkd2YFt3",
-      "region": "Toronto",
-      "starts_at": "2027-03-05T20:00:00",
-      "url": "https://www.ticketmaster.ca/michael-jackson-legacy-toronto-ontario-03-05-2027/event/10006562CFC08A52",
-      "venue": {
-        "capacity": null,
-        "name": "The Elgin & Winter Garden Theatres"
       }
     },
     {
@@ -13000,7 +13015,7 @@
       ],
       "id": "tm:1A8Zk4xGkd2UItV",
       "region": "Toronto",
-      "starts_at": "2027-03-11T20:00:00",
+      "starts_at": "2027-03-11T19:30:00",
       "url": "https://www.ticketmaster.ca/michael-jackson-legacy-toronto-ontario-03-11-2027/event/10006562CFDA8A74",
       "venue": {
         "capacity": null,
@@ -13171,7 +13186,7 @@
       ],
       "id": "tm:1A8Zk4xGkd2MztW",
       "region": "Toronto",
-      "starts_at": "2027-03-12T20:00:00",
+      "starts_at": "2027-03-12T19:30:00",
       "url": "https://www.ticketmaster.ca/michael-jackson-legacy-toronto-ontario-03-12-2027/event/10006562CFDF8A7D",
       "venue": {
         "capacity": null,
@@ -13689,6 +13704,12 @@
     {
       "acts": [
         {
+          "affinity": 0.0386,
+          "artist": "Tommy Lefroy",
+          "listeners": 330694,
+          "why": "similar to Maggie Rogers (0.55)"
+        },
+        {
           "affinity": 0.0015,
           "artist": "Horsepower",
           "listeners": 23299,
@@ -13970,7 +13991,7 @@
       ],
       "id": "tm:1A8Zk4xGkd2Xbnh",
       "region": "Toronto",
-      "starts_at": "2027-03-18T20:00:00",
+      "starts_at": "2027-03-18T19:30:00",
       "url": "https://www.ticketmaster.ca/michael-jackson-legacy-toronto-ontario-03-18-2027/event/10006562CFF98A9B",
       "venue": {
         "capacity": null,
@@ -14071,7 +14092,7 @@
       ],
       "id": "tm:1A8Zk4xGkd2TbnL",
       "region": "Toronto",
-      "starts_at": "2027-03-19T20:00:00",
+      "starts_at": "2027-03-19T19:30:00",
       "url": "https://www.ticketmaster.ca/michael-jackson-legacy-toronto-ontario-03-19-2027/event/10006562CFFD8A9F",
       "venue": {
         "capacity": null,
@@ -14794,13 +14815,88 @@
         "capacity": 19800,
         "name": "Scotiabank Arena"
       }
+    },
+    {
+      "acts": [
+        {
+          "affinity": 0.0122,
+          "artist": "SZN4",
+          "listeners": 21744,
+          "why": "similar to Tori Kelly (0.15), Cynthia Erivo (0.10), ZAYN (0.09)"
+        }
+      ],
+      "id": "tm:1F7ZvPqYv9Z72AA7",
+      "region": "Toronto",
+      "starts_at": "2027-03-25T19:00:00",
+      "url": "https://www.ticketmaster.ca/szn4-i-fear-tour-toronto-ontario-03-25-2027/event/100065770057E443",
+      "venue": {
+        "capacity": 900,
+        "name": "The Opera House"
+      }
+    },
+    {
+      "acts": [
+        {
+          "affinity": 0.0202,
+          "artist": "Royal Wood",
+          "listeners": 53836,
+          "why": "similar to Library Voices (0.48)"
+        }
+      ],
+      "id": "tm:1AvZZ_3GktDT0cQ",
+      "region": "Toronto",
+      "starts_at": "2027-03-25T19:00:00",
+      "url": "https://www.ticketmaster.ca/royal-wood-toronto-ontario-03-25-2027/event/1000652A7BFE4B5A",
+      "venue": {
+        "capacity": 600,
+        "name": "The Great Hall"
+      }
+    },
+    {
+      "acts": [
+        {
+          "affinity": 0.0,
+          "artist": "Saint Levant",
+          "listeners": 282803
+        }
+      ],
+      "id": "tm:1A8Zkf_GkdYNtyG",
+      "region": "Toronto",
+      "starts_at": "2027-03-25T19:00:00",
+      "url": "https://www.ticketmaster.ca/saint-levant-afandi-world-tour-toronto-ontario-03-25-2027/event/10006519F08E9E4C",
+      "venue": {
+        "capacity": 2500,
+        "name": "History Toronto"
+      }
+    },
+    {
+      "acts": [
+        {
+          "affinity": 0.0,
+          "artist": "Music Toronto"
+        },
+        {
+          "affinity": 0.0751,
+          "artist": "Escher String Quartet",
+          "listeners": 767,
+          "why": "similar to Yo-Yo Ma (0.42), Vladimir Horowitz (0.42)"
+        }
+      ],
+      "id": "tm:177Zv0G62Ylj-bR",
+      "region": "Toronto",
+      "starts_at": "2027-03-25T19:30:00",
+      "url": "https://www.ticketmaster.ca/music-toronto-presents-escher-string-quartet-toronto-ontario-03-25-2027/event/100064FC2B72162F",
+      "venue": {
+        "capacity": 500,
+        "name": "Jane Mallett Theatre"
+      }
     }
   ],
-  "generated_at": "2026-12-24T10:30:47+00:00",
+  "generated_at": "2026-12-25T10:41:30+00:00",
   "ledger": [
     {
       "artist": "Earth 2 Tiffany",
-      "checked": "2026-12-24",
+      "checked": "2026-12-25",
       "event": {
         "starts_at": "2027-03-21T19:00:00",
         "url": "https://www.ticketmaster.ca/baby-bugs-toronto-ontario-03-21-2027/event/1000647EF3F4C60B",
@@ -14819,7 +14915,7 @@
     },
     {
       "artist": "Wes Parker",
-      "checked": "2026-12-24",
+      "checked": "2026-12-25",
       "event": {
         "starts_at": "2027-01-31T19:00:00",
         "url": "https://www.ticketweb.ca/event/wes-parker-the-garrison-tickets/14450274",
@@ -14837,7 +14933,7 @@
     },
     {
       "artist": "Isabel van Gelder",
-      "checked": "2026-12-24",
+      "checked": "2026-12-25",
       "event": {
         "starts_at": "2027-01-21T19:00:00",
         "url": "https://www.ticketmaster.ca/isabel-van-gelder-moved-to-the-toronto-ontario-01-21-2027/event/100064F1A5F8A3B6",
@@ -14845,7 +14941,7 @@
       },
       "first_flagged": "2026-12-09",
       "listeners_at_flag": 30652,
-      "listeners_now": 30652,
+      "listeners_now": 31664,
       "reasons": [
         "similar to Teddy Swims (0.65), Anya Nami (0.40), Paolo Nutini (0.39)",
         "only 30,652 listeners on Last.fm",
@@ -14857,7 +14953,7 @@
     },
     {
       "artist": "Tailgate",
-      "checked": "2026-12-24",
+      "checked": "2026-12-25",
       "event": {
         "starts_at": "2026-12-18T21:00:00",
         "url": "https://www.ticketweb.ca/event/tailgate-lees-palace-tickets/14437084",
@@ -14892,7 +14988,7 @@
     },
     {
       "artist": "Hockey Academy",
-      "checked": "2026-12-24",
+      "checked": "2026-12-25",
       "event": {
         "starts_at": "2026-11-20T21:00:00",
         "url": "https://www.ticketweb.ca/event/around-the-corner-presents-man-lees-palace-tickets/14395614",
@@ -14911,7 +15007,7 @@
     },
     {
       "artist": "Mad Iris",
-      "checked": "2026-12-24",
+      "checked": "2026-12-25",
       "event": {
         "starts_at": "2026-11-20T21:00:00",
         "url": "https://www.ticketweb.ca/event/around-the-corner-presents-man-lees-palace-tickets/14395614",
@@ -14930,7 +15026,7 @@
     },
     {
       "artist": "OTNES",
-      "checked": "2026-12-24",
+      "checked": "2026-12-25",
       "event": {
         "starts_at": "2026-11-10T19:00:00",
         "url": "https://www.ticketmaster.ca/donny-benet-toronto-ontario-11-10-2026/event/1000648604E0EC43",
@@ -14949,7 +15045,7 @@
     },
     {
       "artist": "comehelpglo",
-      "checked": "2026-12-24",
+      "checked": "2026-12-25",
       "event": {
         "starts_at": "2026-11-10T19:00:00",
         "url": "https://www.ticketmaster.ca/pouya-the-forever-glades-tour-toronto-ontario-11-10-2026/event/100064C9B042E9DF",
@@ -14968,7 +15064,7 @@
     },
     {
       "artist": "Jackie Evans",
-      "checked": "2026-12-24",
+      "checked": "2026-12-25",
       "event": {
         "starts_at": "2026-11-08T19:00:00",
         "url": "https://www.ticketmaster.ca/jackie-evans-toronto-ontario-11-08-2026/event/100064DEA887A585",
@@ -14987,7 +15083,7 @@
     },
     {
       "artist": "Adam Cohen",
-      "checked": "2026-12-24",
+      "checked": "2026-12-25",
       "event": {
         "starts_at": "2026-11-07T20:00:00",
         "url": "https://www.ticketmaster.ca/everybody-knows-leonard-cohen-10th-anniversary-toronto-ontario-11-07-2026/event/100064E1E1815048",
@@ -15005,7 +15101,7 @@
     },
     {
       "artist": "AHI",
-      "checked": "2026-12-24",
+      "checked": "2026-12-25",
       "event": {
         "starts_at": "2026-10-22T19:00:00",
         "url": "https://www.ticketmaster.ca/allison-russell-with-very-special-guest-toronto-ontario-10-22-2026/event/10006547B0205A80",
@@ -15023,7 +15119,7 @@
     },
     {
       "artist": "Allison Russell",
-      "checked": "2026-12-24",
+      "checked": "2026-12-25",
       "event": {
         "starts_at": "2026-10-22T19:00:00",
         "url": "https://www.ticketmaster.ca/allison-russell-with-very-special-guest-toronto-ontario-10-22-2026/event/10006547B0205A80",
@@ -15042,7 +15138,7 @@
     },
     {
       "artist": "Ally Salort",
-      "checked": "2026-12-24",
+      "checked": "2026-12-25",
       "event": {
         "starts_at": "2026-10-26T19:00:00",
         "url": "https://www.ticketmaster.ca/lexi-jayde-toronto-ontario-10-26-2026/event/1000651B953A7C3B",
@@ -15061,7 +15157,7 @@
     },
     {
       "artist": "ARK IDENTITY",
-      "checked": "2026-12-24",
+      "checked": "2026-12-25",
       "event": {
         "starts_at": "2026-11-12T19:00:00",
         "url": "https://www.ticketweb.ca/event/ark-identity-the-sound-garage-tickets/14367184",
@@ -15079,7 +15175,7 @@
     },
     {
       "artist": "Band Of Silver",
-      "checked": "2026-12-24",
+      "checked": "2026-12-25",
       "event": {
         "starts_at": "2026-10-24T18:30:00",
         "url": "https://www.ticketmaster.ca/judah-the-lion-toronto-ontario-10-24-2026/event/100064CAD5EF8D62",
@@ -15097,7 +15193,7 @@
     },
     {
       "artist": "Caity Gyorgy",
-      "checked": "2026-12-24",
+      "checked": "2026-12-25",
       "event": {
         "starts_at": "2026-12-12T19:30:00",
         "url": "https://www.ticketmaster.ca/swing-into-the-holidays-ft-caity-toronto-ontario-12-12-2026/event/100064B24B04DD11",
@@ -15115,7 +15211,7 @@
     },
     {
       "artist": "Charlotte Cornfield",
-      "checked": "2026-12-24",
+      "checked": "2026-12-25",
       "event": {
         "starts_at": "2026-12-03T20:00:00",
         "url": "https://www.ticketweb.ca/event/charlotte-cornfield-and-friendship-with-lees-palace-tickets/14903453",
@@ -15134,7 +15230,7 @@
     },
     {
       "artist": "Colorblind",
-      "checked": "2026-12-24",
+      "checked": "2026-12-25",
       "event": {
         "starts_at": "2026-11-19T18:00:00",
         "url": "https://www.ticketmaster.ca/catch-your-breath-not-broken-enough-toronto-ontario-11-19-2026/event/100064BAD77E4385",
@@ -15152,7 +15248,7 @@
     },
     {
       "artist": "Devon Gabriella",
-      "checked": "2026-12-24",
+      "checked": "2026-12-25",
       "event": {
         "starts_at": "2026-12-07T18:30:00",
         "url": "https://www.ticketmaster.ca/devon-gabriella-toronto-ontario-12-07-2026/event/100065302201E92B",
@@ -15171,7 +15267,7 @@
     },
     {
       "artist": "Field Guide",
-      "checked": "2026-12-24",
+      "checked": "2026-12-25",
       "event": {
         "starts_at": "2026-11-20T19:00:00",
         "url": "https://www.ticketmaster.ca/boy-golden-good-goddamn-another-tour-toronto-ontario-11-20-2026/event/100065168FDDA025",
@@ -15191,7 +15287,7 @@
     },
     {
       "artist": "Kes",
-      "checked": "2026-12-24",
+      "checked": "2026-12-25",
       "event": {
         "starts_at": "2026-12-18T20:00:00",
         "url": "https://www.ticketmaster.ca/kesmas-with-kes-the-band-toronto-ontario-12-18-2026/event/10006549E31674D3",
@@ -15209,7 +15305,7 @@
     },
     {
       "artist": "Loviet",
-      "checked": "2026-12-24",
+      "checked": "2026-12-25",
       "event": {
         "starts_at": "2026-11-09T19:00:00",
         "url": "https://www.ticketmaster.ca/the-wldlfe-toronto-ontario-11-09-2026/event/100064CF43BE63DC",
@@ -15228,7 +15324,7 @@
     },
     {
       "artist": "Mamas Gun",
-      "checked": "2026-12-24",
+      "checked": "2026-12-25",
       "event": {
         "starts_at": "2026-11-19T20:00:00",
         "url": "https://www.ticketweb.ca/event/mamas-gun-the-garrison-tickets/14816073",
@@ -15246,7 +15342,7 @@
     },
     {
       "artist": "Mr. Fantasy",
-      "checked": "2026-12-24",
+      "checked": "2026-12-25",
       "event": {
         "starts_at": "2026-10-24T19:00:00",
         "url": "https://www.ticketmaster.ca/mr-fantasy-sexy-saturday-nights-tour-toronto-ontario-10-24-2026/event/10006528BD1EB11E",
@@ -15265,7 +15361,7 @@
     },
     {
       "artist": "Sam Quealy",
-      "checked": "2026-12-24",
+      "checked": "2026-12-25",
       "event": {
         "starts_at": "2026-12-04T19:00:00",
         "url": "https://www.ticketmaster.ca/sam-quealy-north-america-tour-toronto-ontario-12-04-2026/event/100064E7D333B647",
@@ -15284,7 +15380,7 @@
     },
     {
       "artist": "The Trews",
-      "checked": "2026-12-24",
+      "checked": "2026-12-25",
       "event": {
         "starts_at": "2026-12-05T18:30:00",
         "url": "https://www.ticketmaster.ca/the-trews-toronto-ontario-12-05-2026/event/1000652BDABA8714",
@@ -15302,7 +15398,7 @@
     },
     {
       "artist": "Venus & The Flytraps",
-      "checked": "2026-12-24",
+      "checked": "2026-12-25",
       "event": {
         "starts_at": "2026-11-03T19:00:00",
         "url": "https://www.ticketmaster.ca/dev-lemons-eat-the-pavement-tour-toronto-ontario-11-03-2026/event/100064E8A8117AF2",
@@ -15321,7 +15417,7 @@
     },
     {
       "artist": "The 4411",
-      "checked": "2026-12-24",
+      "checked": "2026-12-25",
       "event": {
         "starts_at": "2026-11-11T19:00:00",
         "url": "https://www.ticketmaster.ca/west-22nd-places-to-be-toronto-ontario-11-11-2026/event/10006487E12C8BA5",
@@ -15339,7 +15435,7 @@
     },
     {
       "artist": "54-40",
-      "checked": "2026-12-24",
+      "checked": "2026-12-25",
       "event": {
         "starts_at": "2026-11-28T19:00:00",
         "url": "https://www.ticketmaster.ca/5440-toronto-ontario-11-28-2026/event/1000648FE5A3BC17",
@@ -15357,7 +15453,7 @@
     },
     {
       "artist": "Boy Golden",
-      "checked": "2026-12-24",
+      "checked": "2026-12-25",
       "event": {
         "starts_at": "2026-11-20T19:00:00",
         "url": "https://www.ticketmaster.ca/boy-golden-good-goddamn-another-tour-toronto-ontario-11-20-2026/event/100065168FDDA025",
@@ -15376,7 +15472,7 @@
     },
     {
       "artist": "Bradley Hale",
-      "checked": "2026-12-24",
+      "checked": "2026-12-25",
       "event": {
         "starts_at": "2026-11-12T19:00:00",
         "url": "https://www.ticketmaster.ca/sully-burrows-the-leave-you-lonely-toronto-ontario-11-12-2026/event/10006523B5E9A6C3",
@@ -15394,7 +15490,7 @@
     },
     {
       "artist": "Clerel",
-      "checked": "2026-12-24",
+      "checked": "2026-12-25",
       "event": {
         "starts_at": "2026-11-19T20:00:00",
         "url": "https://www.ticketweb.ca/event/mamas-gun-the-garrison-tickets/14816073",
@@ -15411,7 +15507,7 @@
     },
     {
       "artist": "Dominique Way",
-      "checked": "2026-12-24",
+      "checked": "2026-12-25",
       "event": {
         "starts_at": "2026-10-17T19:00:00",
         "url": "https://www.ticketmaster.ca/anna-graves-americas-greatest-burnout-tour-toronto-ontario-10-17-2026/event/100064C9F1B9E130",
@@ -15429,7 +15525,7 @@
     },
     {
       "artist": "Ella Woolsey",
-      "checked": "2026-12-24",
+      "checked": "2026-12-25",
       "event": {
         "starts_at": "2026-10-25T19:00:00",
         "url": "https://www.ticketmaster.ca/the-army-the-navy-the-fake-toronto-ontario-10-25-2026/event/100064CBC7977C87",
@@ -15447,7 +15543,7 @@
     },
     {
       "artist": "Good Lovelies",
-      "checked": "2026-12-24",
+      "checked": "2026-12-25",
       "event": {
         "starts_at": "2026-12-17T20:00:00",
         "url": "https://www.ticketmaster.ca/good-lovelies-holiday-concert-toronto-ontario-12-17-2026/event/100064C2DE8DACA5",
@@ -15464,7 +15560,7 @@
     },
     {
       "artist": "Jonathan Roy",
-      "checked": "2026-12-24",
+      "checked": "2026-12-25",
       "event": {
         "starts_at": "2026-10-16T20:00:00",
         "url": "https://www.ticketmaster.ca/collective-soul-pickering-ontario-10-16-2026/event/100064DE913C6FA0",
@@ -15481,7 +15577,7 @@
     },
     {
       "artist": "Jordan Hart",
-      "checked": "2026-12-24",
+      "checked": "2026-12-25",
       "event": {
         "starts_at": "2026-12-20T19:00:00",
         "url": "https://www.ticketweb.ca/event/jordan-hart-longboat-hall-tickets/14322014",
@@ -15499,7 +15595,7 @@
     },
     {
       "artist": "Julian Taylor",
-      "checked": "2026-12-24",
+      "checked": "2026-12-25",
       "event": {
         "starts_at": "2026-10-16T19:00:00",
         "url": "https://www.ticketmaster.ca/sanctuary-park-tour-celebrating-40-years-toronto-ontario-10-16-2026/event/100064D1D94E7213",
@@ -15517,7 +15613,7 @@
     },
     {
       "artist": "Macy Todd",
-      "checked": "2026-12-24",
+      "checked": "2026-12-25",
       "event": {
         "starts_at": "2026-11-29T19:00:00",
         "url": "https://www.ticketmaster.ca/an-evening-with-sasha-alex-sloan-toronto-ontario-11-29-2026/event/1000654196337229",
@@ -15535,7 +15631,7 @@
     },
     {
       "artist": "Mike D",
-      "checked": "2026-12-24",
+      "checked": "2026-12-25",
       "event": {
         "starts_at": "2026-10-20T19:00:00",
         "url": "https://www.ticketmaster.ca/mike-d-5d-toronto-ontario-10-20-2026/event/100064F08ADE5798",
@@ -15552,7 +15648,7 @@
     },
     {
       "artist": "the olllam",
-      "checked": "2026-12-24",
+      "checked": "2026-12-25",
       "event": {
         "starts_at": "2026-11-12T19:00:00",
         "url": "https://www.ticketmaster.ca/the-olllam-toronto-ontario-11-12-2026/event/1000650506F2B686",
@@ -15570,7 +15666,7 @@
     },
     {
       "artist": "Raine Maida",
-      "checked": "2026-12-24",
+      "checked": "2026-12-25",
       "event": {
         "starts_at": "2026-11-22T18:30:00",
         "url": "https://www.ticketmaster.ca/an-evening-with-raine-maida-chantal-toronto-ontario-11-22-2026/event/100064A1A468B69F",
@@ -15588,7 +15684,7 @@
     },
     {
       "artist": "Rett Madison",
-      "checked": "2026-12-24",
+      "checked": "2026-12-25",
       "event": {
         "starts_at": "2026-10-17T19:00:00",
         "url": "https://www.ticketweb.ca/event/rett-madison-the-sound-garage-tickets/15001533",
@@ -15605,7 +15701,7 @@
     },
     {
       "artist": "Salin",
-      "checked": "2026-12-24",
+      "checked": "2026-12-25",
       "event": {
         "starts_at": "2026-10-19T19:00:00",
         "url": "https://www.ticketweb.ca/event/salin-the-garrison-tickets/15012983",
@@ -15622,7 +15718,7 @@
     },
     {
       "artist": "Telescreens",
-      "checked": "2026-12-24",
+      "checked": "2026-12-25",
       "event": {
         "starts_at": "2026-10-21T19:00:00",
         "url": "https://www.ticketweb.ca/event/telescreens-why-the-the-sound-garage-tickets/14980963",
@@ -15639,7 +15735,7 @@
     },
     {
       "artist": "Twin Fin",
-      "checked": "2026-12-24",
+      "checked": "2026-12-25",
       "event": {
         "starts_at": "2026-10-20T19:00:00",
         "url": "https://www.ticketweb.ca/event/twin-fin-monarch-tavern-tickets/15001983",
@@ -15657,7 +15753,7 @@
     },
     {
       "artist": "The Watchmen",
-      "checked": "2026-12-24",
+      "checked": "2026-12-25",
       "event": {
         "starts_at": "2026-11-21T19:00:00",
         "url": "https://www.ticketmaster.ca/the-watchmen-toronto-ontario-11-21-2026/event/10006489D43D10C3",
@@ -15675,7 +15771,7 @@
     },
     {
       "artist": "Whitmer Thomas",
-      "checked": "2026-12-24",
+      "checked": "2026-12-25",
       "event": {
         "starts_at": "2026-12-08T19:00:00",
         "url": "https://www.ticketweb.ca/event/whitmer-thomas-the-great-hall-tickets/15032263",
@@ -16201,6 +16297,40 @@
     ],
     "next_big_thing": [
       {
+        "artist": "Isabel van Gelder",
+        "event": {
+          "id": "tm:177Zv0G62kPX1CU",
+          "lineup": [
+            "Isabel van Gelder"
+          ],
+          "region": "Toronto",
+          "source": "ticketmaster",
+          "starts_at": "2027-01-21T19:00:00",
+          "url": "https://www.ticketmaster.ca/isabel-van-gelder-moved-to-the-toronto-ontario-01-21-2027/event/100064F1A5F8A3B6",
+          "venue": {
+            "capacity": 600,
+            "city": "Toronto",
+            "lat": 43.6432475,
+            "lon": -79.4220782,
+            "name": "The Great Hall"
+          }
+        },
+        "heard_before": null,
+        "listen": {
+          "youtube": "https://www.youtube.com/@isabelvangelder"
+        },
+        "listeners": 31664,
+        "reasons": [
+          "similar to Teddy Swims (0.65), Anya Nami (0.40), Paolo Nutini (0.39)",
+          "only 31,664 listeners on Last.fm",
+          "listeners growing +0.9%/week over 8 weeks",
+          "small venue (~600 cap.)",
+          "you've never been to The Great Hall"
+        ],
+        "score": 0.2434,
+        "tier": "next_big_thing"
+      },
+      {
         "artist": "Jonathan Roy",
         "event": {
           "id": "tm:rZ7HnEZ1A47_qd",
@@ -16231,45 +16361,11 @@
         "reasons": [
           "similar to City and Colour (0.36), Ed Sheeran (0.25), Mumford & Sons (0.24)",
           "only 42,271 listeners on Last.fm",
-          "listeners growing +0.1%/week over 9 weeks",
+          "listeners growing +0.1%/week over 10 weeks",
           "small venue (~1,000 cap.)",
           "you've never been to The Phoenix Concert Theatre"
         ],
-        "score": 0.2287,
-        "tier": "next_big_thing"
-      },
-      {
-        "artist": "Isabel van Gelder",
-        "event": {
-          "id": "tm:177Zv0G62kPX1CU",
-          "lineup": [
-            "Isabel van Gelder"
-          ],
-          "region": "Toronto",
-          "source": "ticketmaster",
-          "starts_at": "2027-01-21T19:00:00",
-          "url": "https://www.ticketmaster.ca/isabel-van-gelder-moved-to-the-toronto-ontario-01-21-2027/event/100064F1A5F8A3B6",
-          "venue": {
-            "capacity": 600,
-            "city": "Toronto",
-            "lat": 43.6432475,
-            "lon": -79.4220782,
-            "name": "The Great Hall"
-          }
-        },
-        "heard_before": null,
-        "listen": {
-          "youtube": "https://www.youtube.com/@isabelvangelder"
-        },
-        "listeners": 30652,
-        "reasons": [
-          "similar to Teddy Swims (0.65), Anya Nami (0.40), Paolo Nutini (0.39)",
-          "only 30,652 listeners on Last.fm",
-          "listeners growing +0.5%/week over 8 weeks",
-          "small venue (~600 cap.)",
-          "you've never been to The Great Hall"
-        ],
-        "score": 0.2254,
+        "score": 0.2286,
         "tier": "next_big_thing"
       },
       {
@@ -16337,7 +16433,7 @@
           "listeners growing +1.2%/week over 5 weeks",
           "you've never been to The Garrison"
         ],
-        "score": 0.1627,
+        "score": 0.161,
         "tier": "next_big_thing"
       }
     ],
@@ -16415,9 +16511,9 @@
     ]
   },
   "stats": {
-    "events": 509,
+    "events": 515,
     "known_artists": 1815,
-    "snapshot_days": 62
+    "snapshot_days": 63
   },
   "user": "quepol"
 }
