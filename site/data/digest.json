@@ -1267,7 +1267,7 @@
       "days": 478,
       "last": "2026-12-03",
       "plays": 1505,
-      "recent": 55,
+      "recent": 39,
       "seed": 1,
       "top": 1,
       "travel": [
@@ -1284,7 +1284,7 @@
       "last": "2026-11-27",
       "plays": 1538,
       "recent": 2,
-      "seed": 117,
+      "seed": 87,
       "top": 2,
       "travel": [
         "rotation"
@@ -1296,7 +1296,7 @@
       "days": 313,
       "last": "2026-12-10",
       "plays": 1353,
-      "recent": 105,
+      "recent": 80,
       "seed": 2,
       "top": 3,
       "travel": [
@@ -1313,7 +1313,7 @@
       "last": "2021-12-07",
       "plays": 1088,
       "recent": 0,
-      "seed": 209,
+      "seed": 177,
       "top": 4,
       "travel": [],
       "weight": 0.283
@@ -1324,7 +1324,7 @@
       "last": "2018-03-06",
       "plays": 522,
       "recent": 0,
-      "seed": 233,
+      "seed": 197,
       "top": 5,
       "travel": [],
       "weight": 0.264
@@ -1335,7 +1335,7 @@
       "last": "2025-09-06",
       "plays": 709,
       "recent": 1,
-      "seed": 170,
+      "seed": 140,
       "top": 6,
       "travel": [
         "rotation",
@@ -1349,7 +1349,7 @@
       "last": "2017-07-01",
       "plays": 277,
       "recent": 0,
-      "seed": 272,
+      "seed": 219,
       "top": 7,
       "travel": [],
       "weight": 0.241
@@ -1359,7 +1359,7 @@
       "days": 178,
       "last": "2026-11-07",
       "plays": 564,
-      "recent": 7,
+      "recent": 5,
       "seed": 5,
       "top": 8,
       "travel": [
@@ -1374,7 +1374,7 @@
       "days": 173,
       "last": "2026-12-10",
       "plays": 647,
-      "recent": 18,
+      "recent": 15,
       "seed": 4,
       "top": 9,
       "travel": [
@@ -1389,7 +1389,7 @@
       "days": 171,
       "last": "2024-06-19",
       "plays": 249,
-      "recent": 4,
+      "recent": 1,
       "seed": 11,
       "top": 10,
       "travel": [
@@ -1404,21 +1404,20 @@
       "days": 167,
       "last": "2026-01-17",
       "plays": 393,
-      "recent": 8,
-      "seed": 39,
+      "recent": 5,
+      "seed": 58,
       "top": 11,
       "travel": [
-        "rotation",
-        "heavy"
+        "rotation"
       ],
-      "weight": 0.708
+      "weight": 0.535
     },
     {
       "artist": "The Decemberists",
       "days": 165,
       "last": "2026-12-05",
       "plays": 691,
-      "recent": 40,
+      "recent": 17,
       "seed": 3,
       "top": 12,
       "travel": [
@@ -1434,12 +1433,11 @@
       "days": 160,
       "last": "2026-07-05",
       "plays": 429,
-      "recent": 10,
+      "recent": 5,
       "seed": 7,
       "top": 13,
       "travel": [
         "rotation",
-        "heavy",
         "love",
         "live"
       ],
@@ -1450,22 +1448,21 @@
       "days": 157,
       "last": "2026-06-04",
       "plays": 296,
-      "recent": 12,
-      "seed": 34,
+      "recent": 7,
+      "seed": 44,
       "top": 14,
       "travel": [
         "rotation",
-        "heavy",
         "live"
       ],
-      "weight": 0.797
+      "weight": 0.63
     },
     {
       "artist": "The Arcade Fire",
       "days": 156,
       "last": "2026-03-31",
       "plays": 584,
-      "recent": 19,
+      "recent": 15,
       "seed": 6,
       "top": 15,
       "travel": [
@@ -1481,21 +1478,21 @@
       "days": 144,
       "last": "2026-10-30",
       "plays": 336,
-      "recent": 7,
-      "seed": 51,
+      "recent": 6,
+      "seed": 49,
       "top": 16,
       "travel": [
         "rotation",
         "live"
       ],
-      "weight": 0.632
+      "weight": 0.576
     },
     {
       "artist": "Toad The Wet Sprocket",
       "days": 140,
       "last": "2026-01-31",
       "plays": 326,
-      "recent": 6,
+      "recent": 5,
       "seed": 10,
       "top": 17,
       "travel": [
@@ -1509,7 +1506,7 @@
       "days": 139,
       "last": "2026-12-01",
       "plays": 529,
-      "recent": 12,
+      "recent": 10,
       "seed": 33,
       "top": 18,
       "travel": [
@@ -1523,14 +1520,14 @@
       "days": 133,
       "last": "2025-09-06",
       "plays": 230,
-      "recent": 7,
-      "seed": 56,
+      "recent": 2,
+      "seed": 134,
       "top": 19,
       "travel": [
         "rotation",
         "live"
       ],
-      "weight": 0.606
+      "weight": 0.337
     },
     {
       "artist": "Ray LaMontagne",
@@ -1538,7 +1535,7 @@
       "last": "2022-01-29",
       "plays": 233,
       "recent": 0,
-      "seed": 286,
+      "seed": 237,
       "top": 20,
       "travel": [],
       "weight": 0.229
@@ -1548,7 +1545,7 @@
       "days": 124,
       "last": "2026-11-11",
       "plays": 381,
-      "recent": 11,
+      "recent": 10,
       "seed": 9,
       "top": 21,
       "travel": [
@@ -1564,8 +1561,8 @@
       "days": 119,
       "last": "2026-10-31",
       "plays": 385,
-      "recent": 27,
-      "seed": 35,
+      "recent": 10,
+      "seed": 34,
       "top": 22,
       "travel": [
         "rotation",
@@ -1580,7 +1577,7 @@
       "last": "2018-06-15",
       "plays": 2086,
       "recent": 0,
-      "seed": 218,
+      "seed": 186,
       "top": 23,
       "travel": [],
       "weight": 0.275
@@ -1590,34 +1587,32 @@
       "days": 110,
       "last": "2026-11-08",
       "plays": 230,
-      "recent": 7,
-      "seed": 57,
+      "recent": 3,
+      "seed": 112,
       "top": 24,
       "travel": [
         "rotation",
         "live"
       ],
-      "weight": 0.595
+      "weight": 0.384
     },
     {
       "artist": "Jack Johnson",
       "days": 108,
       "last": "2023-03-22",
       "plays": 231,
-      "recent": 1,
-      "seed": 215,
+      "recent": 0,
+      "seed": 244,
       "top": 25,
-      "travel": [
-        "rotation"
-      ],
-      "weight": 0.278
+      "travel": [],
+      "weight": 0.225
     },
     {
       "artist": "Jeff Buckley",
       "days": 105,
       "last": "2026-10-30",
       "plays": 392,
-      "recent": 39,
+      "recent": 37,
       "seed": 12,
       "top": 26,
       "travel": [
@@ -1632,7 +1627,7 @@
       "days": 99,
       "last": "2026-11-27",
       "plays": 490,
-      "recent": 58,
+      "recent": 56,
       "seed": 8,
       "top": 27,
       "travel": [
@@ -1648,7 +1643,7 @@
       "days": 96,
       "last": "2026-12-04",
       "plays": 276,
-      "recent": 37,
+      "recent": 34,
       "seed": 16,
       "top": 28,
       "travel": [
@@ -1664,7 +1659,7 @@
       "days": 93,
       "last": "2026-04-28",
       "plays": 304,
-      "recent": 25,
+      "recent": 13,
       "seed": 15,
       "top": 29,
       "travel": [
@@ -1680,12 +1675,11 @@
       "days": 91,
       "last": "2026-07-09",
       "plays": 413,
-      "recent": 9,
+      "recent": 4,
       "seed": 13,
       "top": 30,
       "travel": [
         "rotation",
-        "heavy",
         "love",
         "live"
       ],
@@ -1697,7 +1691,7 @@
       "last": "2026-06-04",
       "plays": 289,
       "recent": 3,
-      "seed": 143,
+      "seed": 110,
       "top": 31,
       "travel": [
         "rotation",
@@ -1710,7 +1704,7 @@
       "days": 89,
       "last": "2026-12-15",
       "plays": 241,
-      "recent": 22,
+      "recent": 15,
       "seed": 18,
       "top": 32,
       "travel": [
@@ -1726,21 +1720,20 @@
       "days": 87,
       "last": "2025-12-16",
       "plays": 161,
-      "recent": 8,
-      "seed": 54,
+      "recent": 2,
+      "seed": 149,
       "top": 34,
       "travel": [
-        "rotation",
-        "heavy"
+        "rotation"
       ],
-      "weight": 0.61
+      "weight": 0.312
     },
     {
       "artist": "Sia",
       "days": 87,
       "last": "2026-07-09",
       "plays": 285,
-      "recent": 23,
+      "recent": 19,
       "seed": 17,
       "top": 33,
       "travel": [
@@ -1755,8 +1748,8 @@
       "days": 86,
       "last": "2026-06-20",
       "plays": 235,
-      "recent": 26,
-      "seed": 37,
+      "recent": 14,
+      "seed": 35,
       "top": 35,
       "travel": [
         "rotation",
@@ -1769,34 +1762,33 @@
       "days": 83,
       "last": "2025-10-23",
       "plays": 349,
-      "recent": 9,
-      "seed": 38,
+      "recent": 4,
+      "seed": 82,
       "top": 36,
       "travel": [
-        "rotation",
-        "heavy"
+        "rotation"
       ],
-      "weight": 0.709
+      "weight": 0.442
     },
     {
       "artist": "Michael Jackson",
       "days": 83,
       "last": "2026-12-01",
       "plays": 204,
-      "recent": 7,
-      "seed": 64,
+      "recent": 5,
+      "seed": 73,
       "top": 37,
       "travel": [
         "rotation"
       ],
-      "weight": 0.571
+      "weight": 0.47
     },
     {
       "artist": "Ani DiFranco",
       "days": 82,
       "last": "2026-12-03",
       "plays": 393,
-      "recent": 25,
+      "recent": 19,
       "seed": 14,
       "top": 38,
       "travel": [
@@ -1813,10 +1805,10 @@
       "last": "2014-04-04",
       "plays": 133,
       "recent": 0,
-      "seed": null,
+      "seed": 271,
       "top": 39,
       "travel": [],
-      "weight": null
+      "weight": 0.207
     },
     {
       "artist": "Andrew Bird",
@@ -1824,7 +1816,7 @@
       "last": "2024-03-22",
       "plays": 211,
       "recent": 2,
-      "seed": 175,
+      "seed": 143,
       "top": 40,
       "travel": [
         "rotation",
@@ -1838,53 +1830,52 @@
       "last": "2022-06-06",
       "plays": 148,
       "recent": 0,
-      "seed": null,
+      "seed": 264,
       "top": 41,
       "travel": [],
-      "weight": null
+      "weight": 0.208
     },
     {
       "artist": "Bastille",
       "days": 77,
       "last": "2025-06-18",
       "plays": 270,
-      "recent": 5,
-      "seed": 104,
+      "recent": 2,
+      "seed": 141,
       "top": 42,
       "travel": [
         "rotation",
         "live"
       ],
-      "weight": 0.48
+      "weight": 0.325
     },
     {
       "artist": "Natalie Merchant",
       "days": 76,
       "last": "2026-10-31",
       "plays": 104,
-      "recent": 4,
-      "seed": 139,
+      "recent": 2,
+      "seed": 164,
       "top": 43,
       "travel": [
         "rotation",
         "live"
       ],
-      "weight": 0.387
+      "weight": 0.294
     },
     {
       "artist": "alt-J",
       "days": 75,
       "last": "2026-01-16",
       "plays": 328,
-      "recent": 15,
-      "seed": 36,
+      "recent": 7,
+      "seed": 47,
       "top": 44,
       "travel": [
         "rotation",
-        "heavy",
         "live"
       ],
-      "weight": 0.751
+      "weight": 0.593
     },
     {
       "artist": "Explosions in the Sky",
@@ -1892,7 +1883,7 @@
       "last": "2025-06-17",
       "plays": 121,
       "recent": 1,
-      "seed": 257,
+      "seed": 207,
       "top": 45,
       "travel": [
         "rotation"
@@ -1905,33 +1896,33 @@
       "last": "2026-11-18",
       "plays": 141,
       "recent": 2,
-      "seed": 186,
+      "seed": 159,
       "top": 47,
       "travel": [
         "rotation",
         "live"
       ],
-      "weight": 0.4
+      "weight": 0.301
     },
     {
       "artist": "Kanye West",
       "days": 70,
       "last": "2026-06-29",
       "plays": 193,
-      "recent": 4,
-      "seed": 126,
+      "recent": 2,
+      "seed": 152,
       "top": 46,
       "travel": [
         "rotation"
       ],
-      "weight": 0.41
+      "weight": 0.311
     },
     {
       "artist": "Dave Matthews Band",
       "days": 68,
       "last": "2026-10-16",
       "plays": 227,
-      "recent": 13,
+      "recent": 10,
       "seed": 20,
       "top": 48,
       "travel": [
@@ -1947,12 +1938,11 @@
       "days": 67,
       "last": "2025-11-05",
       "plays": 161,
-      "recent": 11,
+      "recent": 7,
       "seed": 23,
       "top": 49,
       "travel": [
         "rotation",
-        "heavy",
         "love"
       ],
       "weight": 0.69
@@ -1963,18 +1953,18 @@
       "last": "2019-03-25",
       "plays": 109,
       "recent": 0,
-      "seed": null,
+      "seed": 294,
       "top": 51,
       "travel": [],
-      "weight": null
+      "weight": 0.198
     },
     {
       "artist": "Sara Bareilles",
       "days": 66,
       "last": "2026-12-04",
       "plays": 125,
-      "recent": 28,
-      "seed": 45,
+      "recent": 18,
+      "seed": 38,
       "top": 50,
       "travel": [
         "rotation",
@@ -1989,7 +1979,7 @@
       "last": "2026-09-23",
       "plays": 100,
       "recent": 2,
-      "seed": 201,
+      "seed": 168,
       "top": 52,
       "travel": [
         "rotation"
@@ -2002,10 +1992,10 @@
       "last": "2017-06-30",
       "plays": 117,
       "recent": 0,
-      "seed": null,
+      "seed": 292,
       "top": 53,
       "travel": [],
-      "weight": null
+      "weight": 0.199
     },
     {
       "artist": "Alison Krauss",
@@ -2013,17 +2003,17 @@
       "last": "2018-01-02",
       "plays": 226,
       "recent": 0,
-      "seed": null,
+      "seed": 258,
       "top": 54,
       "travel": [],
-      "weight": null
+      "weight": 0.213
     },
     {
       "artist": "Tori Amos",
       "days": 62,
       "last": "2026-12-04",
       "plays": 241,
-      "recent": 26,
+      "recent": 16,
       "seed": 21,
       "top": 55,
       "travel": [
@@ -2039,7 +2029,7 @@
       "days": 61,
       "last": "2026-06-20",
       "plays": 278,
-      "recent": 28,
+      "recent": 22,
       "seed": 19,
       "top": 56,
       "travel": [
@@ -2056,7 +2046,7 @@
       "last": "2024-05-16",
       "plays": 122,
       "recent": 1,
-      "seed": 263,
+      "seed": 214,
       "top": 57,
       "travel": [
         "rotation"
@@ -2068,8 +2058,8 @@
       "days": 60,
       "last": "2026-11-27",
       "plays": 120,
-      "recent": 32,
-      "seed": 46,
+      "recent": 29,
+      "seed": 39,
       "top": 58,
       "travel": [
         "rotation",
@@ -2083,7 +2073,7 @@
       "days": 59,
       "last": "2026-12-30",
       "plays": 164,
-      "recent": 34,
+      "recent": 22,
       "seed": 24,
       "top": 59,
       "travel": [
@@ -2099,7 +2089,7 @@
       "days": 58,
       "last": "2026-12-10",
       "plays": 190,
-      "recent": 18,
+      "recent": 15,
       "seed": 22,
       "top": 60,
       "travel": [
@@ -2115,15 +2105,15 @@
       "days": 58,
       "last": "2026-03-30",
       "plays": 152,
-      "recent": 28,
-      "seed": 40,
+      "recent": 9,
+      "seed": 45,
       "top": 61,
       "travel": [
         "rotation",
         "heavy",
         "live"
       ],
-      "weight": 0.675
+      "weight": 0.628
     },
     {
       "artist": "Alison Krauss & Union Station",
@@ -2131,7 +2121,7 @@
       "last": "2017-07-21",
       "plays": 191,
       "recent": 0,
-      "seed": 334,
+      "seed": 270,
       "top": 62,
       "travel": [
         "live"
@@ -2144,7 +2134,7 @@
       "last": "2026-11-03",
       "plays": 91,
       "recent": 1,
-      "seed": 276,
+      "seed": 225,
       "top": 64,
       "travel": [
         "rotation"
@@ -2157,7 +2147,7 @@
       "last": "2026-04-01",
       "plays": 180,
       "recent": 4,
-      "seed": 135,
+      "seed": 102,
       "top": 63,
       "travel": [
         "rotation",
@@ -2171,7 +2161,7 @@
       "last": "2024-03-28",
       "plays": 142,
       "recent": 1,
-      "seed": 258,
+      "seed": 210,
       "top": 65,
       "travel": [
         "rotation"
@@ -2183,27 +2173,27 @@
       "days": 56,
       "last": "2026-05-11",
       "plays": 75,
-      "recent": 5,
-      "seed": 132,
+      "recent": 3,
+      "seed": 145,
       "top": 67,
       "travel": [
         "rotation",
         "live"
       ],
-      "weight": 0.404
+      "weight": 0.4
     },
     {
       "artist": "Phoenix",
       "days": 56,
       "last": "2026-03-28",
       "plays": 85,
-      "recent": 5,
-      "seed": 128,
+      "recent": 4,
+      "seed": 121,
       "top": 66,
       "travel": [
         "rotation"
       ],
-      "weight": 0.409
+      "weight": 0.365
     },
     {
       "artist": "Regina Spektor",
@@ -2221,12 +2211,11 @@
       "days": 55,
       "last": "2026-09-23",
       "plays": 106,
-      "recent": 16,
+      "recent": 7,
       "seed": 29,
       "top": 68,
       "travel": [
         "rotation",
-        "heavy",
         "love",
         "live"
       ],
@@ -2237,13 +2226,11 @@
       "days": 54,
       "last": "2023-08-23",
       "plays": 162,
-      "recent": 1,
-      "seed": 256,
+      "recent": 0,
+      "seed": 284,
       "top": 70,
-      "travel": [
-        "rotation"
-      ],
-      "weight": 0.25
+      "travel": [],
+      "weight": 0.202
     },
     {
       "artist": "Simon & Garfunkel",
@@ -2251,7 +2238,7 @@
       "last": "2026-12-01",
       "plays": 103,
       "recent": 2,
-      "seed": 210,
+      "seed": 178,
       "top": 71,
       "travel": [
         "rotation"
@@ -2264,7 +2251,7 @@
       "last": "2026-11-03",
       "plays": 123,
       "recent": 5,
-      "seed": 118,
+      "seed": 91,
       "top": 72,
       "travel": [
         "rotation"
@@ -2276,8 +2263,8 @@
       "days": 53,
       "last": "2026-11-27",
       "plays": 90,
-      "recent": 16,
-      "seed": 52,
+      "recent": 12,
+      "seed": 43,
       "top": 73,
       "travel": [
         "rotation",
@@ -2292,7 +2279,7 @@
       "last": "2026-12-04",
       "plays": 120,
       "recent": 15,
-      "seed": 47,
+      "seed": 40,
       "top": 75,
       "travel": [
         "rotation",
@@ -2307,7 +2294,7 @@
       "last": "2025-06-21",
       "plays": 58,
       "recent": 2,
-      "seed": 234,
+      "seed": 198,
       "top": 76,
       "travel": [
         "rotation"
@@ -2319,8 +2306,8 @@
       "days": 52,
       "last": "2026-04-18",
       "plays": 169,
-      "recent": 21,
-      "seed": 42,
+      "recent": 18,
+      "seed": 37,
       "top": 74,
       "travel": [
         "rotation",
@@ -2333,7 +2320,7 @@
       "days": 51,
       "last": "2026-01-21",
       "plays": 121,
-      "recent": 21,
+      "recent": 11,
       "seed": 27,
       "top": 78,
       "travel": [
@@ -2359,13 +2346,13 @@
       "days": 51,
       "last": "2024-02-27",
       "plays": 100,
-      "recent": 5,
-      "seed": 123,
+      "recent": 1,
+      "seed": 227,
       "top": 79,
       "travel": [
         "rotation"
       ],
-      "weight": 0.413
+      "weight": 0.235
     },
     {
       "artist": "The Wailin' Jennys",
@@ -2373,10 +2360,10 @@
       "last": "2017-07-21",
       "plays": 131,
       "recent": 0,
-      "seed": null,
+      "seed": 297,
       "top": 77,
       "travel": [],
-      "weight": null
+      "weight": 0.196
     },
     {
       "artist": "Cat Stevens",
@@ -2394,37 +2381,35 @@
       "days": 49,
       "last": "2025-12-14",
       "plays": 127,
-      "recent": 10,
-      "seed": 48,
+      "recent": 6,
+      "seed": 74,
       "top": 82,
       "travel": [
-        "rotation",
-        "heavy"
+        "rotation"
       ],
-      "weight": 0.65
+      "weight": 0.468
     },
     {
       "artist": "Florence + the Machine",
       "days": 49,
       "last": "2026-12-15",
       "plays": 131,
-      "recent": 8,
-      "seed": 68,
+      "recent": 7,
+      "seed": 63,
       "top": 81,
       "travel": [
         "rotation",
-        "heavy",
         "live"
       ],
-      "weight": 0.561
+      "weight": 0.515
     },
     {
       "artist": "Manchester Orchestra",
       "days": 49,
       "last": "2026-11-03",
       "plays": 103,
-      "recent": 16,
-      "seed": 49,
+      "recent": 10,
+      "seed": 41,
       "top": 84,
       "travel": [
         "rotation",
@@ -2437,14 +2422,13 @@
       "days": 49,
       "last": "2026-04-25",
       "plays": 85,
-      "recent": 8,
-      "seed": 79,
+      "recent": 7,
+      "seed": 67,
       "top": 85,
       "travel": [
-        "rotation",
-        "heavy"
+        "rotation"
       ],
-      "weight": 0.533
+      "weight": 0.49
     },
     {
       "artist": "Van Morrison",
@@ -2452,7 +2436,7 @@
       "last": "2026-04-15",
       "plays": 87,
       "recent": 2,
-      "seed": 221,
+      "seed": 190,
       "top": 86,
       "travel": [
         "rotation"
@@ -2501,42 +2485,38 @@
       "days": 46,
       "last": "2023-10-20",
       "plays": 95,
-      "recent": 1,
-      "seed": 284,
+      "recent": 0,
+      "seed": null,
       "top": 90,
-      "travel": [
-        "rotation"
-      ],
-      "weight": 0.231
+      "travel": [],
+      "weight": null
     },
     {
       "artist": "Local Natives",
       "days": 45,
       "last": "2026-12-15",
       "plays": 191,
-      "recent": 10,
-      "seed": 44,
+      "recent": 4,
+      "seed": 106,
       "top": 91,
       "travel": [
         "rotation",
-        "heavy",
         "live"
       ],
-      "weight": 0.673
+      "weight": 0.4
     },
     {
       "artist": "Maroon 5",
       "days": 45,
       "last": "2026-12-03",
       "plays": 87,
-      "recent": 9,
-      "seed": 63,
+      "recent": 3,
+      "seed": 148,
       "top": 92,
       "travel": [
-        "rotation",
-        "heavy"
+        "rotation"
       ],
-      "weight": 0.573
+      "weight": 0.314
     },
     {
       "artist": "Aimee Mann",
@@ -2544,7 +2524,7 @@
       "last": "2025-09-29",
       "plays": 188,
       "recent": 6,
-      "seed": 102,
+      "seed": 69,
       "top": 93,
       "travel": [
         "rotation"
@@ -2556,7 +2536,7 @@
       "days": 44,
       "last": "2026-11-27",
       "plays": 135,
-      "recent": 20,
+      "recent": 18,
       "seed": 28,
       "top": 94,
       "travel": [
@@ -2571,8 +2551,8 @@
       "days": 43,
       "last": "2025-12-03",
       "plays": 205,
-      "recent": 14,
-      "seed": 41,
+      "recent": 12,
+      "seed": 36,
       "top": 95,
       "travel": [
         "rotation",
@@ -2586,7 +2566,7 @@
       "last": "2026-12-10",
       "plays": 101,
       "recent": 1,
-      "seed": 285,
+      "seed": 235,
       "top": 96,
       "travel": [
         "rotation"
@@ -2610,7 +2590,7 @@
       "last": "2026-04-02",
       "plays": 65,
       "recent": 1,
-      "seed": 298,
+      "seed": 248,
       "top": 97,
       "travel": [
         "rotation"
@@ -2622,13 +2602,13 @@
       "days": 42,
       "last": "2024-12-25",
       "plays": 128,
-      "recent": 4,
-      "seed": 153,
+      "recent": 2,
+      "seed": 180,
       "top": 99,
       "travel": [
         "rotation"
       ],
-      "weight": 0.371
+      "weight": 0.281
     },
     {
       "artist": "M. Ward",
@@ -2657,28 +2637,27 @@
       "days": 42,
       "last": "2026-01-16",
       "plays": 86,
-      "recent": 12,
-      "seed": 55,
+      "recent": 7,
+      "seed": 70,
       "top": 102,
       "travel": [
-        "rotation",
-        "heavy"
+        "rotation"
       ],
-      "weight": 0.61
+      "weight": 0.482
     },
     {
       "artist": "Cloud Cult",
       "days": 41,
       "last": "2026-06-20",
       "plays": 203,
-      "recent": 6,
-      "seed": 100,
+      "recent": 3,
+      "seed": 130,
       "top": 104,
       "travel": [
         "rotation",
         "live"
       ],
-      "weight": 0.483
+      "weight": 0.342
     },
     {
       "artist": "Grizzly Bear",
@@ -2686,7 +2665,7 @@
       "last": "2026-01-15",
       "plays": 104,
       "recent": 2,
-      "seed": 220,
+      "seed": 188,
       "top": 106,
       "travel": [
         "rotation"
@@ -2698,14 +2677,13 @@
       "days": 41,
       "last": "2025-09-29",
       "plays": 181,
-      "recent": 8,
-      "seed": 65,
+      "recent": 4,
+      "seed": 111,
       "top": 105,
       "travel": [
-        "rotation",
-        "heavy"
+        "rotation"
       ],
-      "weight": 0.57
+      "weight": 0.384
     },
     {
       "artist": "R.E.M.",
@@ -2713,7 +2691,7 @@
       "last": "2026-11-18",
       "plays": 99,
       "recent": 8,
-      "seed": 82,
+      "seed": 60,
       "top": 107,
       "travel": [
         "rotation",
@@ -2727,7 +2705,7 @@
       "last": "2025-03-21",
       "plays": 75,
       "recent": 4,
-      "seed": 159,
+      "seed": 125,
       "top": 109,
       "travel": [
         "rotation"
@@ -2761,28 +2739,28 @@
       "days": 41,
       "last": "2026-11-06",
       "plays": 210,
-      "recent": 13,
-      "seed": 43,
+      "recent": 8,
+      "seed": 48,
       "top": 103,
       "travel": [
         "rotation",
         "heavy",
         "live"
       ],
-      "weight": 0.673
+      "weight": 0.579
     },
     {
       "artist": "U2",
       "days": 41,
       "last": "2026-02-20",
       "plays": 85,
-      "recent": 5,
-      "seed": 137,
+      "recent": 4,
+      "seed": 123,
       "top": 108,
       "travel": [
         "rotation"
       ],
-      "weight": 0.395
+      "weight": 0.352
     },
     {
       "artist": "Björk",
@@ -2790,7 +2768,7 @@
       "last": "2026-12-12",
       "plays": 124,
       "recent": 22,
-      "seed": 50,
+      "seed": 42,
       "top": 112,
       "travel": [
         "rotation",
@@ -2815,7 +2793,7 @@
       "last": "2017-07-01",
       "plays": 76,
       "recent": 0,
-      "seed": 333,
+      "seed": 334,
       "top": 113,
       "travel": [
         "live"
@@ -2827,27 +2805,26 @@
       "days": 40,
       "last": "2025-06-21",
       "plays": 74,
-      "recent": 8,
-      "seed": 86,
+      "recent": 6,
+      "seed": 88,
       "top": 114,
       "travel": [
-        "rotation",
-        "heavy"
+        "rotation"
       ],
-      "weight": 0.512
+      "weight": 0.429
     },
     {
       "artist": "Broken Bells",
       "days": 39,
       "last": "2026-01-15",
       "plays": 160,
-      "recent": 4,
-      "seed": 149,
+      "recent": 2,
+      "seed": 173,
       "top": 116,
       "travel": [
         "rotation"
       ],
-      "weight": 0.377
+      "weight": 0.286
     },
     {
       "artist": "Paul Simon",
@@ -2865,13 +2842,13 @@
       "days": 39,
       "last": "2026-01-16",
       "plays": 95,
-      "recent": 4,
-      "seed": 157,
+      "recent": 3,
+      "seed": 150,
       "top": 117,
       "travel": [
         "rotation"
       ],
-      "weight": 0.355
+      "weight": 0.312
     },
     {
       "artist": "Belle and Sebastian",
@@ -2879,54 +2856,51 @@
       "last": "2025-06-17",
       "plays": 43,
       "recent": 1,
-      "seed": null,
+      "seed": 277,
       "top": 124,
       "travel": [
         "rotation"
       ],
-      "weight": null
+      "weight": 0.204
     },
     {
       "artist": "Beyoncé",
       "days": 38,
       "last": "2026-01-15",
       "plays": 66,
-      "recent": 13,
-      "seed": 60,
+      "recent": 6,
+      "seed": 95,
       "top": 121,
       "travel": [
-        "rotation",
-        "heavy"
+        "rotation"
       ],
-      "weight": 0.583
+      "weight": 0.42
     },
     {
       "artist": "Elton John",
       "days": 38,
       "last": "2026-12-01",
       "plays": 74,
-      "recent": 9,
-      "seed": 73,
+      "recent": 5,
+      "seed": 109,
       "top": 120,
       "travel": [
-        "rotation",
-        "heavy"
+        "rotation"
       ],
-      "weight": 0.55
+      "weight": 0.385
     },
     {
       "artist": "Gregory Alan Isakov",
       "days": 38,
       "last": "2026-10-30",
       "plays": 56,
-      "recent": 8,
+      "recent": 6,
       "seed": 96,
       "top": 123,
       "travel": [
-        "rotation",
-        "heavy"
+        "rotation"
       ],
-      "weight": 0.491
+      "weight": 0.411
     },
     {
       "artist": "The Killers",
@@ -2934,12 +2908,12 @@
       "last": "2024-06-27",
       "plays": 65,
       "recent": 1,
-      "seed": null,
+      "seed": 253,
       "top": 122,
       "travel": [
         "rotation"
       ],
-      "weight": null
+      "weight": 0.215
     },
     {
       "artist": "Wilco",
@@ -2947,7 +2921,7 @@
       "last": "2026-12-10",
       "plays": 76,
       "recent": 2,
-      "seed": 236,
+      "seed": 199,
       "top": 119,
       "travel": [
         "rotation"
@@ -2960,7 +2934,7 @@
       "last": "2026-12-15",
       "plays": 56,
       "recent": 3,
-      "seed": 196,
+      "seed": 165,
       "top": 129,
       "travel": [
         "rotation"
@@ -2973,12 +2947,12 @@
       "last": "2025-01-25",
       "plays": 63,
       "recent": 1,
-      "seed": null,
+      "seed": 257,
       "top": 127,
       "travel": [
         "rotation"
       ],
-      "weight": null
+      "weight": 0.214
     },
     {
       "artist": "My Morning Jacket",
@@ -2997,7 +2971,7 @@
       "last": "2026-11-07",
       "plays": 170,
       "recent": 2,
-      "seed": 203,
+      "seed": 170,
       "top": 125,
       "travel": [
         "rotation",
@@ -3011,7 +2985,7 @@
       "last": "2025-10-04",
       "plays": 57,
       "recent": 6,
-      "seed": 125,
+      "seed": 97,
       "top": 128,
       "travel": [
         "rotation"
@@ -3024,7 +2998,7 @@
       "last": "2026-11-18",
       "plays": 40,
       "recent": 2,
-      "seed": 274,
+      "seed": 223,
       "top": 133,
       "travel": [
         "rotation"
@@ -3064,12 +3038,12 @@
       "last": "2025-10-05",
       "plays": 52,
       "recent": 1,
-      "seed": null,
+      "seed": 267,
       "top": 132,
       "travel": [
         "rotation"
       ],
-      "weight": null
+      "weight": 0.208
     },
     {
       "artist": "Bright Eyes",
@@ -3077,53 +3051,51 @@
       "last": "2024-12-25",
       "plays": 38,
       "recent": 1,
-      "seed": null,
+      "seed": 293,
       "top": 140,
       "travel": [
         "rotation"
       ],
-      "weight": null
+      "weight": 0.199
     },
     {
       "artist": "Cake",
       "days": 35,
       "last": "2025-07-09",
       "plays": 73,
-      "recent": 11,
-      "seed": 59,
+      "recent": 6,
+      "seed": 94,
       "top": 136,
       "travel": [
-        "rotation",
-        "heavy"
+        "rotation"
       ],
-      "weight": 0.585
+      "weight": 0.421
     },
     {
       "artist": "George Michael",
       "days": 35,
       "last": "2026-10-23",
       "plays": 37,
-      "recent": 6,
-      "seed": 142,
+      "recent": 3,
+      "seed": 189,
       "top": 141,
       "travel": [
         "rotation"
       ],
-      "weight": 0.385
+      "weight": 0.273
     },
     {
       "artist": "Harry Styles",
       "days": 35,
       "last": "2026-03-27",
       "plays": 90,
-      "recent": 9,
-      "seed": 70,
+      "recent": 2,
+      "seed": 196,
       "top": 135,
       "travel": [
-        "rotation",
-        "heavy"
+        "rotation"
       ],
-      "weight": 0.558
+      "weight": 0.264
     },
     {
       "artist": "Margot & The Nuclear So & So's",
@@ -3164,7 +3136,7 @@
       "last": "2022-12-24",
       "plays": 125,
       "recent": 0,
-      "seed": 325,
+      "seed": 327,
       "top": 134,
       "travel": [
         "live"
@@ -3188,12 +3160,12 @@
       "last": "2025-02-01",
       "plays": 46,
       "recent": 1,
-      "seed": null,
+      "seed": 282,
       "top": 144,
       "travel": [
         "rotation"
       ],
-      "weight": null
+      "weight": 0.203
     },
     {
       "artist": "Midlake",
@@ -3201,7 +3173,7 @@
       "last": "2025-06-17",
       "plays": 86,
       "recent": 1,
-      "seed": 297,
+      "seed": 247,
       "top": 142,
       "travel": [
         "rotation"
@@ -3225,7 +3197,7 @@
       "last": "2026-12-03",
       "plays": 71,
       "recent": 1,
-      "seed": 306,
+      "seed": 256,
       "top": 145,
       "travel": [
         "rotation",
@@ -3238,13 +3210,13 @@
       "days": 33,
       "last": "2025-01-16",
       "plays": 54,
-      "recent": 3,
-      "seed": 205,
+      "recent": 2,
+      "seed": 213,
       "top": 148,
       "travel": [
         "rotation"
       ],
-      "weight": 0.285
+      "weight": 0.246
     },
     {
       "artist": "Eva Cassidy",
@@ -3262,13 +3234,13 @@
       "days": 33,
       "last": "2026-11-11",
       "plays": 49,
-      "recent": 2,
-      "seed": 267,
+      "recent": 1,
+      "seed": 279,
       "top": 149,
       "travel": [
         "rotation"
       ],
-      "weight": 0.243
+      "weight": 0.204
     },
     {
       "artist": "LCD Soundsystem",
@@ -3276,7 +3248,7 @@
       "last": "2026-11-10",
       "plays": 42,
       "recent": 8,
-      "seed": 111,
+      "seed": 78,
       "top": 156,
       "travel": [
         "rotation",
@@ -3289,27 +3261,26 @@
       "days": 32,
       "last": "2024-12-25",
       "plays": 83,
-      "recent": 8,
-      "seed": 91,
+      "recent": 3,
+      "seed": 161,
       "top": 153,
       "travel": [
-        "rotation",
-        "heavy"
+        "rotation"
       ],
-      "weight": 0.505
+      "weight": 0.3
     },
     {
       "artist": "Of Monsters and Men",
       "days": 32,
       "last": "2025-11-14",
       "plays": 62,
-      "recent": 3,
-      "seed": 199,
+      "recent": 2,
+      "seed": 208,
       "top": 155,
       "travel": [
         "rotation"
       ],
-      "weight": 0.289
+      "weight": 0.249
     },
     {
       "artist": "Pete Yorn",
@@ -3327,14 +3298,13 @@
       "days": 32,
       "last": "2025-06-17",
       "plays": 90,
-      "recent": 14,
-      "seed": 58,
+      "recent": 4,
+      "seed": 127,
       "top": 152,
       "travel": [
-        "rotation",
-        "heavy"
+        "rotation"
       ],
-      "weight": 0.593
+      "weight": 0.344
     },
     {
       "artist": "Sigur Rós",
@@ -3342,7 +3312,7 @@
       "last": "2025-12-16",
       "plays": 75,
       "recent": 2,
-      "seed": 248,
+      "seed": 204,
       "top": 154,
       "travel": [
         "rotation",
@@ -3369,12 +3339,12 @@
       "last": "2025-06-17",
       "plays": 84,
       "recent": 1,
-      "seed": null,
+      "seed": 252,
       "top": 158,
       "travel": [
         "rotation"
       ],
-      "weight": null
+      "weight": 0.217
     },
     {
       "artist": "Oasis",
@@ -3382,7 +3352,7 @@
       "last": "2025-04-21",
       "plays": 55,
       "recent": 3,
-      "seed": 208,
+      "seed": 176,
       "top": 159,
       "travel": [
         "rotation"
@@ -3395,7 +3365,7 @@
       "last": "2013-12-19",
       "plays": 176,
       "recent": 0,
-      "seed": 326,
+      "seed": 328,
       "top": 157,
       "travel": [
         "live"
@@ -3408,7 +3378,7 @@
       "last": "2026-04-01",
       "plays": 84,
       "recent": 4,
-      "seed": 163,
+      "seed": 132,
       "top": 161,
       "travel": [
         "rotation",
@@ -3444,7 +3414,7 @@
       "last": "2025-12-24",
       "plays": 79,
       "recent": 3,
-      "seed": 195,
+      "seed": 163,
       "top": 162,
       "travel": [
         "rotation"
@@ -3457,7 +3427,7 @@
       "last": "2026-12-03",
       "plays": 59,
       "recent": 7,
-      "seed": 114,
+      "seed": 83,
       "top": 164,
       "travel": [
         "rotation"
@@ -3469,25 +3439,23 @@
       "days": 30,
       "last": "2025-06-17",
       "plays": 67,
-      "recent": 10,
-      "seed": 66,
+      "recent": 3,
+      "seed": 167,
       "top": 163,
       "travel": [
-        "rotation",
-        "heavy"
+        "rotation"
       ],
-      "weight": 0.567
+      "weight": 0.289
     },
     {
       "artist": "MGMT",
       "days": 30,
       "last": "2023-12-16",
       "plays": 59,
-      "recent": 2,
-      "seed": 261,
+      "recent": 0,
+      "seed": 316,
       "top": 165,
       "travel": [
-        "rotation",
         "live"
       ],
       "weight": 0.4
@@ -3497,13 +3465,13 @@
       "days": 30,
       "last": "2026-11-15",
       "plays": 39,
-      "recent": 5,
-      "seed": 162,
+      "recent": 3,
+      "seed": 192,
       "top": 167,
       "travel": [
         "rotation"
       ],
-      "weight": 0.343
+      "weight": 0.269
     },
     {
       "artist": "The Frames",
@@ -3565,8 +3533,8 @@
       "days": 28,
       "last": "2026-11-13",
       "plays": 58,
-      "recent": 21,
-      "seed": 72,
+      "recent": 19,
+      "seed": 53,
       "top": 173,
       "travel": [
         "rotation",
@@ -3613,7 +3581,7 @@
       "last": "2025-12-03",
       "plays": 55,
       "recent": 3,
-      "seed": 214,
+      "seed": 181,
       "top": 174,
       "travel": [
         "rotation"
@@ -3647,8 +3615,8 @@
       "days": 27,
       "last": "2026-11-27",
       "plays": 81,
-      "recent": 18,
-      "seed": 62,
+      "recent": 16,
+      "seed": 50,
       "top": 180,
       "travel": [
         "rotation",
@@ -3661,13 +3629,13 @@
       "days": 27,
       "last": "2024-11-10",
       "plays": 68,
-      "recent": 3,
-      "seed": 204,
+      "recent": 1,
+      "seed": 269,
       "top": 181,
       "travel": [
         "rotation"
       ],
-      "weight": 0.286
+      "weight": 0.207
     },
     {
       "artist": "Muse",
@@ -3675,7 +3643,7 @@
       "last": "2026-12-06",
       "plays": 44,
       "recent": 15,
-      "seed": 83,
+      "seed": 61,
       "top": 184,
       "travel": [
         "rotation",
@@ -3700,7 +3668,7 @@
       "last": "2026-07-09",
       "plays": 50,
       "recent": 11,
-      "seed": 76,
+      "seed": 55,
       "top": 183,
       "travel": [
         "rotation",
@@ -3713,47 +3681,45 @@
       "days": 27,
       "last": "2023-08-29",
       "plays": 36,
-      "recent": 2,
-      "seed": 291,
+      "recent": 0,
+      "seed": null,
       "top": 187,
-      "travel": [
-        "rotation"
-      ],
-      "weight": 0.226
+      "travel": [],
+      "weight": null
     },
     {
       "artist": "The Strokes",
       "days": 27,
       "last": "2026-04-24",
       "plays": 41,
-      "recent": 6,
-      "seed": 148,
+      "recent": 5,
+      "seed": 131,
       "top": 186,
       "travel": [
         "rotation"
       ],
-      "weight": 0.377
+      "weight": 0.341
     },
     {
       "artist": "Tiësto",
       "days": 27,
       "last": "2026-07-14",
       "plays": 52,
-      "recent": 3,
-      "seed": 217,
+      "recent": 1,
+      "seed": 290,
       "top": 182,
       "travel": [
         "rotation"
       ],
-      "weight": 0.276
+      "weight": 0.2
     },
     {
       "artist": "Bad Bunny",
       "days": 26,
       "last": "2026-11-19",
       "plays": 140,
-      "recent": 26,
-      "seed": 53,
+      "recent": 25,
+      "seed": 46,
       "top": 189,
       "travel": [
         "rotation",
@@ -3789,7 +3755,7 @@
       "last": "2026-03-28",
       "plays": 81,
       "recent": 5,
-      "seed": 152,
+      "seed": 119,
       "top": 190,
       "travel": [
         "rotation"
@@ -3834,14 +3800,13 @@
       "days": 26,
       "last": "2025-10-23",
       "plays": 154,
-      "recent": 9,
-      "seed": 61,
+      "recent": 5,
+      "seed": 100,
       "top": 188,
       "travel": [
-        "rotation",
-        "heavy"
+        "rotation"
       ],
-      "weight": 0.574
+      "weight": 0.401
     },
     {
       "artist": "Landon Pigg",
@@ -3860,7 +3825,7 @@
       "last": "2026-12-04",
       "plays": 39,
       "recent": 5,
-      "seed": 165,
+      "seed": 135,
       "top": 195,
       "travel": [
         "rotation"
@@ -3883,8 +3848,8 @@
       "days": 26,
       "last": "2026-10-30",
       "plays": 59,
-      "recent": 18,
-      "seed": 74,
+      "recent": 16,
+      "seed": 54,
       "top": 192,
       "travel": [
         "rotation",
@@ -3898,25 +3863,25 @@
       "last": "2024-01-22",
       "plays": 64,
       "recent": 1,
-      "seed": null,
+      "seed": 274,
       "top": 191,
       "travel": [
         "rotation"
       ],
-      "weight": null
+      "weight": 0.205
     },
     {
       "artist": "Gorillaz",
       "days": 25,
       "last": "2026-03-05",
       "plays": 29,
-      "recent": 11,
-      "seed": 95,
+      "recent": 8,
+      "seed": 89,
       "top": null,
       "travel": [
         "heavy"
       ],
-      "weight": 0.494
+      "weight": 0.425
     },
     {
       "artist": "James Blake",
@@ -3924,7 +3889,7 @@
       "last": "2026-12-11",
       "plays": 73,
       "recent": 18,
-      "seed": 69,
+      "seed": 51,
       "top": null,
       "travel": [
         "heavy",
@@ -3938,7 +3903,7 @@
       "last": "2026-11-27",
       "plays": 52,
       "recent": 14,
-      "seed": 78,
+      "seed": 57,
       "top": null,
       "travel": [
         "heavy"
@@ -3951,7 +3916,7 @@
       "last": "2025-06-09",
       "plays": 207,
       "recent": 1,
-      "seed": 277,
+      "seed": 226,
       "top": null,
       "travel": [],
       "weight": 0.235
@@ -3962,7 +3927,7 @@
       "last": "2026-01-20",
       "plays": 47,
       "recent": 5,
-      "seed": 161,
+      "seed": 128,
       "top": null,
       "travel": [],
       "weight": 0.343
@@ -3972,8 +3937,32 @@
       "days": 25,
       "last": "2025-06-17",
       "plays": 40,
-      "recent": 7,
-      "seed": 130,
+      "recent": 5,
+      "seed": 137,
+      "top": null,
+      "travel": [
+        "live"
+      ],
+      "weight": 0.4
+    },
+    {
+      "artist": "Madonna",
+      "days": 24,
+      "last": "2026-11-20",
+      "plays": 90,
+      "recent": 5,
+      "seed": 116,
+      "top": null,
+      "travel": [],
+      "weight": 0.372
+    },
+    {
+      "artist": "P!nk",
+      "days": 24,
+      "last": "2026-01-31",
+      "plays": 83,
+      "recent": 6,
+      "seed": 99,
       "top": null,
       "travel": [
         "live"
@@ -3981,50 +3970,12 @@
       "weight": 0.408
     },
     {
-      "artist": "Madonna",
-      "days": 24,
-      "last": "2026-11-20",
-      "plays": 90,
-      "recent": 9,
-      "seed": 80,
-      "top": null,
-      "travel": [
-        "heavy"
-      ],
-      "weight": 0.532
-    },
-    {
-      "artist": "Michael Buble",
-      "days": 24,
-      "last": "2024-12-25",
-      "plays": 48,
-      "recent": 3,
-      "seed": 227,
-      "top": null,
-      "travel": [],
-      "weight": 0.269
-    },
-    {
-      "artist": "P!nk",
-      "days": 24,
-      "last": "2026-01-31",
-      "plays": 83,
-      "recent": 22,
-      "seed": 67,
-      "top": null,
-      "travel": [
-        "heavy",
-        "live"
-      ],
-      "weight": 0.566
-    },
-    {
       "artist": "The Raconteurs",
       "days": 24,
       "last": "2025-11-02",
       "plays": 48,
       "recent": 4,
-      "seed": 184,
+      "seed": 153,
       "top": null,
       "travel": [],
       "weight": 0.306
@@ -4035,7 +3986,7 @@
       "last": "2026-11-27",
       "plays": 73,
       "recent": 3,
-      "seed": 206,
+      "seed": 175,
       "top": null,
       "travel": [],
       "weight": 0.284
@@ -4046,7 +3997,7 @@
       "last": "2025-06-21",
       "plays": 72,
       "recent": 3,
-      "seed": 211,
+      "seed": 179,
       "top": null,
       "travel": [],
       "weight": 0.282
@@ -4057,7 +4008,7 @@
       "last": "2025-07-25",
       "plays": 183,
       "recent": 3,
-      "seed": 176,
+      "seed": 144,
       "top": null,
       "travel": [],
       "weight": 0.317
@@ -4067,24 +4018,24 @@
       "days": 23,
       "last": "2026-04-15",
       "plays": 50,
-      "recent": 7,
-      "seed": 122,
+      "recent": 5,
+      "seed": 129,
       "top": null,
       "travel": [],
-      "weight": 0.416
+      "weight": 0.342
     },
     {
       "artist": "Ellie Goulding",
       "days": 23,
       "last": "2025-04-18",
       "plays": 64,
-      "recent": 4,
-      "seed": 177,
+      "recent": 2,
+      "seed": 222,
       "top": null,
       "travel": [
         "live"
       ],
-      "weight": 0.316
+      "weight": 0.25
     },
     {
       "artist": "Hozier",
@@ -4092,7 +4043,7 @@
       "last": "2025-12-04",
       "plays": 35,
       "recent": 7,
-      "seed": 136,
+      "seed": 103,
       "top": null,
       "travel": [],
       "weight": 0.396
@@ -4103,7 +4054,7 @@
       "last": "2026-06-05",
       "plays": 43,
       "recent": 10,
-      "seed": 85,
+      "seed": 62,
       "top": null,
       "travel": [
         "heavy"
@@ -4115,13 +4066,11 @@
       "days": 23,
       "last": "2026-12-03",
       "plays": 45,
-      "recent": 9,
-      "seed": 101,
+      "recent": 4,
+      "seed": 158,
       "top": null,
-      "travel": [
-        "heavy"
-      ],
-      "weight": 0.483
+      "travel": [],
+      "weight": 0.301
     },
     {
       "artist": "Tegan and Sara",
@@ -4129,7 +4078,7 @@
       "last": "2026-12-03",
       "plays": 32,
       "recent": 4,
-      "seed": 202,
+      "seed": 169,
       "top": null,
       "travel": [],
       "weight": 0.287
@@ -4140,7 +4089,7 @@
       "last": "2022-03-20",
       "plays": 69,
       "recent": 0,
-      "seed": 324,
+      "seed": 325,
       "top": null,
       "travel": [
         "live"
@@ -4153,7 +4102,7 @@
       "last": "2026-04-01",
       "plays": 76,
       "recent": 20,
-      "seed": 71,
+      "seed": 52,
       "top": null,
       "travel": [
         "heavy",
@@ -4166,59 +4115,70 @@
       "days": 23,
       "last": "2025-12-24",
       "plays": 60,
-      "recent": 14,
-      "seed": 75,
+      "recent": 8,
+      "seed": 77,
       "top": null,
       "travel": [
         "heavy"
       ],
-      "weight": 0.54
+      "weight": 0.464
     },
     {
       "artist": "Vance Joy",
       "days": 23,
       "last": "2026-05-15",
       "plays": 25,
-      "recent": 5,
-      "seed": 181,
+      "recent": 4,
+      "seed": 183,
       "top": null,
       "travel": [],
-      "weight": 0.31
+      "weight": 0.277
     },
     {
       "artist": "A Tribe Called Quest",
       "days": 22,
       "last": "2026-01-21",
       "plays": 29,
-      "recent": 14,
-      "seed": 99,
+      "recent": 9,
+      "seed": 80,
       "top": null,
       "travel": [
         "heavy"
       ],
-      "weight": 0.485
+      "weight": 0.451
+    },
+    {
+      "artist": "Alabama Shakes",
+      "days": 22,
+      "last": "2025-06-21",
+      "plays": 79,
+      "recent": 1,
+      "seed": 272,
+      "top": null,
+      "travel": [],
+      "weight": 0.206
     },
     {
       "artist": "Bill Withers",
       "days": 22,
       "last": "2026-11-11",
       "plays": 48,
-      "recent": 3,
-      "seed": 230,
+      "recent": 2,
+      "seed": 240,
       "top": null,
       "travel": [],
-      "weight": 0.266
+      "weight": 0.229
     },
     {
       "artist": "Blonde Redhead",
       "days": 22,
       "last": "2025-06-17",
       "plays": 71,
-      "recent": 3,
-      "seed": 213,
+      "recent": 2,
+      "seed": 217,
       "top": null,
       "travel": [],
-      "weight": 0.28
+      "weight": 0.242
     },
     {
       "artist": "Destroyer",
@@ -4238,13 +4198,11 @@
       "days": 22,
       "last": "2025-11-02",
       "plays": 66,
-      "recent": 9,
-      "seed": 89,
+      "recent": 4,
+      "seed": 146,
       "top": null,
-      "travel": [
-        "heavy"
-      ],
-      "weight": 0.506
+      "travel": [],
+      "weight": 0.315
     },
     {
       "artist": "Guster",
@@ -4252,7 +4210,7 @@
       "last": "2024-12-06",
       "plays": 45,
       "recent": 6,
-      "seed": 150,
+      "seed": 117,
       "top": null,
       "travel": [
         "live"
@@ -4265,7 +4223,7 @@
       "last": "2026-04-17",
       "plays": 40,
       "recent": 11,
-      "seed": 87,
+      "seed": 64,
       "top": null,
       "travel": [
         "heavy"
@@ -4278,7 +4236,7 @@
       "last": "2026-01-06",
       "plays": 36,
       "recent": 4,
-      "seed": 197,
+      "seed": 166,
       "top": null,
       "travel": [],
       "weight": 0.29
@@ -4288,11 +4246,10 @@
       "days": 22,
       "last": "2026-12-01",
       "plays": 80,
-      "recent": 10,
+      "recent": 4,
       "seed": 30,
       "top": null,
       "travel": [
-        "heavy",
         "love"
       ],
       "weight": 0.558
@@ -4302,24 +4259,33 @@
       "days": 22,
       "last": "2026-12-03",
       "plays": 35,
-      "recent": 10,
-      "seed": 93,
+      "recent": 7,
+      "seed": 104,
       "top": null,
-      "travel": [
-        "heavy"
-      ],
-      "weight": 0.498
+      "travel": [],
+      "weight": 0.393
+    },
+    {
+      "artist": "Neutral Milk Hotel",
+      "days": 21,
+      "last": "2026-12-10",
+      "plays": 30,
+      "recent": 2,
+      "seed": 259,
+      "top": null,
+      "travel": [],
+      "weight": 0.213
     },
     {
       "artist": "The Fugees",
       "days": 21,
       "last": "2026-06-29",
       "plays": 33,
-      "recent": 5,
+      "recent": 4,
       "seed": 174,
       "top": null,
       "travel": [],
-      "weight": 0.319
+      "weight": 0.284
     },
     {
       "artist": "TV on the Radio",
@@ -4327,7 +4293,7 @@
       "last": "2025-11-05",
       "plays": 87,
       "recent": 2,
-      "seed": 259,
+      "seed": 211,
       "top": null,
       "travel": [],
       "weight": 0.247
@@ -4337,22 +4303,22 @@
       "days": 20,
       "last": "2025-06-21",
       "plays": 62,
-      "recent": 2,
-      "seed": 280,
+      "recent": 1,
+      "seed": 296,
       "top": null,
       "travel": [],
-      "weight": 0.234
+      "weight": 0.197
     },
     {
       "artist": "Billy Joel",
       "days": 20,
       "last": "2026-12-01",
       "plays": 48,
-      "recent": 4,
-      "seed": 190,
+      "recent": 2,
+      "seed": 243,
       "top": null,
       "travel": [],
-      "weight": 0.298
+      "weight": 0.226
     },
     {
       "artist": "CHVRCHES",
@@ -4360,7 +4326,7 @@
       "last": "2026-12-04",
       "plays": 65,
       "recent": 19,
-      "seed": 77,
+      "seed": 56,
       "top": null,
       "travel": [
         "heavy"
@@ -4372,24 +4338,13 @@
       "days": 20,
       "last": "2025-11-28",
       "plays": 66,
-      "recent": 9,
-      "seed": 92,
+      "recent": 8,
+      "seed": 79,
       "top": null,
       "travel": [
         "heavy"
       ],
-      "weight": 0.499
-    },
-    {
-      "artist": "Justin Bieber",
-      "days": 20,
-      "last": "2023-07-05",
-      "plays": 36,
-      "recent": 3,
-      "seed": 251,
-      "top": null,
-      "travel": [],
-      "weight": 0.252
+      "weight": 0.462
     },
     {
       "artist": "Metric",
@@ -4397,7 +4352,7 @@
       "last": "2026-12-09",
       "plays": 25,
       "recent": 9,
-      "seed": 116,
+      "seed": 86,
       "top": null,
       "travel": [
         "heavy"
@@ -4409,7 +4364,7 @@
       "days": 20,
       "last": "2023-03-26",
       "plays": 77,
-      "recent": 1,
+      "recent": 0,
       "seed": 318,
       "top": null,
       "travel": [
@@ -4422,24 +4377,24 @@
       "days": 20,
       "last": "2026-11-27",
       "plays": 43,
-      "recent": 10,
-      "seed": 88,
+      "recent": 8,
+      "seed": 85,
       "top": null,
       "travel": [
         "heavy"
       ],
-      "weight": 0.506
+      "weight": 0.435
     },
     {
       "artist": "Tripping Daisy",
       "days": 20,
       "last": "2026-10-30",
       "plays": 122,
-      "recent": 3,
-      "seed": 194,
+      "recent": 2,
+      "seed": 202,
       "top": null,
       "travel": [],
-      "weight": 0.296
+      "weight": 0.256
     },
     {
       "artist": "Beach House",
@@ -4447,7 +4402,7 @@
       "last": "2026-04-16",
       "plays": 49,
       "recent": 4,
-      "seed": 193,
+      "seed": 162,
       "top": null,
       "travel": [],
       "weight": 0.297
@@ -4457,8 +4412,8 @@
       "days": 19,
       "last": "2026-11-13",
       "plays": 39,
-      "recent": 16,
-      "seed": 94,
+      "recent": 10,
+      "seed": 66,
       "top": null,
       "travel": [
         "heavy"
@@ -4471,7 +4426,7 @@
       "last": "2026-11-03",
       "plays": 42,
       "recent": 9,
-      "seed": 110,
+      "seed": 76,
       "top": null,
       "travel": [
         "heavy"
@@ -4483,26 +4438,24 @@
       "days": 19,
       "last": "2026-11-15",
       "plays": 53,
-      "recent": 10,
-      "seed": 84,
+      "recent": 8,
+      "seed": 81,
       "top": null,
       "travel": [
         "heavy"
       ],
-      "weight": 0.517
+      "weight": 0.445
     },
     {
       "artist": "Janet Jackson",
       "days": 19,
       "last": "2026-04-24",
       "plays": 56,
-      "recent": 9,
-      "seed": 98,
+      "recent": 4,
+      "seed": 157,
       "top": null,
-      "travel": [
-        "heavy"
-      ],
-      "weight": 0.485
+      "travel": [],
+      "weight": 0.302
     },
     {
       "artist": "Linkin Park",
@@ -4510,7 +4463,7 @@
       "last": "2026-06-20",
       "plays": 45,
       "recent": 19,
-      "seed": 90,
+      "seed": 65,
       "top": null,
       "travel": [
         "heavy"
@@ -4522,18 +4475,18 @@
       "days": 19,
       "last": "2026-04-01",
       "plays": 31,
-      "recent": 7,
-      "seed": 147,
+      "recent": 5,
+      "seed": 151,
       "top": null,
       "travel": [],
-      "weight": 0.378
+      "weight": 0.311
     },
     {
       "artist": "Ms. Lauryn Hill",
       "days": 19,
       "last": "2026-11-18",
       "plays": 36,
-      "recent": 15,
+      "recent": 9,
       "seed": 31,
       "top": null,
       "travel": [
@@ -4547,21 +4500,19 @@
       "days": 19,
       "last": "2025-04-03",
       "plays": 29,
-      "recent": 8,
-      "seed": 131,
+      "recent": 7,
+      "seed": 115,
       "top": null,
-      "travel": [
-        "heavy"
-      ],
-      "weight": 0.408
+      "travel": [],
+      "weight": 0.375
     },
     {
       "artist": "Wolfgang Amadeus Mozart",
       "days": 19,
       "last": "2026-09-28",
       "plays": 65,
-      "recent": 12,
-      "seed": 81,
+      "recent": 10,
+      "seed": 59,
       "top": null,
       "travel": [
         "heavy"
@@ -4574,32 +4525,32 @@
       "last": "2026-03-06",
       "plays": 144,
       "recent": 6,
-      "seed": 121,
+      "seed": 93,
       "top": null,
       "travel": [],
       "weight": 0.422
     },
     {
-      "artist": "Christopher Jackson",
+      "artist": "Eddie Vedder",
       "days": 18,
-      "last": "2023-03-01",
-      "plays": 41,
+      "last": "2026-10-13",
+      "plays": 25,
       "recent": 2,
-      "seed": 299,
+      "seed": 285,
       "top": null,
       "travel": [],
-      "weight": 0.218
+      "weight": 0.202
     },
     {
       "artist": "Eminem",
       "days": 18,
       "last": "2025-01-17",
       "plays": 40,
-      "recent": 6,
-      "seed": 156,
+      "recent": 4,
+      "seed": 171,
       "top": null,
       "travel": [],
-      "weight": 0.355
+      "weight": 0.286
     },
     {
       "artist": "Fink",
@@ -4607,7 +4558,7 @@
       "last": "2026-11-15",
       "plays": 35,
       "recent": 5,
-      "seed": 178,
+      "seed": 147,
       "top": null,
       "travel": [
         "live"
@@ -4615,28 +4566,15 @@
       "weight": 0.4
     },
     {
-      "artist": "Fitz & The Tantrums",
-      "days": 18,
-      "last": "2023-11-27",
-      "plays": 66,
-      "recent": 3,
-      "seed": 224,
-      "top": null,
-      "travel": [],
-      "weight": 0.27
-    },
-    {
       "artist": "Lizzo",
       "days": 18,
       "last": "2026-11-11",
       "plays": 51,
-      "recent": 9,
-      "seed": 105,
+      "recent": 5,
+      "seed": 139,
       "top": null,
-      "travel": [
-        "heavy"
-      ],
-      "weight": 0.475
+      "travel": [],
+      "weight": 0.332
     },
     {
       "artist": "Mazzy Star",
@@ -4644,7 +4582,7 @@
       "last": "2026-11-27",
       "plays": 19,
       "recent": 4,
-      "seed": 247,
+      "seed": 203,
       "top": null,
       "travel": [],
       "weight": 0.255
@@ -4654,11 +4592,11 @@
       "days": 18,
       "last": "2026-11-13",
       "plays": 42,
-      "recent": 7,
-      "seed": 138,
+      "recent": 3,
+      "seed": 205,
       "top": null,
       "travel": [],
-      "weight": 0.392
+      "weight": 0.253
     },
     {
       "artist": "The Avett Brothers",
@@ -4666,7 +4604,7 @@
       "last": "2021-09-30",
       "plays": 66,
       "recent": 0,
-      "seed": 323,
+      "seed": 324,
       "top": null,
       "travel": [
         "live"
@@ -4678,11 +4616,11 @@
       "days": 18,
       "last": "2025-04-18",
       "plays": 26,
-      "recent": 4,
-      "seed": 228,
+      "recent": 3,
+      "seed": 224,
       "top": null,
       "travel": [],
-      "weight": 0.268
+      "weight": 0.236
     },
     {
       "artist": "Air",
@@ -4690,7 +4628,7 @@
       "last": "2026-05-30",
       "plays": 27,
       "recent": 5,
-      "seed": 187,
+      "seed": 160,
       "top": null,
       "travel": [],
       "weight": 0.3
@@ -4700,26 +4638,22 @@
       "days": 17,
       "last": "2026-10-30",
       "plays": 28,
-      "recent": 8,
-      "seed": 134,
+      "recent": 7,
+      "seed": 120,
       "top": null,
-      "travel": [
-        "heavy"
-      ],
-      "weight": 0.399
+      "travel": [],
+      "weight": 0.366
     },
     {
       "artist": "Bruno Mars",
       "days": 17,
       "last": "2026-04-01",
       "plays": 30,
-      "recent": 12,
-      "seed": 108,
+      "recent": 5,
+      "seed": 154,
       "top": null,
-      "travel": [
-        "heavy"
-      ],
-      "weight": 0.469
+      "travel": [],
+      "weight": 0.305
     },
     {
       "artist": "Evanescence",
@@ -4727,7 +4661,7 @@
       "last": "2026-12-06",
       "plays": 36,
       "recent": 7,
-      "seed": 145,
+      "seed": 113,
       "top": null,
       "travel": [],
       "weight": 0.38
@@ -4737,26 +4671,24 @@
       "days": 17,
       "last": "2026-11-27",
       "plays": 20,
-      "recent": 9,
-      "seed": 129,
+      "recent": 7,
+      "seed": 124,
       "top": null,
-      "travel": [
-        "heavy"
-      ],
-      "weight": 0.409
+      "travel": [],
+      "weight": 0.348
     },
     {
       "artist": "Passion Pit",
       "days": 17,
       "last": "2024-03-28",
       "plays": 21,
-      "recent": 6,
-      "seed": 173,
+      "recent": 2,
+      "seed": 322,
       "top": null,
       "travel": [
         "live"
       ],
-      "weight": 0.319
+      "weight": 0.25
     },
     {
       "artist": "Queen",
@@ -4764,7 +4696,7 @@
       "last": "2026-04-01",
       "plays": 21,
       "recent": 4,
-      "seed": 244,
+      "seed": 200,
       "top": null,
       "travel": [],
       "weight": 0.257
@@ -4775,21 +4707,10 @@
       "last": "2026-04-25",
       "plays": 30,
       "recent": 4,
-      "seed": 223,
+      "seed": 191,
       "top": null,
       "travel": [],
       "weight": 0.272
-    },
-    {
-      "artist": "Andrew Garfield",
-      "days": 16,
-      "last": "2026-02-11",
-      "plays": 59,
-      "recent": 2,
-      "seed": 292,
-      "top": null,
-      "travel": [],
-      "weight": 0.226
     },
     {
       "artist": "Jack White",
@@ -4812,7 +4733,7 @@
       "last": "2011-05-25",
       "plays": 43,
       "recent": 0,
-      "seed": 331,
+      "seed": 333,
       "top": null,
       "travel": [
         "live"
@@ -4825,7 +4746,7 @@
       "last": "2011-10-06",
       "plays": 40,
       "recent": 0,
-      "seed": 330,
+      "seed": 332,
       "top": null,
       "travel": [
         "live"
@@ -4833,12 +4754,23 @@
       "weight": 0.25
     },
     {
+      "artist": "Phil Collins",
+      "days": 16,
+      "last": "2025-06-21",
+      "plays": 41,
+      "recent": 2,
+      "seed": 255,
+      "top": null,
+      "travel": [],
+      "weight": 0.214
+    },
+    {
       "artist": "Phoebe Bridgers",
       "days": 16,
       "last": "2026-12-15",
       "plays": 32,
       "recent": 6,
-      "seed": 164,
+      "seed": 133,
       "top": null,
       "travel": [],
       "weight": 0.338
@@ -4848,90 +4780,88 @@
       "days": 16,
       "last": "2026-04-02",
       "plays": 24,
-      "recent": 4,
-      "seed": 238,
+      "recent": 3,
+      "seed": 241,
       "top": null,
       "travel": [],
-      "weight": 0.26
+      "weight": 0.229
     },
     {
       "artist": "Talking Heads",
       "days": 16,
       "last": "2026-04-04",
       "plays": 115,
-      "recent": 8,
-      "seed": 103,
+      "recent": 3,
+      "seed": 172,
       "top": null,
-      "travel": [
-        "heavy"
-      ],
-      "weight": 0.482
+      "travel": [],
+      "weight": 0.286
     },
     {
       "artist": "The Knife",
       "days": 16,
       "last": "2026-11-07",
       "plays": 30,
-      "recent": 4,
-      "seed": 225,
+      "recent": 2,
+      "seed": 276,
       "top": null,
       "travel": [],
-      "weight": 0.269
+      "weight": 0.204
     },
     {
-      "artist": "Ben Platt",
+      "artist": "Colin Meloy",
       "days": 15,
-      "last": "2026-02-11",
-      "plays": 27,
-      "recent": 4,
-      "seed": 235,
+      "last": "2026-11-10",
+      "plays": 36,
+      "recent": 2,
+      "seed": 266,
       "top": null,
       "travel": [],
-      "weight": 0.262
+      "weight": 0.208
     },
     {
       "artist": "Lady Gaga",
       "days": 15,
       "last": "2026-04-23",
       "plays": 18,
-      "recent": 7,
-      "seed": 167,
+      "recent": 5,
+      "seed": 184,
       "top": null,
       "travel": [],
-      "weight": 0.335
+      "weight": 0.275
     },
     {
       "artist": "Mos Def",
       "days": 15,
       "last": "2026-03-17",
       "plays": 50,
-      "recent": 4,
-      "seed": 200,
+      "recent": 2,
+      "seed": 250,
       "top": null,
       "travel": [],
-      "weight": 0.288
+      "weight": 0.218
     },
     {
       "artist": "Neko Case",
       "days": 15,
       "last": "2026-10-14",
       "plays": 26,
-      "recent": 4,
-      "seed": 237,
+      "recent": 3,
+      "seed": 239,
       "top": null,
       "travel": [],
-      "weight": 0.261
+      "weight": 0.229
     },
     {
       "artist": "Pentatonix",
       "days": 15,
       "last": "2025-11-28",
       "plays": 78,
-      "recent": 4,
-      "seed": 183,
+      "recent": 2,
+      "seed": 232,
       "top": null,
       "travel": [],
-      "weight": 0.306
+      "weight": 0.232
     },
     {
       "artist": "St. Vincent",
@@ -4939,7 +4869,7 @@
       "last": "2026-11-07",
       "plays": 31,
       "recent": 4,
-      "seed": 229,
+      "seed": 194,
       "top": null,
       "travel": [
         "live"
@@ -4952,7 +4882,7 @@
       "last": "2025-06-17",
       "plays": 37,
       "recent": 4,
-      "seed": 219,
+      "seed": 187,
       "top": null,
       "travel": [],
       "weight": 0.275
@@ -4963,7 +4893,7 @@
       "last": "2025-07-24",
       "plays": 16,
       "recent": 4,
-      "seed": 271,
+      "seed": 218,
       "top": null,
       "travel": [
         "live"
@@ -4976,7 +4906,7 @@
       "last": "2026-12-08",
       "plays": 35,
       "recent": 14,
-      "seed": 109,
+      "seed": 75,
       "top": null,
       "travel": [
         "heavy",
@@ -4989,8 +4919,8 @@
       "days": 14,
       "last": "2026-06-11",
       "plays": 39,
-      "recent": 12,
-      "seed": 106,
+      "recent": 10,
+      "seed": 71,
       "top": null,
       "travel": [
         "heavy"
@@ -5002,11 +4932,11 @@
       "days": 14,
       "last": "2024-03-28",
       "plays": 34,
-      "recent": 4,
-      "seed": 226,
+      "recent": 2,
+      "seed": 278,
       "top": null,
       "travel": [],
-      "weight": 0.269
+      "weight": 0.204
     },
     {
       "artist": "Dolly Parton",
@@ -5014,7 +4944,7 @@
       "last": "2026-04-15",
       "plays": 26,
       "recent": 3,
-      "seed": 290,
+      "seed": 242,
       "top": null,
       "travel": [],
       "weight": 0.227
@@ -5024,11 +4954,11 @@
       "days": 14,
       "last": "2024-08-08",
       "plays": 26,
-      "recent": 4,
-      "seed": 242,
+      "recent": 2,
+      "seed": 300,
       "top": null,
       "travel": [],
-      "weight": 0.258
+      "weight": 0.196
     },
     {
       "artist": "French Kicks",
@@ -5036,7 +4966,7 @@
       "last": "2008-10-16",
       "plays": 76,
       "recent": 0,
-      "seed": 329,
+      "seed": 331,
       "top": null,
       "travel": [
         "live"
@@ -5048,11 +4978,11 @@
       "days": 14,
       "last": "2026-04-02",
       "plays": 32,
-      "recent": 5,
-      "seed": 189,
+      "recent": 3,
+      "seed": 230,
       "top": null,
       "travel": [],
-      "weight": 0.299
+      "weight": 0.234
     },
     {
       "artist": "Woodkid",
@@ -5060,7 +4990,7 @@
       "last": "2026-11-19",
       "plays": 48,
       "recent": 14,
-      "seed": 97,
+      "seed": 68,
       "top": null,
       "travel": [
         "heavy"
@@ -5072,22 +5002,11 @@
       "days": 14,
       "last": "2025-04-16",
       "plays": 40,
-      "recent": 5,
-      "seed": 182,
+      "recent": 2,
+      "seed": 262,
       "top": null,
       "travel": [],
-      "weight": 0.309
-    },
-    {
-      "artist": "10,000 Maniacs",
-      "days": 13,
-      "last": "2026-04-15",
-      "plays": 29,
-      "recent": 6,
-      "seed": 172,
-      "top": null,
-      "travel": [],
-      "weight": 0.322
+      "weight": 0.209
     },
     {
       "artist": "Billie Holiday",
@@ -5095,7 +5014,7 @@
       "last": "2026-04-04",
       "plays": 25,
       "recent": 3,
-      "seed": 293,
+      "seed": 245,
       "top": null,
       "travel": [],
       "weight": 0.223
@@ -5105,86 +5024,73 @@
       "days": 13,
       "last": "2026-10-31",
       "plays": 13,
-      "recent": 9,
-      "seed": 155,
+      "recent": 8,
+      "seed": 136,
       "top": null,
       "travel": [
         "heavy"
       ],
-      "weight": 0.364
+      "weight": 0.337
     },
     {
       "artist": "Katy Perry",
       "days": 13,
       "last": "2025-06-17",
       "plays": 17,
-      "recent": 4,
-      "seed": 275,
+      "recent": 3,
+      "seed": 263,
       "top": null,
       "travel": [],
-      "weight": 0.238
+      "weight": 0.209
     },
     {
       "artist": "Lo Moon",
       "days": 13,
       "last": "2026-01-26",
       "plays": 40,
-      "recent": 4,
-      "seed": 222,
+      "recent": 3,
+      "seed": 221,
       "top": null,
       "travel": [],
-      "weight": 0.273
-    },
-    {
-      "artist": "Major Lazer",
-      "days": 13,
-      "last": "2025-10-05",
-      "plays": 23,
-      "recent": 6,
-      "seed": 180,
-      "top": null,
-      "travel": [],
-      "weight": 0.31
+      "weight": 0.24
     },
     {
       "artist": "Metallica",
       "days": 13,
       "last": "2026-10-02",
       "plays": 33,
-      "recent": 10,
-      "seed": 112,
+      "recent": 9,
+      "seed": 90,
       "top": null,
       "travel": [
         "heavy",
         "live"
       ],
-      "weight": 0.456
+      "weight": 0.424
     },
     {
       "artist": "Morcheeba",
       "days": 13,
       "last": "2025-06-21",
       "plays": 35,
-      "recent": 5,
-      "seed": 188,
+      "recent": 3,
+      "seed": 228,
       "top": null,
       "travel": [
         "live"
       ],
-      "weight": 0.299
+      "weight": 0.25
     },
     {
       "artist": "Prince",
       "days": 13,
       "last": "2026-04-15",
       "plays": 15,
-      "recent": 8,
-      "seed": 160,
+      "recent": 3,
+      "seed": 275,
       "top": null,
-      "travel": [
-        "heavy"
-      ],
-      "weight": 0.345
+      "travel": [],
+      "weight": 0.205
     },
     {
       "artist": "Robert Schumann",
@@ -5192,7 +5098,7 @@
       "last": "2026-04-02",
       "plays": 47,
       "recent": 7,
-      "seed": 146,
+      "seed": 114,
       "top": null,
       "travel": [],
       "weight": 0.38
@@ -5202,24 +5108,13 @@
       "days": 13,
       "last": "2026-04-15",
       "plays": 26,
-      "recent": 4,
-      "seed": 249,
+      "recent": 1,
+      "seed": 326,
       "top": null,
       "travel": [
         "live"
       ],
-      "weight": 0.255
-    },
-    {
-      "artist": "Stealers Wheel",
-      "days": 13,
-      "last": "2025-11-28",
-      "plays": 13,
-      "recent": 4,
-      "seed": 289,
-      "top": null,
-      "travel": [],
-      "weight": 0.227
+      "weight": 0.25
     },
     {
       "artist": "Sugar",
@@ -5227,7 +5122,7 @@
       "last": "2026-07-19",
       "plays": 40,
       "recent": 10,
-      "seed": 107,
+      "seed": 72,
       "top": null,
       "travel": [
         "heavy"
@@ -5235,25 +5130,12 @@
       "weight": 0.47
     },
     {
-      "artist": "Tonic",
-      "days": 13,
-      "last": "2026-04-01",
-      "plays": 13,
-      "recent": 8,
-      "seed": 166,
-      "top": null,
-      "travel": [
-        "heavy"
-      ],
-      "weight": 0.337
-    },
-    {
       "artist": "Backstreet Boys",
       "days": 12,
       "last": "2026-11-23",
       "plays": 13,
       "recent": 10,
-      "seed": 140,
+      "seed": 107,
       "top": null,
       "travel": [
         "heavy"
@@ -5261,61 +5143,39 @@
       "weight": 0.386
     },
     {
-      "artist": "Drake",
+      "artist": "Eels",
       "days": 12,
-      "last": "2024-01-22",
-      "plays": 30,
-      "recent": 4,
-      "seed": 243,
+      "last": "2026-11-18",
+      "plays": 31,
+      "recent": 2,
+      "seed": 298,
       "top": null,
       "travel": [],
-      "weight": 0.258
-    },
-    {
-      "artist": "John Legend",
-      "days": 12,
-      "last": "2025-04-16",
-      "plays": 28,
-      "recent": 4,
-      "seed": 250,
-      "top": null,
-      "travel": [],
-      "weight": 0.255
+      "weight": 0.196
     },
     {
       "artist": "Kendrick Lamar",
       "days": 12,
       "last": "2026-04-16",
       "plays": 22,
-      "recent": 10,
-      "seed": 119,
+      "recent": 9,
+      "seed": 105,
       "top": null,
       "travel": [
         "heavy"
       ],
-      "weight": 0.422
+      "weight": 0.393
     },
     {
       "artist": "Lorde",
       "days": 12,
       "last": "2026-01-16",
       "plays": 27,
-      "recent": 5,
-      "seed": 207,
-      "top": null,
-      "travel": [],
-      "weight": 0.284
-    },
-    {
-      "artist": "My Brightest Diamond",
-      "days": 12,
-      "last": "2023-03-28",
-      "plays": 23,
       "recent": 3,
-      "seed": 300,
+      "seed": 246,
       "top": null,
       "travel": [],
-      "weight": 0.217
+      "weight": 0.223
     },
     {
       "artist": "Sleigh Bells",
@@ -5331,100 +5191,96 @@
       "weight": 0.25
     },
     {
-      "artist": "Sneaker Pimps",
+      "artist": "The Chemical Brothers",
       "days": 12,
-      "last": "2024-03-27",
-      "plays": 17,
-      "recent": 4,
-      "seed": 278,
+      "last": "2025-11-08",
+      "plays": 15,
+      "recent": 3,
+      "seed": 287,
       "top": null,
       "travel": [],
-      "weight": 0.234
+      "weight": 0.202
+    },
+    {
+      "artist": "The Magnetic Fields",
+      "days": 12,
+      "last": "2025-02-15",
+      "plays": 15,
+      "recent": 3,
+      "seed": 288,
+      "top": null,
+      "travel": [],
+      "weight": 0.202
     },
     {
       "artist": "The Smile",
       "days": 12,
       "last": "2026-11-27",
       "plays": 22,
-      "recent": 10,
-      "seed": 120,
+      "recent": 8,
+      "seed": 122,
       "top": null,
       "travel": [
         "heavy"
       ],
-      "weight": 0.422
+      "weight": 0.363
     },
     {
       "artist": "Alanis Morissette",
       "days": 11,
       "last": "2026-11-18",
       "plays": 38,
-      "recent": 10,
-      "seed": 113,
+      "recent": 9,
+      "seed": 92,
       "top": null,
       "travel": [
         "heavy"
       ],
-      "weight": 0.455
+      "weight": 0.423
     },
     {
-      "artist": "Alessia Cara",
+      "artist": "Amy Winehouse",
       "days": 11,
-      "last": "2024-07-02",
-      "plays": 22,
-      "recent": 4,
-      "seed": 269,
+      "last": "2026-04-15",
+      "plays": 24,
+      "recent": 3,
+      "seed": 254,
       "top": null,
       "travel": [],
-      "weight": 0.241
+      "weight": 0.215
     },
     {
       "artist": "Childish Gambino",
       "days": 11,
       "last": "2026-04-17",
       "plays": 53,
-      "recent": 8,
-      "seed": 124,
+      "recent": 6,
+      "seed": 126,
       "top": null,
-      "travel": [
-        "heavy"
-      ],
-      "weight": 0.411
+      "travel": [],
+      "weight": 0.344
     },
     {
       "artist": "Danger Mouse",
       "days": 11,
       "last": "2026-06-20",
       "plays": 32,
-      "recent": 8,
-      "seed": 144,
-      "top": null,
-      "travel": [
-        "heavy"
-      ],
-      "weight": 0.38
-    },
-    {
-      "artist": "George Ezra",
-      "days": 11,
-      "last": "2024-02-27",
-      "plays": 58,
-      "recent": 4,
-      "seed": 212,
+      "recent": 6,
+      "seed": 142,
       "top": null,
       "travel": [],
-      "weight": 0.281
+      "weight": 0.319
     },
     {
-      "artist": "Sam Smith",
+      "artist": "Julien Baker",
       "days": 11,
-      "last": "2026-01-16",
-      "plays": 14,
-      "recent": 5,
-      "seed": 254,
+      "last": "2026-05-03",
+      "plays": 21,
+      "recent": 3,
+      "seed": 261,
       "top": null,
       "travel": [],
-      "weight": 0.25
+      "weight": 0.211
     },
     {
       "artist": "Wolf Parade",
@@ -5445,7 +5301,7 @@
       "last": "2026-04-24",
       "plays": 10,
       "recent": 2,
-      "seed": 310,
+      "seed": 309,
       "top": null,
       "travel": [
         "live"
@@ -5453,12 +5309,23 @@
       "weight": 0.25
     },
     {
+      "artist": "Gotye",
+      "days": 10,
+      "last": "2026-06-04",
+      "plays": 20,
+      "recent": 3,
+      "seed": 273,
+      "top": null,
+      "travel": [],
+      "weight": 0.205
+    },
+    {
       "artist": "Live",
       "days": 10,
       "last": "2026-11-19",
       "plays": 19,
       "recent": 9,
-      "seed": 151,
+      "seed": 118,
       "top": null,
       "travel": [
         "heavy"
@@ -5470,27 +5337,24 @@
       "days": 10,
       "last": "2025-10-27",
       "plays": 13,
-      "recent": 9,
-      "seed": 158,
+      "recent": 5,
+      "seed": 216,
       "top": null,
-      "travel": [
-        "heavy"
-      ],
-      "weight": 0.347
+      "travel": [],
+      "weight": 0.243
     },
     {
       "artist": "Sinead O'Connor",
       "days": 10,
       "last": "2026-11-11",
       "plays": 27,
-      "recent": 8,
-      "seed": 154,
+      "recent": 5,
+      "seed": 185,
       "top": null,
       "travel": [
-        "heavy",
         "live"
       ],
-      "weight": 0.364
+      "weight": 0.275
     },
     {
       "artist": "Soundgarden",
@@ -5498,7 +5362,7 @@
       "last": "2026-11-27",
       "plays": 27,
       "recent": 4,
-      "seed": 260,
+      "seed": 212,
       "top": null,
       "travel": [],
       "weight": 0.246
@@ -5509,7 +5373,7 @@
       "last": "2026-12-03",
       "plays": 19,
       "recent": 10,
-      "seed": 133,
+      "seed": 101,
       "top": null,
       "travel": [
         "heavy"
@@ -5522,7 +5386,7 @@
       "last": "2025-08-08",
       "plays": 41,
       "recent": 3,
-      "seed": 283,
+      "seed": 234,
       "top": null,
       "travel": [
         "live"
@@ -5535,7 +5399,7 @@
       "last": "2026-01-15",
       "plays": 22,
       "recent": 10,
-      "seed": 127,
+      "seed": 98,
       "top": null,
       "travel": [
         "heavy"
@@ -5548,7 +5412,7 @@
       "last": "2026-11-07",
       "plays": 45,
       "recent": 1,
-      "seed": 315,
+      "seed": 314,
       "top": null,
       "travel": [
         "live"
@@ -5556,26 +5420,15 @@
       "weight": 0.4
     },
     {
-      "artist": "Alicia Keys",
-      "days": 9,
-      "last": "2025-11-14",
-      "plays": 10,
-      "recent": 6,
-      "seed": 252,
-      "top": null,
-      "travel": [],
-      "weight": 0.251
-    },
-    {
       "artist": "Billie Eilish",
       "days": 9,
       "last": "2026-09-21",
       "plays": 15,
-      "recent": 7,
-      "seed": 192,
+      "recent": 4,
+      "seed": 251,
       "top": null,
       "travel": [],
-      "weight": 0.297
+      "weight": 0.218
     },
     {
       "artist": "Blind Melon",
@@ -5583,7 +5436,7 @@
       "last": "2026-11-18",
       "plays": 50,
       "recent": 3,
-      "seed": 279,
+      "seed": 229,
       "top": null,
       "travel": [],
       "weight": 0.234
@@ -5602,23 +5455,12 @@
       "weight": 0.4
     },
     {
-      "artist": "Calvin Harris",
-      "days": 9,
-      "last": "2024-03-25",
-      "plays": 21,
-      "recent": 5,
-      "seed": 240,
-      "top": null,
-      "travel": [],
-      "weight": 0.259
-    },
-    {
       "artist": "Dave Matthews",
       "days": 9,
       "last": "2026-10-13",
       "plays": 17,
       "recent": 3,
-      "seed": 332,
+      "seed": 299,
       "top": null,
       "travel": [
         "live"
@@ -5626,69 +5468,56 @@
       "weight": 0.25
     },
     {
+      "artist": "Faith No More",
+      "days": 9,
+      "last": "2026-01-19",
+      "plays": 52,
+      "recent": 2,
+      "seed": 280,
+      "top": null,
+      "travel": [],
+      "weight": 0.204
+    },
+    {
       "artist": "Kate Bush",
       "days": 9,
       "last": "2026-04-24",
       "plays": 22,
-      "recent": 6,
-      "seed": 198,
+      "recent": 4,
+      "seed": 231,
       "top": null,
       "travel": [],
-      "weight": 0.29
+      "weight": 0.233
     },
     {
       "artist": "Marshmello",
       "days": 9,
       "last": "2026-10-25",
       "plays": 16,
-      "recent": 8,
-      "seed": 171,
+      "recent": 5,
+      "seed": 209,
       "top": null,
-      "travel": [
-        "heavy"
-      ],
-      "weight": 0.327
+      "travel": [],
+      "weight": 0.247
     },
     {
       "artist": "Marvin Gaye",
       "days": 9,
       "last": "2026-12-01",
       "plays": 21,
-      "recent": 4,
-      "seed": 282,
+      "recent": 3,
+      "seed": 281,
       "top": null,
       "travel": [],
-      "weight": 0.231
-    },
-    {
-      "artist": "OutKast",
-      "days": 9,
-      "last": "2026-05-13",
-      "plays": 11,
-      "recent": 6,
-      "seed": 246,
-      "top": null,
-      "travel": [],
-      "weight": 0.256
-    },
-    {
-      "artist": "Shakey Graves",
-      "days": 9,
-      "last": "2023-10-30",
-      "plays": 15,
-      "recent": 5,
-      "seed": 265,
-      "top": null,
-      "travel": [],
-      "weight": 0.244
+      "weight": 0.203
     },
     {
       "artist": "Shovels & Rope",
       "days": 9,
       "last": "2023-11-21",
       "plays": 31,
-      "recent": 1,
-      "seed": 312,
+      "recent": 0,
+      "seed": 311,
       "top": null,
       "travel": [
         "live"
@@ -5701,7 +5530,7 @@
       "last": "2026-12-15",
       "plays": 54,
       "recent": 5,
-      "seed": 185,
+      "seed": 156,
       "top": null,
       "travel": [
         "live"
@@ -5713,55 +5542,22 @@
       "days": 9,
       "last": "2025-11-02",
       "plays": 29,
-      "recent": 7,
-      "seed": 169,
+      "recent": 6,
+      "seed": 155,
       "top": null,
       "travel": [],
-      "weight": 0.333
-    },
-    {
-      "artist": "Avicii",
-      "days": 8,
-      "last": "2025-06-03",
-      "plays": 18,
-      "recent": 4,
-      "seed": 295,
-      "top": null,
-      "travel": [],
-      "weight": 0.221
+      "weight": 0.303
     },
     {
       "artist": "Brittany Howard",
       "days": 8,
       "last": "2026-06-27",
       "plays": 10,
-      "recent": 6,
-      "seed": 262,
+      "recent": 4,
+      "seed": 295,
       "top": null,
       "travel": [],
-      "weight": 0.245
-    },
-    {
-      "artist": "Erasure",
-      "days": 8,
-      "last": "2025-04-18",
-      "plays": 16,
-      "recent": 5,
-      "seed": 268,
-      "top": null,
-      "travel": [],
-      "weight": 0.242
-    },
-    {
-      "artist": "HAIM",
-      "days": 8,
-      "last": "2026-06-27",
-      "plays": 19,
-      "recent": 5,
-      "seed": 255,
-      "top": null,
-      "travel": [],
-      "weight": 0.25
+      "weight": 0.198
     },
     {
       "artist": "Low Roar",
@@ -5769,7 +5565,7 @@
       "last": "2026-10-30",
       "plays": 48,
       "recent": 8,
-      "seed": 141,
+      "seed": 108,
       "top": null,
       "travel": [
         "heavy"
@@ -5782,7 +5578,7 @@
       "last": "2026-10-09",
       "plays": 111,
       "recent": 8,
-      "seed": 115,
+      "seed": 84,
       "top": null,
       "travel": [
         "heavy"
@@ -5790,26 +5586,15 @@
       "weight": 0.437
     },
     {
-      "artist": "MUNA",
-      "days": 8,
-      "last": "2026-04-17",
-      "plays": 18,
-      "recent": 4,
-      "seed": 296,
-      "top": null,
-      "travel": [],
-      "weight": 0.221
-    },
-    {
       "artist": "Panic at the Disco",
       "days": 8,
       "last": "2025-11-02",
       "plays": 29,
-      "recent": 6,
-      "seed": 191,
+      "recent": 5,
+      "seed": 193,
       "top": null,
       "travel": [],
-      "weight": 0.298
+      "weight": 0.269
     },
     {
       "artist": "RÜFÜS DU SOL",
@@ -5817,7 +5602,7 @@
       "last": "2026-12-03",
       "plays": 33,
       "recent": 7,
-      "seed": 168,
+      "seed": 138,
       "top": null,
       "travel": [],
       "weight": 0.334
@@ -5827,11 +5612,11 @@
       "days": 8,
       "last": "2026-04-16",
       "plays": 17,
-      "recent": 5,
-      "seed": 264,
+      "recent": 4,
+      "seed": 249,
       "top": null,
       "travel": [],
-      "weight": 0.245
+      "weight": 0.218
     },
     {
       "artist": "Tenacious D",
@@ -5839,7 +5624,7 @@
       "last": "2024-06-25",
       "plays": 12,
       "recent": 5,
-      "seed": 287,
+      "seed": 238,
       "top": null,
       "travel": [],
       "weight": 0.229
@@ -5849,22 +5634,11 @@
       "days": 8,
       "last": "2025-06-17",
       "plays": 23,
-      "recent": 5,
-      "seed": 241,
-      "top": null,
-      "travel": [],
-      "weight": 0.258
-    },
-    {
-      "artist": "The Prodigy",
-      "days": 8,
-      "last": "2026-11-11",
-      "plays": 22,
       "recent": 4,
-      "seed": 288,
+      "seed": 236,
       "top": null,
       "travel": [],
-      "weight": 0.229
+      "weight": 0.23
     },
     {
       "artist": "Tracy Bonham",
@@ -5872,7 +5646,7 @@
       "last": "2025-12-03",
       "plays": 9,
       "recent": 6,
-      "seed": 273,
+      "seed": 220,
       "top": null,
       "travel": [],
       "weight": 0.24
@@ -5882,11 +5656,22 @@
       "days": 8,
       "last": "2026-04-01",
       "plays": 27,
-      "recent": 5,
-      "seed": 231,
+      "recent": 3,
+      "seed": 265,
       "top": null,
       "travel": [],
-      "weight": 0.265
+      "weight": 0.208
+    },
+    {
+      "artist": "Violent Femmes",
+      "days": 8,
+      "last": "2025-07-09",
+      "plays": 8,
+      "recent": 5,
+      "seed": 260,
+      "top": null,
+      "travel": [],
+      "weight": 0.212
     },
     {
       "artist": "Annabelle Dinda",
@@ -5894,7 +5679,7 @@
       "last": "2026-12-03",
       "plays": 7,
       "recent": 7,
-      "seed": 266,
+      "seed": 215,
       "top": null,
       "travel": [],
       "weight": 0.244
@@ -5904,11 +5689,22 @@
       "days": 7,
       "last": "2026-11-11",
       "plays": 26,
-      "recent": 7,
-      "seed": 179,
+      "recent": 3,
+      "seed": 286,
       "top": null,
       "travel": [],
-      "weight": 0.313
+      "weight": 0.202
+    },
+    {
+      "artist": "Rage Against the Machine",
+      "days": 7,
+      "last": "2025-10-05",
+      "plays": 7,
+      "recent": 5,
+      "seed": 289,
+      "top": null,
+      "travel": [],
+      "weight": 0.2
     },
     {
       "artist": "Spiritbox",
@@ -5916,7 +5712,7 @@
       "last": "2026-12-06",
       "plays": 8,
       "recent": 7,
-      "seed": 253,
+      "seed": 206,
       "top": null,
       "travel": [],
       "weight": 0.25
@@ -5927,7 +5723,7 @@
       "last": "2025-11-04",
       "plays": 9,
       "recent": 7,
-      "seed": 245,
+      "seed": 201,
       "top": null,
       "travel": [],
       "weight": 0.257
@@ -5938,7 +5734,7 @@
       "last": "2026-11-07",
       "plays": 40,
       "recent": 5,
-      "seed": 216,
+      "seed": 182,
       "top": null,
       "travel": [],
       "weight": 0.277
@@ -5957,25 +5753,36 @@
       "weight": 0.4
     },
     {
+      "artist": "Barenaked Ladies",
+      "days": 6,
+      "last": "2025-09-27",
+      "plays": 6,
+      "recent": 6,
+      "seed": 268,
+      "top": null,
+      "travel": [],
+      "weight": 0.208
+    },
+    {
       "artist": "Grouplove",
       "days": 6,
       "last": "2024-03-28",
       "plays": 13,
-      "recent": 4,
-      "seed": 308,
+      "recent": 1,
+      "seed": 307,
       "top": null,
       "travel": [
         "live"
       ],
-      "weight": 0.4
+      "weight": 0.25
     },
     {
       "artist": "Indigo Girls",
       "days": 6,
       "last": "2023-10-20",
       "plays": 21,
-      "recent": 1,
-      "seed": 328,
+      "recent": 0,
+      "seed": 330,
       "top": null,
       "travel": [
         "live"
@@ -5988,7 +5795,7 @@
       "last": "2025-12-03",
       "plays": 10,
       "recent": 6,
-      "seed": 281,
+      "seed": 233,
       "top": null,
       "travel": [],
       "weight": 0.232
@@ -5999,7 +5806,7 @@
       "last": "2026-10-19",
       "plays": 35,
       "recent": 5,
-      "seed": 232,
+      "seed": 195,
       "top": null,
       "travel": [],
       "weight": 0.264
@@ -6018,26 +5825,15 @@
       "weight": 0.25
     },
     {
-      "artist": "Sam Fender",
-      "days": 6,
-      "last": "2026-06-27",
-      "plays": 21,
-      "recent": 5,
-      "seed": 270,
-      "top": null,
-      "travel": [],
-      "weight": 0.241
-    },
-    {
       "artist": "Stephen Schwartz",
       "days": 6,
       "last": "2026-01-02",
       "plays": 8,
-      "recent": 6,
-      "seed": 294,
+      "recent": 5,
+      "seed": 291,
       "top": null,
       "travel": [],
-      "weight": 0.221
+      "weight": 0.2
     },
     {
       "artist": "Thao & The Get Down Stay Down",
@@ -6051,17 +5847,6 @@
         "live"
       ],
       "weight": 0.25
-    },
-    {
-      "artist": "The Highwomen",
-      "days": 6,
-      "last": "2026-12-30",
-      "plays": 18,
-      "recent": 6,
-      "seed": 239,
-      "top": null,
-      "travel": [],
-      "weight": 0.26
     },
     {
       "artist": "Honeybear, the Band",
@@ -6081,7 +5866,7 @@
       "days": 4,
       "last": "2023-12-16",
       "plays": 10,
-      "recent": 3,
+      "recent": 0,
       "seed": 335,
       "top": null,
       "travel": [
@@ -6090,12 +5875,23 @@
       "weight": 0.4
     },
     {
+      "artist": "Mk.gee",
+      "days": 4,
+      "last": "2025-11-14",
+      "plays": 23,
+      "recent": 4,
+      "seed": 283,
+      "top": null,
+      "travel": [],
+      "weight": 0.203
+    },
+    {
       "artist": "The Thermals",
       "days": 4,
       "last": "2023-03-26",
       "plays": 7,
-      "recent": 2,
-      "seed": 322,
+      "recent": 0,
+      "seed": 323,
       "top": null,
       "travel": [
         "live"
@@ -6107,7 +5903,7 @@
       "days": 3,
       "last": "2026-11-11",
       "plays": 3,
-      "recent": 3,
+      "recent": 2,
       "seed": 305,
       "top": null,
       "travel": [
@@ -6121,7 +5917,7 @@
       "last": "2025-12-25",
       "plays": 10,
       "recent": 1,
-      "seed": 327,
+      "seed": 329,
       "top": null,
       "travel": [
         "live"
@@ -6133,21 +5929,21 @@
       "days": 3,
       "last": "2025-09-04",
       "plays": 8,
-      "recent": 2,
-      "seed": 309,
+      "recent": 1,
+      "seed": 308,
       "top": null,
       "travel": [
         "live"
       ],
-      "weight": 0.4
+      "weight": 0.25
     },
     {
       "artist": "Lucius",
       "days": 3,
       "last": "2025-11-14",
       "plays": 13,
-      "recent": 2,
-      "seed": 311,
+      "recent": 1,
+      "seed": 310,
       "top": null,
       "travel": [
         "live"
@@ -6159,8 +5955,8 @@
       "days": 3,
       "last": "2026-04-04",
       "plays": 3,
-      "recent": 2,
-      "seed": 316,
+      "recent": 1,
+      "seed": 315,
       "top": null,
       "travel": [
         "live"
@@ -6173,7 +5969,7 @@
       "last": "2013-08-08",
       "plays": 16,
       "recent": 0,
-      "seed": 314,
+      "seed": 313,
       "top": null,
       "travel": [
         "live"
@@ -6186,12 +5982,12 @@
       "last": "2022-10-30",
       "plays": 4,
       "recent": 0,
-      "seed": 307,
+      "seed": 306,
       "top": null,
       "travel": [
         "live"
       ],
-      "weight": 0.4
+      "weight": 0.25
     },
     {
       "artist": "Wallpaper.",
@@ -6199,7 +5995,7 @@
       "last": "2013-05-13",
       "plays": 11,
       "recent": 0,
-      "seed": 313,
+      "seed": 312,
       "top": null,
       "travel": [
         "live"
@@ -6222,236 +6018,6 @@
     }
   ],
   "calendar": [
-    {
-      "acts": [
-        {
-          "affinity": 0.0,
-          "artist": "Sandman/ Tribute to Metallica, Fall Children: A Tribute To AFI, Broken Wreckage"
-        }
-      ],
-      "id": "tm:rZ7HnEZ1Af8Ov7",
-      "region": "Toronto",
-      "starts_at": "2026-12-31T19:00:00",
-      "url": "https://www.ticketweb.ca/event/sandman-tribute-to-metallica-fall-rockpile-rock-bar-tickets/14420044",
-      "venue": {
-        "capacity": 350,
-        "name": "Rockpile Rock Bar"
-      }
-    },
-    {
-      "acts": [
-        {
-          "affinity": 0.0,
-          "artist": "NYE TAKEOVER 2027"
-        }
-      ],
-      "id": "tm:rZ7HnEZ1A4eA4K",
-      "region": "Toronto",
-      "starts_at": "2026-12-31T21:00:00",
-      "url": "https://www.ticketweb.ca/event/nye-takeover-2027-dprtmnt-tickets/15085553",
-      "venue": {
-        "capacity": null,
-        "name": "DPRTMNT"
-      }
-    },
-    {
-      "acts": [
-        {
-          "affinity": 0.0,
-          "artist": "NYE 2027: Victor Ruiz"
-        }
-      ],
-      "id": "tm:rZ7HnEZ1Af8z0f",
-      "region": "Toronto",
-      "starts_at": "2026-12-31T21:00:00",
-      "url": "https://www.ticketweb.ca/event/nye-2027-victor-ruiz-coda-tickets/14438914",
-      "venue": {
-        "capacity": 700,
-        "name": "CODA"
-      }
-    },
-    {
-      "acts": [
-        {
-          "affinity": 0.0,
-          "artist": "Nye",
-          "listeners": 819
-        }
-      ],
-      "id": "tm:rZ7HnEZ1A4ef-S",
-      "region": "Toronto",
-      "starts_at": "2026-12-31T21:00:00",
-      "url": "https://www.ticketweb.ca/event/rebel-nye-2027-cabana-toronto-tickets/15094873",
-      "venue": {
-        "capacity": null,
-        "name": "Cabana Toronto"
-      }
-    },
-    {
-      "acts": [
-        {
-          "affinity": 0.0,
-          "artist": "Nye",
-          "listeners": 819
-        }
-      ],
-      "id": "tm:1AtZkpeGkdXoYY8",
-      "region": "Toronto",
-      "starts_at": "2026-12-31T21:00:00",
-      "url": "https://www.ticketweb.ca/event/rebel-nye-2027-rebel-tickets/15085583?REFERRAL_ID=tmfeed",
-      "venue": {
-        "capacity": 5000,
-        "name": "REBEL"
-      }
-    },
-    {
-      "acts": [
-        {
-          "affinity": 0.0,
-          "artist": "PLAYGRND SERIES",
-          "listeners": 149
-        }
-      ],
-      "id": "tm:1A8ZkpvGkeHUFvq",
-      "region": "Toronto",
-      "starts_at": "2026-12-31T21:00:00",
-      "url": "https://www.ticketmaster.ca/playgrnd-series-new-years-eve-blackout-toronto-ontario-12-31-2026/event/10006581BCD8805D",
-      "venue": {
-        "capacity": 575,
-        "name": "The Mod Club"
-      }
-    },
-    {
-      "acts": [
-        {
-          "affinity": 0.0,
-          "artist": "Wing Night",
-          "listeners": 1
-        }
-      ],
-      "id": "tm:1F7ZvPoykFZ7u21e",
-      "region": "Toronto",
-      "starts_at": "2026-12-31T21:00:00",
-      "url": "https://www.ticketmaster.ca/wing-night-the-band-new-years-toronto-ontario-12-31-2026/event/100065479188CE91",
-      "venue": {
-        "capacity": 1400,
-        "name": "The Danforth Music Hall"
-      }
-    },
-    {
-      "acts": [
-        {
-          "affinity": 0.0,
-          "artist": "Dwayne Gretzky",
-          "listeners": 5338
-        }
-      ],
-      "id": "tm:1AvZZ_4GkDnUuEa",
-      "region": "Toronto",
-      "starts_at": "2026-12-31T21:00:00",
-      "url": "https://www.ticketmaster.ca/dwayne-gretzky-new-years-eve-2027-toronto-ontario-12-31-2026/event/1000655EEAD8D9C9",
-      "venue": {
-        "capacity": 2500,
-        "name": "History Toronto"
-      }
-    },
-    {
-      "acts": [
-        {
-          "affinity": 0.0,
-          "artist": "NEW YEARS EVE with KAT LOVETT & THE KAT HOUSE BAND"
-        }
-      ],
-      "id": "tm:rZ7HnEZ1Af83o0",
-      "region": "Toronto",
-      "starts_at": "2026-12-31T21:00:00",
-      "url": "https://www.ticketweb.ca/event/new-years-eve-with-kat-spot-1-grill-music-tickets/14412464",
-      "venue": {
-        "capacity": 400,
-        "name": "Spot 1 Grill & Music Hall"
-      }
-    },
-    {
-      "acts": [
-        {
-          "affinity": 0.0,
-          "artist": "NYE Without The E 2027: Emo Night Toronto at Hard Luck - Dec 31 2026 - LOW TICKETS"
-        }
-      ],
-      "id": "tm:rZ7HnEZ1AfovO0",
-      "region": "Toronto",
-      "starts_at": "2026-12-31T22:00:00",
-      "url": "https://www.ticketweb.ca/event/nye-without-the-e-2027-hard-luck-bar-tickets/14441824",
-      "venue": {
-        "capacity": 200,
-        "name": "Hard Luck Bar"
-      }
-    },
-    {
-      "acts": [
-        {
-          "affinity": 0.0,
-          "artist": "Y2K: 2000s NYE Dance Party at Sneaky Dee's - Dec 31 2026 - TICKETS AT THE DOOR"
-        }
-      ],
-      "id": "tm:rZ7HnEZ1A4vV0S",
-      "region": "Toronto",
-      "starts_at": "2026-12-31T22:00:00",
-      "url": "https://www.ticketweb.ca/event/y2k-2000s-nye-dance-party-sneaky-dees-concert-venue-tickets/15074933",
-      "venue": {
-        "capacity": 300,
-        "name": "Sneaky Dee's Concert Venue"
-      }
-    },
-    {
-      "acts": [
-        {
-          "affinity": 0.0,
-          "artist": "Rosabel",
-          "listeners": 3334
-        }
-      ],
-      "id": "tm:16tZk4Yv6ZAue6GG",
-      "region": "Toronto",
-      "starts_at": "2026-12-31T22:00:00",
-      "url": "https://www.ticketweb.ca/event/prism-presents-arrivalnye-the-opera-house-tickets/14450294?REFERRAL_ID=tmfeed",
-      "venue": {
-        "capacity": 900,
-        "name": "The Opera House"
-      }
-    },
-    {
-      "acts": [
-        {
-          "affinity": 0.0,
-          "artist": "Paradise New Years Eve 2027"
-        }
-      ],
-      "id": "tm:rZ7HnEZ1A4vV8d",
-      "region": "Toronto",
-      "starts_at": "2026-12-31T22:00:00",
-      "url": "https://www.ticketweb.ca/event/paradise-new-years-eve-2027-back-alley-queen-and-tickets/15074403",
-      "venue": {
-        "capacity": null,
-        "name": "Back Alley @ Queen and Dufferin"
-      }
-    },
-    {
-      "acts": [
-        {
-          "affinity": 0.0,
-          "artist": "FYE Ultraclub NYE 2027 Presents: Aaron Sevilla (Supported by: Dennis Rojas + Undercover)"
-        }
-      ],
-      "id": "tm:rZ7HnEZ1Af164f",
-      "region": "Toronto",
-      "starts_at": "2026-12-31T22:00:00",
-      "url": "https://www.ticketweb.ca/event/fye-ultraclub-nye-2027-presents-fye-ultra-club-tickets/14287554",
-      "venue": {
-        "capacity": null,
-        "name": "FYE Ultra Club"
-      }
-    },
     {
       "acts": [
         {
@@ -6569,10 +6135,11 @@
     {
       "acts": [
         {
-          "affinity": 0.0,
+          "affinity": 0.0003,
           "artist": "John Digweed",
           "days": 1,
-          "listeners": 130042
+          "listeners": 130042,
+          "why": "tags match your taste: trance, techno"
         }
       ],
       "id": "tm:rZ7HnEZ1A4vyPK",
@@ -6700,10 +6267,10 @@
     {
       "acts": [
         {
-          "affinity": 0.0136,
+          "affinity": 0.0139,
           "artist": "Wooli",
           "listeners": 75841,
-          "why": "tags match your taste: dubstep, new york, edm"
+          "why": "tags match your taste: dubstep, new york"
         }
       ],
       "id": "tm:rZ7HnEZ1A4v4rd",
@@ -6718,10 +6285,9 @@
     {
       "acts": [
         {
-          "affinity": 0.0002,
+          "affinity": 0.0,
           "artist": "Malaa",
-          "listeners": 129585,
-          "why": "tags match your taste: house, french"
+          "listeners": 129585
         }
       ],
       "id": "tm:rZ7HnEZ1A4v_0d",
@@ -6768,10 +6334,10 @@
     {
       "acts": [
         {
-          "affinity": 0.0077,
+          "affinity": 0.0084,
           "artist": "Second Nature",
           "listeners": 4158,
-          "why": "tags match your taste: downtempo, hardcore, ambient"
+          "why": "tags match your taste: downtempo, ambient, hardcore"
         },
         {
           "affinity": 0.0,
@@ -6873,10 +6439,10 @@
     {
       "acts": [
         {
-          "affinity": 0.0136,
+          "affinity": 0.0139,
           "artist": "Wooli",
           "listeners": 75841,
-          "why": "tags match your taste: dubstep, new york, edm"
+          "why": "tags match your taste: dubstep, new york"
         }
       ],
       "id": "tm:rZ7HnEZ1Afokb7",
@@ -6930,7 +6496,7 @@
     {
       "acts": [
         {
-          "affinity": 0.0453,
+          "affinity": 0.0316,
           "artist": "Alan Vuong",
           "listeners": 364067,
           "why": "tags match your taste: rnb, california"
@@ -6959,10 +6525,10 @@
     {
       "acts": [
         {
-          "affinity": 0.0111,
+          "affinity": 0.0092,
           "artist": "Stella Lefty",
           "listeners": 225996,
-          "why": "tags match your taste: country, indie pop, sexy"
+          "why": "tags match your taste: country, indie pop"
         },
         {
           "affinity": 0.0,
@@ -6982,7 +6548,7 @@
     {
       "acts": [
         {
-          "affinity": 0.1166,
+          "affinity": 0.1146,
           "artist": "John Roseboro",
           "listeners": 144752,
           "why": "similar to Rufus Wainwright (0.36), Waxahatchee (0.33), Feist (0.22)"
@@ -7000,10 +6566,10 @@
     {
       "acts": [
         {
-          "affinity": 0.0111,
+          "affinity": 0.0092,
           "artist": "Stella Lefty",
           "listeners": 225996,
-          "why": "tags match your taste: country, indie pop, sexy"
+          "why": "tags match your taste: country, indie pop"
         },
         {
           "affinity": 0.0,
@@ -7061,16 +6627,16 @@
     {
       "acts": [
         {
-          "affinity": 0.0452,
+          "affinity": 0.0382,
           "artist": "The Magnets",
           "listeners": 13463,
           "why": "similar to Toxic Audio (0.31), Tufts Beelzebubs (0.21), University of Rochester YellowJackets (0.21)"
         },
         {
-          "affinity": 0.0078,
+          "affinity": 0.008,
           "artist": "The Jinx",
           "listeners": 49832,
-          "why": "tags match your taste: funk, grunge, punk"
+          "why": "tags match your taste: funk, grunge, heavy metal"
         },
         {
           "affinity": 0.0,
@@ -7106,10 +6672,9 @@
     {
       "acts": [
         {
-          "affinity": 0.0003,
+          "affinity": 0.0,
           "artist": "Blemish",
-          "listeners": 2977,
-          "why": "tags match your taste: all, punk"
+          "listeners": 2977
         },
         {
           "affinity": 0.0,
@@ -7117,7 +6682,7 @@
           "listeners": 10
         },
         {
-          "affinity": 0.0042,
+          "affinity": 0.0105,
           "artist": "Misto",
           "listeners": 1345,
           "why": "tags match your taste: progressive rock, instrumental, ambient"
@@ -7162,10 +6727,9 @@
     {
       "acts": [
         {
-          "affinity": 0.001,
+          "affinity": 0.0,
           "artist": "Chris Lorenzo",
-          "listeners": 405159,
-          "why": "tags match your taste: house, dj"
+          "listeners": 405159
         }
       ],
       "id": "tm:168Zk4870ZA8d1uk",
@@ -7196,9 +6760,10 @@
     {
       "acts": [
         {
-          "affinity": 0.0,
+          "affinity": 0.0015,
           "artist": "TDJ",
-          "listeners": 89380
+          "listeners": 89380,
+          "why": "tags match your taste: trance, techno, electro"
         }
       ],
       "id": "tm:rZ7HnEZ1A4eF0S",
@@ -7251,7 +6816,7 @@
           "listeners": 57
         },
         {
-          "affinity": 0.0024,
+          "affinity": 0.0026,
           "artist": "Downpour",
           "listeners": 8491,
           "why": "tags match your taste: hardcore, punk, melodic hardcore"
@@ -7311,7 +6876,7 @@
     {
       "acts": [
         {
-          "affinity": 0.01,
+          "affinity": 0.0105,
           "artist": "Annisokay",
           "listeners": 162185,
           "why": "tags match your taste: post-hardcore, emo, german"
@@ -7346,10 +6911,9 @@
     {
       "acts": [
         {
-          "affinity": 0.0038,
+          "affinity": 0.0,
           "artist": "AYYBO",
-          "listeners": 207288,
-          "why": "tags match your taste: house, california"
+          "listeners": 207288
         }
       ],
       "id": "tm:1A8Zk46Gkd5nrDD",
@@ -7364,7 +6928,7 @@
     {
       "acts": [
         {
-          "affinity": 0.0039,
+          "affinity": 0.0041,
           "artist": "TRL",
           "listeners": 4064,
           "why": "tags match your taste: hardcore, punk"
@@ -7517,7 +7081,7 @@
           "why": "similar to The Neighbourhood (0.29), Halsey (0.21)"
         },
         {
-          "affinity": 0.0048,
+          "affinity": 0.0042,
           "artist": "Cosette",
           "listeners": 43923,
           "why": "similar to MUNA (0.04)"
@@ -7571,10 +7135,10 @@
     {
       "acts": [
         {
-          "affinity": 0.0811,
+          "affinity": 0.0638,
           "artist": "Dru Hill",
           "listeners": 532823,
-          "why": "similar to Shai (0.66), Mary J. Blige (0.46), Usher (0.44)"
+          "why": "similar to Boyz II Men (0.68), Shai (0.66), Usher (0.44)"
         }
       ],
       "id": "tm:1A8ZkftGkegdhmP",
@@ -7590,6 +7154,39 @@
       "acts": [
         {
           "affinity": 0.0,
+          "artist": "Green Division",
+          "listeners": 262
+        },
+        {
+          "affinity": 0.0,
+          "artist": "The Neo Lux",
+          "listeners": 24
+        },
+        {
+          "affinity": 0.0,
+          "artist": "Gomer",
+          "listeners": 173
+        },
+        {
+          "affinity": 0.0088,
+          "artist": "Frank Dux",
+          "listeners": 336,
+          "why": "tags match your taste: punk rock, melodic hardcore"
+        }
+      ],
+      "id": "tm:rZ7HnEZ1A4Aa7d",
+      "region": "Toronto",
+      "starts_at": "2027-01-22T19:00:00",
+      "url": "https://www.ticketweb.ca/event/green-division-w-the-neo-sneaky-dees-concert-venue-tickets/15149103",
+      "venue": {
+        "capacity": 300,
+        "name": "Sneaky Dee's Concert Venue"
+      }
+    },
+    {
+      "acts": [
+        {
+          "affinity": 0.0001,
           "artist": "Wolves In the Throne Room",
           "listeners": 211040,
           "why": "tags match your taste: metal, ambient"
@@ -7710,7 +7307,7 @@
     {
       "acts": [
         {
-          "affinity": 0.0135,
+          "affinity": 0.0138,
           "artist": "Kompany",
           "listeners": 50222,
           "why": "tags match your taste: dubstep, california"
@@ -7746,7 +7343,7 @@
     {
       "acts": [
         {
-          "affinity": 0.017,
+          "affinity": 0.0129,
           "artist": "Third Party",
           "listeners": 94994,
           "why": "similar to Avicii (0.13)"
@@ -7893,10 +7490,10 @@
     {
       "acts": [
         {
-          "affinity": 0.0011,
+          "affinity": 0.0,
           "artist": "Nick Curly",
           "listeners": 72066,
-          "why": "tags match your taste: house, german"
+          "why": "tags match your taste: techno, german"
         }
       ],
       "id": "tm:rZ7HnEZ1A4eFeK",
@@ -7911,10 +7508,10 @@
     {
       "acts": [
         {
-          "affinity": 0.0563,
+          "affinity": 0.0379,
           "artist": "Infected Mushroom",
           "listeners": 1061336,
-          "why": "similar to The Prodigy (0.29), Tiësto (0.21), Fatboy Slim (0.15)"
+          "why": "similar to The Prodigy (0.24), Tiësto (0.21), Fatboy Slim (0.15)"
         }
       ],
       "id": "tm:rZ7HnEZ1Af8P_f",
@@ -8013,7 +7610,7 @@
     {
       "acts": [
         {
-          "affinity": 0.0257,
+          "affinity": 0.0242,
           "artist": "Bleech 9:3",
           "listeners": 46199,
           "why": "similar to Foo Fighters (0.07), Interpol (0.06), Pixies (0.05)"
@@ -8072,7 +7669,7 @@
           "why": "similar to Meshell Ndegeocello (0.52), Leon Bridges (0.42), Alabama Shakes (0.35)"
         },
         {
-          "affinity": 0.0568,
+          "affinity": 0.0423,
           "artist": "The Charities",
           "listeners": 95308,
           "why": "tags match your taste: rnb, soul, funk"
@@ -8095,7 +7692,7 @@
           "listeners": 22487
         },
         {
-          "affinity": 0.0935,
+          "affinity": 0.099,
           "artist": "Ashley Kutcher",
           "listeners": 122522,
           "why": "tags match your taste: singer-songwriter, country, indie folk"
@@ -8146,13 +7743,13 @@
     {
       "acts": [
         {
-          "affinity": 0.1328,
+          "affinity": 0.1256,
           "artist": "Jake Minch",
           "listeners": 74570,
           "why": "similar to Annabelle Dinda (0.51), Phoebe Bridgers (0.38), Gregory Alan Isakov (0.28)"
         },
         {
-          "affinity": 0.052,
+          "affinity": 0.0342,
           "artist": "Alix Page",
           "listeners": 65995,
           "why": "similar to boygenius (0.24), Maggie Rogers (0.24)"
@@ -8194,10 +7791,10 @@
           "why": "similar to Shovels & Rope (0.65), The Avett Brothers (0.51), Ryan Adams (0.39)"
         },
         {
-          "affinity": 0.2272,
+          "affinity": 0.1911,
           "artist": "Dylan Leblanc",
           "listeners": 154234,
-          "why": "similar to Gregory Alan Isakov (0.61), Ray LaMontagne (0.55), Shakey Graves (0.53)"
+          "why": "similar to Gregory Alan Isakov (0.61), Ray LaMontagne (0.55), Josh Ritter (0.49)"
         }
       ],
       "id": "tm:rZ7HnEZ1AfG-jV",
@@ -8284,16 +7881,15 @@
           "artist": "In Search of an Exit"
         },
         {
-          "affinity": 0.0183,
+          "affinity": 0.0162,
           "artist": "Bridge of Sand",
           "listeners": 445,
-          "why": "tags match your taste: experimental, art pop, ambient"
+          "why": "tags match your taste: experimental, ambient, art pop"
         },
         {
-          "affinity": 0.0009,
+          "affinity": 0.0,
           "artist": "$200",
-          "listeners": 6611,
-          "why": "tags match your taste: punk, all"
+          "listeners": 6611
         }
       ],
       "id": "tm:rZ7HnEZ1A4Ae_N",
@@ -8308,7 +7904,7 @@
     {
       "acts": [
         {
-          "affinity": 0.0033,
+          "affinity": 0.0035,
           "artist": "CATCH 22",
           "listeners": 403322,
           "why": "tags match your taste: punk rock, punk"
@@ -8409,7 +8005,7 @@
     {
       "acts": [
         {
-          "affinity": 0.0783,
+          "affinity": 0.0772,
           "artist": "feeble little horse",
           "listeners": 367912,
           "why": "similar to This is Lorelei (0.59), MJ Lenderman (0.49), Sleigh Bells (0.37)"
@@ -8427,7 +8023,7 @@
     {
       "acts": [
         {
-          "affinity": 0.0447,
+          "affinity": 0.0437,
           "artist": "Hot Freaks",
           "listeners": 550548,
           "why": "similar to Mother Mother (0.33), Jukebox the Ghost (0.26), of Montreal (0.22)"
@@ -8445,7 +8041,7 @@
     {
       "acts": [
         {
-          "affinity": 0.0158,
+          "affinity": 0.0134,
           "artist": "Chris Murphy",
           "listeners": 6099,
           "why": "tags match your taste: indie pop, country, power pop"
@@ -8551,7 +8147,7 @@
     {
       "acts": [
         {
-          "affinity": 0.1571,
+          "affinity": 0.1043,
           "artist": "Wes Parker",
           "listeners": 47729,
           "why": "similar to Cold War Kids (0.62), Briston Maroney (0.46), Local Natives (0.34)"
@@ -8569,14 +8165,14 @@
     {
       "acts": [
         {
-          "affinity": 0.2569,
+          "affinity": 0.2512,
           "artist": "La Roux",
           "days": 2,
           "listeners": 2368316,
-          "why": "similar to Robyn (0.75), CHVRCHES (0.59), Sylvan Esso (0.47)"
+          "why": "similar to CHVRCHES (0.59), Sylvan Esso (0.47), Sleigh Bells (0.47)"
         },
         {
-          "affinity": 0.0567,
+          "affinity": 0.0417,
           "artist": "Kyle Dion",
           "listeners": 242657,
           "why": "tags match your taste: rnb, soul, neo-soul"
@@ -8692,7 +8288,7 @@
     {
       "acts": [
         {
-          "affinity": 0.195,
+          "affinity": 0.1749,
           "artist": "Ibeyi",
           "days": 2,
           "listeners": 287059,
@@ -8716,7 +8312,7 @@
           "listeners": 82823
         },
         {
-          "affinity": 0.0102,
+          "affinity": 0.0086,
           "artist": "Lauren Alaina",
           "listeners": 145777,
           "why": "tags match your taste: country, american idol, country pop"
@@ -8738,7 +8334,7 @@
           "artist": "Compagnie Yoann Bourgeois"
         },
         {
-          "affinity": 0.2099,
+          "affinity": 0.1947,
           "artist": "Patrick Watson",
           "days": 3,
           "listeners": 1768877,
@@ -8813,11 +8409,11 @@
     {
       "acts": [
         {
-          "affinity": 0.2177,
+          "affinity": 0.1711,
           "artist": "Houndmouth",
           "days": 2,
           "listeners": 477730,
-          "why": "similar to Shakey Graves (1.00), The Lumineers (0.39), Mumford & Sons (0.24)"
+          "why": "similar to Shovels & Rope (0.55), The Avett Brothers (0.36), Mumford & Sons (0.24)"
         },
         {
           "affinity": 0.0934,
@@ -8872,7 +8468,7 @@
     {
       "acts": [
         {
-          "affinity": 0.0409,
+          "affinity": 0.0286,
           "artist": "Girl Ultra",
           "listeners": 141046,
           "why": "tags match your taste: rnb, alternative rnb, latin"
@@ -8925,10 +8521,10 @@
     {
       "acts": [
         {
-          "affinity": 0.1132,
+          "affinity": 0.1037,
           "artist": "Hans Williams",
           "listeners": 168866,
-          "why": "similar to Gregory Alan Isakov (0.21), The Lumineers (0.19), Mumford & Sons (0.16)"
+          "why": "similar to Gregory Alan Isakov (0.21), Vance Joy (0.16), Mumford & Sons (0.16)"
         },
         {
           "affinity": 0.0,
@@ -8964,10 +8560,10 @@
     {
       "acts": [
         {
-          "affinity": 0.0001,
+          "affinity": 0.0015,
           "artist": "Zorza",
           "listeners": 30212,
-          "why": "tags match your taste: synthpop, electropop"
+          "why": "tags match your taste: techno, trance, synthpop"
         }
       ],
       "id": "tm:rZ7HnEZ1Af8kqV",
@@ -8999,10 +8595,10 @@
     {
       "acts": [
         {
-          "affinity": 0.0026,
+          "affinity": 0.0003,
           "artist": "Jacques Greene",
           "listeners": 284737,
-          "why": "tags match your taste: house, dubstep, future garage"
+          "why": "tags match your taste: techno, dubstep, future garage"
         }
       ],
       "id": "tm:16vZZ_pF6G7SqbG",
@@ -9017,7 +8613,7 @@
     {
       "acts": [
         {
-          "affinity": 0.0912,
+          "affinity": 0.0662,
           "artist": "Markus Schulz",
           "listeners": 380043,
           "why": "similar to Tiësto (0.58)"
@@ -9052,7 +8648,7 @@
     {
       "acts": [
         {
-          "affinity": 0.3168,
+          "affinity": 0.195,
           "artist": "Bad Suns",
           "listeners": 689050,
           "why": "similar to Young the Giant (0.82), Grouplove (0.64), Local Natives (0.54)"
@@ -9188,10 +8784,9 @@
     {
       "acts": [
         {
-          "affinity": 0.002,
+          "affinity": 0.0,
           "artist": "Swimming Paul",
-          "listeners": 142608,
-          "why": "tags match your taste: house, french"
+          "listeners": 142608
         }
       ],
       "id": "tm:16vZZ_fbtG7yU3d",
@@ -9238,10 +8833,10 @@
     {
       "acts": [
         {
-          "affinity": 0.0148,
+          "affinity": 0.0152,
           "artist": "TYNAN",
           "listeners": 42281,
-          "why": "tags match your taste: dubstep, trap, electro house"
+          "why": "tags match your taste: dubstep, trap"
         }
       ],
       "id": "tm:rZ7HnEZ1A4vyjd",
@@ -9256,10 +8851,10 @@
     {
       "acts": [
         {
-          "affinity": 0.0001,
+          "affinity": 0.0004,
           "artist": "Boris Brejcha",
           "listeners": 324583,
-          "why": "tags match your taste: german, house"
+          "why": "tags match your taste: techno, german"
         }
       ],
       "id": "tm:rZ7HnEZ1Af8KC7",
@@ -9309,13 +8904,13 @@
     {
       "acts": [
         {
-          "affinity": 0.0001,
+          "affinity": 0.0012,
           "artist": "Onslaught",
           "listeners": 132446,
-          "why": "tags match your taste: metal, hardcore punk"
+          "why": "tags match your taste: heavy metal, metal, speed metal"
         },
         {
-          "affinity": 0.0034,
+          "affinity": 0.0036,
           "artist": "Void",
           "listeners": 586421,
           "why": "tags match your taste: punk, hardcore, punk rock"
@@ -9333,7 +8928,7 @@
     {
       "acts": [
         {
-          "affinity": 0.0552,
+          "affinity": 0.0529,
           "artist": "Gowan",
           "listeners": 31102,
           "why": "similar to The Tragically Hip (0.34), Guess Who (0.32), Styx (0.29)"
@@ -9345,7 +8940,7 @@
           "why": "similar to Incubus (0.36)"
         },
         {
-          "affinity": 0.0158,
+          "affinity": 0.0134,
           "artist": "Chris Murphy",
           "listeners": 6099,
           "why": "tags match your taste: indie pop, country, power pop"
@@ -9354,7 +8949,7 @@
           "affinity": 0.2678,
           "artist": "Jonathan Roy",
           "listeners": 42271,
-          "why": "similar to City and Colour (0.36), Ed Sheeran (0.25), Mumford & Sons (0.24)"
+          "why": "similar to City and Colour (0.36), Joshua Radin (0.25), Mumford & Sons (0.24)"
         }
       ],
       "id": "tm:rZ7HnEZ1A47_qd",
@@ -9387,7 +8982,7 @@
     {
       "acts": [
         {
-          "affinity": 0.2396,
+          "affinity": 0.1605,
           "artist": "Nat & Alex Wolff",
           "listeners": 131057,
           "why": "similar to Billie Eilish (1.00), Harry Styles (0.40), Parachute (0.28)"
@@ -9463,7 +9058,7 @@
           "listeners": 973482
         },
         {
-          "affinity": 0.0007,
+          "affinity": 0.0008,
           "artist": "Lucy Bedroque",
           "listeners": 440632,
           "why": "tags match your taste: trap, indietronica, art pop"
@@ -9492,13 +9087,13 @@
           "why": "similar to Tool (0.23)"
         },
         {
-          "affinity": 0.1014,
+          "affinity": 0.0943,
           "artist": "Testament",
           "listeners": 1095911,
           "why": "similar to Metallica (0.39)"
         },
         {
-          "affinity": 0.0001,
+          "affinity": 0.0003,
           "artist": "Blood Incantation",
           "listeners": 161145,
           "why": "tags match your taste: metal, ambient"
@@ -9516,9 +9111,10 @@
     {
       "acts": [
         {
-          "affinity": 0.0,
+          "affinity": 0.0067,
           "artist": "WARMACHINE",
-          "listeners": 7678
+          "listeners": 7678,
+          "why": "tags match your taste: heavy metal, hardcore punk"
         }
       ],
       "id": "tm:rZ7HnEZ1A47gxK",
@@ -9567,11 +9163,11 @@
     {
       "acts": [
         {
-          "affinity": 0.1214,
+          "affinity": 0.101,
           "artist": "Backstreet Boys",
           "days": 12,
           "listeners": 3196936,
-          "why": "similar to *NSYNC (0.88), Britney Spears (0.16), Justin Timberlake (0.16)"
+          "why": "similar to *NSYNC (0.88), New Kids on the Block (0.45), Justin Timberlake (0.16)"
         }
       ],
       "id": "tm:1AvZZ_KGkz7jcQ4",
@@ -9613,16 +9209,16 @@
     {
       "acts": [
         {
-          "affinity": 0.0016,
+          "affinity": 0.0064,
           "artist": "Warrant",
           "listeners": 807292,
-          "why": "tags match your taste: hard rock, metal"
+          "why": "tags match your taste: hard rock, heavy metal, metal"
         },
         {
-          "affinity": 0.0017,
+          "affinity": 0.0091,
           "artist": "Lee Aaron",
           "listeners": 29188,
-          "why": "tags match your taste: hard rock, jazz, metal"
+          "why": "tags match your taste: heavy metal, hard rock, metal"
         }
       ],
       "id": "tm:1A8ZkftGkeB-GjS",
@@ -9670,16 +9266,14 @@
     {
       "acts": [
         {
-          "affinity": 0.0098,
+          "affinity": 0.0,
           "artist": "Richard Finger",
-          "listeners": 1105,
-          "why": "tags match your taste: dubstep, edm"
+          "listeners": 1105
         },
         {
-          "affinity": 0.0131,
+          "affinity": 0.0,
           "artist": "Dr. Ushūu",
-          "listeners": 11333,
-          "why": "tags match your taste: dubstep, edm"
+          "listeners": 11333
         }
       ],
       "id": "tm:1A8Zkf0GkdFucjj",
@@ -9694,7 +9288,7 @@
     {
       "acts": [
         {
-          "affinity": 0.0831,
+          "affinity": 0.0686,
           "artist": "AR/CO",
           "listeners": 59676,
           "why": "similar to Sofi Tukker (0.49), Calvin Harris (0.38)"
@@ -9746,11 +9340,11 @@
     {
       "acts": [
         {
-          "affinity": 0.1214,
+          "affinity": 0.101,
           "artist": "Backstreet Boys",
           "days": 12,
           "listeners": 3196936,
-          "why": "similar to *NSYNC (0.88), Britney Spears (0.16), Justin Timberlake (0.16)"
+          "why": "similar to *NSYNC (0.88), New Kids on the Block (0.45), Justin Timberlake (0.16)"
         }
       ],
       "id": "tm:1AvZZ_KGkz7qqQ_",
@@ -9765,7 +9359,7 @@
     {
       "acts": [
         {
-          "affinity": 0.1406,
+          "affinity": 0.1062,
           "artist": "Burton Cummings",
           "listeners": 30966,
           "why": "similar to Guess Who (1.00), The Doobie Brothers (0.35), Elton John (0.31)"
@@ -9832,10 +9426,10 @@
     {
       "acts": [
         {
-          "affinity": 0.004,
+          "affinity": 0.0006,
           "artist": "Obskur",
           "listeners": 381557,
-          "why": "tags match your taste: house, irish"
+          "why": "tags match your taste: irish, techno"
         }
       ],
       "id": "tm:rZ7HnEZ1A4vg_d",
@@ -9850,7 +9444,7 @@
     {
       "acts": [
         {
-          "affinity": 0.0146,
+          "affinity": 0.0151,
           "artist": "CYCLOPS",
           "listeners": 24262,
           "why": "tags match your taste: dubstep, punk, hardcore"
@@ -9919,7 +9513,7 @@
     {
       "acts": [
         {
-          "affinity": 0.0777,
+          "affinity": 0.0596,
           "artist": "Bo Staloch",
           "listeners": 58805,
           "why": "similar to Gregory Alan Isakov (0.19), The Lumineers (0.19), The Head and the Heart (0.14)"
@@ -9937,7 +9531,7 @@
     {
       "acts": [
         {
-          "affinity": 0.033,
+          "affinity": 0.0325,
           "artist": "Strings From Paris",
           "listeners": 43054,
           "why": "similar to The Vitamin String Quartet (0.71), The Piano Guys (0.05), John Williams (0.02)"
@@ -10022,11 +9616,11 @@
     {
       "acts": [
         {
-          "affinity": 0.1214,
+          "affinity": 0.101,
           "artist": "Backstreet Boys",
           "days": 12,
           "listeners": 3196936,
-          "why": "similar to *NSYNC (0.88), Britney Spears (0.16), Justin Timberlake (0.16)"
+          "why": "similar to *NSYNC (0.88), New Kids on the Block (0.45), Justin Timberlake (0.16)"
         }
       ],
       "id": "tm:1AvZZ_KGkz7ruQx",
@@ -10076,7 +9670,7 @@
     {
       "acts": [
         {
-          "affinity": 0.0734,
+          "affinity": 0.0683,
           "artist": "James Marriott",
           "listeners": 189382,
           "why": "similar to Twenty One Pilots (0.54), Florence Road (0.41), Panic at the Disco (0.31)"
@@ -10117,7 +9711,7 @@
     {
       "acts": [
         {
-          "affinity": 0.0484,
+          "affinity": 0.0382,
           "artist": "Chelsea Cutler",
           "listeners": 465755,
           "why": "similar to The Chainsmokers (0.17)"
@@ -10142,19 +9736,19 @@
     {
       "acts": [
         {
-          "affinity": 0.0098,
+          "affinity": 0.0115,
           "artist": "Caskets",
           "listeners": 296155,
           "why": "tags match your taste: post-hardcore, metal, metalcore"
         },
         {
-          "affinity": 0.0067,
+          "affinity": 0.007,
           "artist": "Nerv",
           "listeners": 83032,
           "why": "tags match your taste: post-hardcore, hardcore, punk"
         },
         {
-          "affinity": 0.0117,
+          "affinity": 0.0123,
           "artist": "True North",
           "listeners": 64200,
           "why": "tags match your taste: post-hardcore, screamo, emo"
@@ -10196,7 +9790,7 @@
     {
       "acts": [
         {
-          "affinity": 0.0915,
+          "affinity": 0.0468,
           "artist": "Dexter and The Moonrocks",
           "listeners": 406852,
           "why": "similar to Tonic (0.48)"
@@ -10232,11 +9826,11 @@
     {
       "acts": [
         {
-          "affinity": 0.2263,
+          "affinity": 0.1736,
           "artist": "Alan Walker",
           "days": 1,
           "listeners": 1927583,
-          "why": "similar to Marshmello (0.72), The Chainsmokers (0.52), Avicii (0.36)"
+          "why": "similar to Marshmello (0.72), The Chainsmokers (0.52), Avicii (0.26)"
         }
       ],
       "id": "tm:1AvZZ_3GkIlb6G_",
@@ -10251,14 +9845,14 @@
     {
       "acts": [
         {
-          "affinity": 0.4126,
+          "affinity": 0.3117,
           "artist": "Gracie Abrams",
           "days": 1,
           "listeners": 1978306,
-          "why": "similar to Taylor Swift (0.91), Shawn Mendes (0.43), Harry Styles (0.30)"
+          "why": "similar to Taylor Swift (0.91), Shawn Mendes (0.43), Phoebe Bridgers (0.41)"
         },
         {
-          "affinity": 0.2408,
+          "affinity": 0.2267,
           "artist": "Grace Ives",
           "listeners": 345295,
           "why": "similar to MUNA (0.62), Sylvan Esso (0.48), The New Pornographers (0.43)"
@@ -10276,7 +9870,7 @@
     {
       "acts": [
         {
-          "affinity": 0.0001,
+          "affinity": 0.0003,
           "artist": "Dying Fetus",
           "listeners": 346790,
           "why": "tags match your taste: metal, hardcore"
@@ -10310,11 +9904,11 @@
     {
       "acts": [
         {
-          "affinity": 0.2263,
+          "affinity": 0.1736,
           "artist": "Alan Walker",
           "days": 1,
           "listeners": 1927583,
-          "why": "similar to Marshmello (0.72), The Chainsmokers (0.52), Avicii (0.36)"
+          "why": "similar to Marshmello (0.72), The Chainsmokers (0.52), Avicii (0.26)"
         }
       ],
       "id": "tm:1AvZZ_3GkIlbMGN",
@@ -10329,13 +9923,13 @@
     {
       "acts": [
         {
-          "affinity": 0.0158,
+          "affinity": 0.0152,
           "artist": "Galdive",
           "listeners": 197176,
           "why": "tags match your taste: chillout, indie pop, dream pop"
         },
         {
-          "affinity": 0.1067,
+          "affinity": 0.1059,
           "artist": "rum.gold",
           "listeners": 147030,
           "why": "tags match your taste: singer-songwriter, soul, rnb"
@@ -10406,14 +10000,14 @@
     {
       "acts": [
         {
-          "affinity": 0.4126,
+          "affinity": 0.3117,
           "artist": "Gracie Abrams",
           "days": 1,
           "listeners": 1978306,
-          "why": "similar to Taylor Swift (0.91), Shawn Mendes (0.43), Harry Styles (0.30)"
+          "why": "similar to Taylor Swift (0.91), Shawn Mendes (0.43), Phoebe Bridgers (0.41)"
         },
         {
-          "affinity": 0.2408,
+          "affinity": 0.2267,
           "artist": "Grace Ives",
           "listeners": 345295,
           "why": "similar to MUNA (0.62), Sylvan Esso (0.48), The New Pornographers (0.43)"
@@ -10431,11 +10025,11 @@
     {
       "acts": [
         {
-          "affinity": 0.1214,
+          "affinity": 0.101,
           "artist": "Backstreet Boys",
           "days": 12,
           "listeners": 3196936,
-          "why": "similar to *NSYNC (0.88), Britney Spears (0.16), Justin Timberlake (0.16)"
+          "why": "similar to *NSYNC (0.88), New Kids on the Block (0.45), Justin Timberlake (0.16)"
         }
       ],
       "id": "tm:1AvZZ_KGkz7LuQl",
@@ -10450,10 +10044,9 @@
     {
       "acts": [
         {
-          "affinity": 0.0004,
+          "affinity": 0.0,
           "artist": "Layton Giordani",
-          "listeners": 128701,
-          "why": "tags match your taste: house, dj"
+          "listeners": 128701
         }
       ],
       "id": "tm:rZ7HnEZ1AfGpAf",
@@ -10536,11 +10129,11 @@
     {
       "acts": [
         {
-          "affinity": 0.1214,
+          "affinity": 0.101,
           "artist": "Backstreet Boys",
           "days": 12,
           "listeners": 3196936,
-          "why": "similar to *NSYNC (0.88), Britney Spears (0.16), Justin Timberlake (0.16)"
+          "why": "similar to *NSYNC (0.88), New Kids on the Block (0.45), Justin Timberlake (0.16)"
         }
       ],
       "id": "tm:1AvZZ_KGkz7OuQM",
@@ -10561,7 +10154,7 @@
           "why": "similar to Kenny Burrell (0.62), Madeleine Peyroux (0.49), Joe Pass (0.48)"
         },
         {
-          "affinity": 0.0446,
+          "affinity": 0.0421,
           "artist": "Catherine Russell",
           "listeners": 171355,
           "why": "similar to Madeleine Peyroux (0.48), Ella Fitzgerald (0.36)"
@@ -10668,7 +10261,7 @@
           "why": "similar to Spiritbox (0.72)"
         },
         {
-          "affinity": 0.0131,
+          "affinity": 0.0151,
           "artist": "Vana",
           "listeners": 163046,
           "why": "tags match your taste: pop punk, punk, metal"
@@ -10698,7 +10291,7 @@
     {
       "acts": [
         {
-          "affinity": 0.2585,
+          "affinity": 0.2401,
           "artist": "FLO",
           "days": 1,
           "listeners": 716731,
@@ -10717,13 +10310,13 @@
     {
       "acts": [
         {
-          "affinity": 0.2374,
+          "affinity": 0.1466,
           "artist": "Mya",
           "listeners": 393154,
-          "why": "similar to Janet Jackson (0.61), Alicia Keys (0.61), Justin Timberlake (0.28)"
+          "why": "similar to Mary J. Blige (0.80), Janet Jackson (0.61), Justin Timberlake (0.28)"
         },
         {
-          "affinity": 0.0491,
+          "affinity": 0.035,
           "artist": "Janine",
           "listeners": 152798,
           "why": "tags match your taste: rnb, soul, hard rock"
@@ -10758,11 +10351,11 @@
     {
       "acts": [
         {
-          "affinity": 0.1214,
+          "affinity": 0.101,
           "artist": "Backstreet Boys",
           "days": 12,
           "listeners": 3196936,
-          "why": "similar to *NSYNC (0.88), Britney Spears (0.16), Justin Timberlake (0.16)"
+          "why": "similar to *NSYNC (0.88), New Kids on the Block (0.45), Justin Timberlake (0.16)"
         }
       ],
       "id": "tm:1AvZZ_KGkz7OWQT",
@@ -10777,7 +10370,7 @@
     {
       "acts": [
         {
-          "affinity": 0.0016,
+          "affinity": 0.0018,
           "artist": "Protect",
           "listeners": 185750,
           "why": "tags match your taste: hardcore, metal, atlanta"
@@ -10795,10 +10388,10 @@
     {
       "acts": [
         {
-          "affinity": 0.1254,
+          "affinity": 0.1102,
           "artist": "Claud",
           "listeners": 367220,
-          "why": "similar to MUNA (0.66), Maggie Rogers (0.55), Bleachers (0.53)"
+          "why": "similar to MUNA (0.66), Bleachers (0.53), Jay Som (0.44)"
         }
       ],
       "id": "tm:1A8ZkftGkeD2HN6",
@@ -10813,7 +10406,7 @@
     {
       "acts": [
         {
-          "affinity": 0.2786,
+          "affinity": 0.2733,
           "artist": "Rhiannon Giddens",
           "listeners": 247791,
           "why": "similar to Allison Russell (1.00), Alison Krauss & Union Station (0.44), Natalie Merchant (0.31)"
@@ -10831,7 +10424,7 @@
     {
       "acts": [
         {
-          "affinity": 0.2152,
+          "affinity": 0.1377,
           "artist": "MorMor",
           "listeners": 276602,
           "why": "similar to Tennis (0.61), Wild Nothing (0.53), Local Natives (0.50)"
@@ -10849,11 +10442,11 @@
     {
       "acts": [
         {
-          "affinity": 0.1163,
+          "affinity": 0.1136,
           "artist": "CHVRCHES",
           "days": 20,
           "listeners": 1297718,
-          "why": "similar to The Naked and Famous (0.63), Metric (0.34), Bastille (0.14)"
+          "why": "similar to The Naked and Famous (0.63), Metric (0.34), Sylvan Esso (0.12)"
         }
       ],
       "id": "tm:1k7ZvPfvGA29JEO",
@@ -10901,7 +10494,7 @@
     {
       "acts": [
         {
-          "affinity": 0.0997,
+          "affinity": 0.0858,
           "artist": "Ladytron",
           "days": 6,
           "listeners": 1558155,
@@ -10938,7 +10531,7 @@
     {
       "acts": [
         {
-          "affinity": 0.0413,
+          "affinity": 0.035,
           "artist": "renforshort",
           "listeners": 246608,
           "why": "tags match your taste: indie pop, indie rock, singer-songwriter"
@@ -10962,7 +10555,7 @@
           "why": "similar to Spoon (0.65), Silversun Pickups (0.58), The Arcade Fire (0.43)"
         },
         {
-          "affinity": 0.0121,
+          "affinity": 0.0135,
           "artist": "Wine Lips",
           "listeners": 215034,
           "why": "tags match your taste: punk rock, garage rock, psychedelic rock"
@@ -11028,7 +10621,7 @@
     {
       "acts": [
         {
-          "affinity": 0.0126,
+          "affinity": 0.0103,
           "artist": "The Jack Wharff Band",
           "listeners": 27704,
           "why": "tags match your taste: country, alt-country, americana"
@@ -11115,11 +10708,11 @@
     {
       "acts": [
         {
-          "affinity": 0.1214,
+          "affinity": 0.101,
           "artist": "Backstreet Boys",
           "days": 12,
           "listeners": 3196936,
-          "why": "similar to *NSYNC (0.88), Britney Spears (0.16), Justin Timberlake (0.16)"
+          "why": "similar to *NSYNC (0.88), New Kids on the Block (0.45), Justin Timberlake (0.16)"
         }
       ],
       "id": "tm:1AvZZ_KGkz7-cha",
@@ -11173,10 +10766,10 @@
     {
       "acts": [
         {
-          "affinity": 0.0001,
+          "affinity": 0.001,
           "artist": "Spencer Brown",
           "listeners": 77080,
-          "why": "tags match your taste: house, california"
+          "why": "tags match your taste: techno, trance, california"
         }
       ],
       "id": "tm:rZ7HnEZ1Afo7OV",
@@ -11224,10 +10817,10 @@
     {
       "acts": [
         {
-          "affinity": 0.0,
+          "affinity": 0.0011,
           "artist": "NICO MORENO",
           "listeners": 123419,
-          "why": "tags match your taste: french, ambient"
+          "why": "tags match your taste: techno, french, trance"
         }
       ],
       "id": "tm:rZ7HnEZ1Afok_V",
@@ -11242,15 +10835,15 @@
     {
       "acts": [
         {
-          "affinity": 0.0002,
+          "affinity": 0.0,
           "artist": "Lil Texas",
-          "listeners": 264123,
-          "why": "tags match your taste: trap, los angeles"
+          "listeners": 264123
         },
         {
-          "affinity": 0.0,
+          "affinity": 0.0029,
           "artist": "Domina",
-          "listeners": 3467
+          "listeners": 3467,
+          "why": "tags match your taste: synthpop, techno"
         }
       ],
       "id": "tm:1A8Zk4MGkd6saCn",
@@ -11282,7 +10875,7 @@
     {
       "acts": [
         {
-          "affinity": 0.0369,
+          "affinity": 0.0284,
           "artist": "Ely Oaks",
           "listeners": 254214,
           "why": "similar to David Guetta (0.20), Tiësto (0.20)"
@@ -11351,10 +10944,10 @@
     {
       "acts": [
         {
-          "affinity": 0.0567,
+          "affinity": 0.0417,
           "artist": "Laya",
           "listeners": 60036,
-          "why": "tags match your taste: rnb, soul"
+          "why": "tags match your taste: rnb, soul, electro"
         }
       ],
       "id": "tm:1A8Zkp7GkdIoxe8",
@@ -11454,11 +11047,11 @@
     {
       "acts": [
         {
-          "affinity": 0.1214,
+          "affinity": 0.101,
           "artist": "Backstreet Boys",
           "days": 12,
           "listeners": 3196936,
-          "why": "similar to *NSYNC (0.88), Britney Spears (0.16), Justin Timberlake (0.16)"
+          "why": "similar to *NSYNC (0.88), New Kids on the Block (0.45), Justin Timberlake (0.16)"
         }
       ],
       "id": "tm:1AvZZ_KGkz7xqhp",
@@ -11491,10 +11084,9 @@
     {
       "acts": [
         {
-          "affinity": 0.0099,
+          "affinity": 0.0,
           "artist": "ALLEYCVT",
-          "listeners": 66728,
-          "why": "tags match your taste: dubstep, edm, electro house"
+          "listeners": 66728
         }
       ],
       "id": "tm:rZ7HnEZ1Afuwq0",
@@ -11542,7 +11134,7 @@
     {
       "acts": [
         {
-          "affinity": 0.1626,
+          "affinity": 0.1025,
           "artist": "Katherine Li",
           "listeners": 157016,
           "why": "similar to Valley (0.46), Shawn Mendes (0.40), Alessia Cara (0.25)"
@@ -11560,11 +11152,11 @@
     {
       "acts": [
         {
-          "affinity": 0.1214,
+          "affinity": 0.101,
           "artist": "Backstreet Boys",
           "days": 12,
           "listeners": 3196936,
-          "why": "similar to *NSYNC (0.88), Britney Spears (0.16), Justin Timberlake (0.16)"
+          "why": "similar to *NSYNC (0.88), New Kids on the Block (0.45), Justin Timberlake (0.16)"
         }
       ],
       "id": "tm:1AvZZ_KGkz7Nuhj",
@@ -11586,13 +11178,13 @@
           "why": "similar to The Pogues (0.35), Rise Against (0.22), Alkaline Trio (0.19)"
         },
         {
-          "affinity": 0.0258,
+          "affinity": 0.038,
           "artist": "Home Front",
           "listeners": 34619,
           "why": "tags match your taste: post-punk, new wave, indie rock"
         },
         {
-          "affinity": 0.0248,
+          "affinity": 0.0335,
           "artist": "Spiritual Cramp",
           "listeners": 90731,
           "why": "tags match your taste: post-punk, indie rock, punk"
@@ -11642,28 +11234,28 @@
     {
       "acts": [
         {
-          "affinity": 0.0127,
+          "affinity": 0.0134,
           "artist": "Escape the Fate",
           "listeners": 1509459,
           "why": "tags match your taste: post-hardcore, screamo, emo"
         },
         {
-          "affinity": 0.0109,
+          "affinity": 0.0115,
           "artist": "The Word Alive",
           "listeners": 568716,
           "why": "tags match your taste: post-hardcore, screamo, experimental"
         },
         {
-          "affinity": 0.0118,
+          "affinity": 0.0124,
           "artist": "Eyes Set To Kill",
           "listeners": 442578,
           "why": "tags match your taste: post-hardcore, screamo, emocore"
         },
         {
-          "affinity": 0.0105,
+          "affinity": 0.0148,
           "artist": "The Haunt",
           "listeners": 203946,
-          "why": "tags match your taste: post-punk, blues, garage rock"
+          "why": "tags match your taste: post-punk, garage rock, blues"
         },
         {
           "affinity": 0.0,
@@ -11689,7 +11281,7 @@
           "why": "similar to Spiritbox (0.19)"
         },
         {
-          "affinity": 0.0015,
+          "affinity": 0.0018,
           "artist": "Intervals",
           "listeners": 154885,
           "why": "tags match your taste: instrumental, metal, metalcore"
@@ -11724,7 +11316,7 @@
           "why": "similar to Orville Peck (0.21)"
         },
         {
-          "affinity": 0.0134,
+          "affinity": 0.0165,
           "artist": "Nuovo Testamento",
           "listeners": 52948,
           "why": "tags match your taste: synthpop, post-punk"
@@ -11742,7 +11334,7 @@
     {
       "acts": [
         {
-          "affinity": 0.1707,
+          "affinity": 0.1615,
           "artist": "Vacations",
           "listeners": 2057648,
           "why": "tags match your taste: indie rock, indie pop, soul"
@@ -11808,13 +11400,13 @@
           "why": "similar to Vulfpeck (0.80), Snarky Puppy (0.47), Charlie Hunter (0.19)"
         },
         {
-          "affinity": 0.0616,
+          "affinity": 0.0558,
           "artist": "dodie",
           "listeners": 748695,
           "why": "similar to Annabelle Dinda (0.31), boygenius (0.15), Ingrid Michaelson (0.13)"
         },
         {
-          "affinity": 0.052,
+          "affinity": 0.0379,
           "artist": "Prep",
           "listeners": 184941,
           "why": "tags match your taste: rnb, indie pop, funk"
@@ -11832,7 +11424,7 @@
     {
       "acts": [
         {
-          "affinity": 0.0023,
+          "affinity": 0.0056,
           "artist": "Freeze The Fall",
           "listeners": 6285,
           "why": "tags match your taste: hard rock, alternative metal, progressive rock"
@@ -11850,10 +11442,10 @@
     {
       "acts": [
         {
-          "affinity": 0.1236,
+          "affinity": 0.0855,
           "artist": "Yoke Lore",
           "listeners": 516164,
-          "why": "similar to Grouplove (0.40), Bleachers (0.32), Of Monsters and Men (0.29)"
+          "why": "similar to Grouplove (0.40), Radical Face (0.36), Of Monsters and Men (0.29)"
         }
       ],
       "id": "tm:1A8Zk4MGkeTfEHF",
@@ -11901,7 +11493,7 @@
     {
       "acts": [
         {
-          "affinity": 0.0467,
+          "affinity": 0.0345,
           "artist": "Bess Atwell",
           "listeners": 185820,
           "why": "similar to Fionn Regan (0.34), Sharon Van Etten (0.33)"
@@ -11969,10 +11561,10 @@
     {
       "acts": [
         {
-          "affinity": 0.1022,
+          "affinity": 0.0911,
           "artist": "Saga",
           "listeners": 140939,
-          "why": "similar to Manfred Mann's Earth Band (0.72), Styx (0.58), Toto (0.42)"
+          "why": "similar to Manfred Mann's Earth Band (0.72), Styx (0.58), Yes (0.41)"
         }
       ],
       "id": "tm:rZ7HnEZ1Af8sj0",
@@ -11987,13 +11579,13 @@
     {
       "acts": [
         {
-          "affinity": 0.056,
+          "affinity": 0.0436,
           "artist": "Gus Dapperton",
           "listeners": 623240,
           "why": "similar to Declan McKenna (0.51), half•alive (0.43), Sir Sly (0.41)"
         },
         {
-          "affinity": 0.037,
+          "affinity": 0.0307,
           "artist": "the booyah! kids",
           "listeners": 182808,
           "why": "tags match your taste: indie pop, new york"
@@ -12011,7 +11603,7 @@
     {
       "acts": [
         {
-          "affinity": 0.0457,
+          "affinity": 0.0369,
           "artist": "Sophia Stel",
           "listeners": 277766,
           "why": "similar to Lorde (0.22), Grimes (0.22), Ethel Cain (0.22)"
@@ -12047,7 +11639,7 @@
     {
       "acts": [
         {
-          "affinity": 0.1725,
+          "affinity": 0.1638,
           "artist": "Hey Rosetta!",
           "days": 4,
           "listeners": 105675,
@@ -12117,7 +11709,7 @@
     {
       "acts": [
         {
-          "affinity": 0.1553,
+          "affinity": 0.1288,
           "artist": "Remi Wolf",
           "listeners": 1058558,
           "why": "similar to MUNA (0.91), Maggie Rogers (0.62), HAIM (0.42)"
@@ -12141,11 +11733,11 @@
     {
       "acts": [
         {
-          "affinity": 0.1214,
+          "affinity": 0.101,
           "artist": "Backstreet Boys",
           "days": 12,
           "listeners": 3196936,
-          "why": "similar to *NSYNC (0.88), Britney Spears (0.16), Justin Timberlake (0.16)"
+          "why": "similar to *NSYNC (0.88), New Kids on the Block (0.45), Justin Timberlake (0.16)"
         }
       ],
       "id": "tm:1k7ZvPotGA1oQEd",
@@ -12193,10 +11785,10 @@
     {
       "acts": [
         {
-          "affinity": 0.0533,
+          "affinity": 0.0371,
           "artist": "Kaitlin Butts",
           "listeners": 32693,
-          "why": "similar to The Highwomen (0.36)"
+          "why": "tags match your taste: singer-songwriter, country, americana"
         },
         {
           "affinity": 0.0,
@@ -12216,7 +11808,7 @@
     {
       "acts": [
         {
-          "affinity": 0.0686,
+          "affinity": 0.0677,
           "artist": "Gabriel Jacoby",
           "listeners": 72046,
           "why": "similar to Dijon (0.48), Anderson .Paak (0.44), D'Angelo and The Vanguard (0.42)"
@@ -12240,10 +11832,10 @@
     {
       "acts": [
         {
-          "affinity": 0.0929,
+          "affinity": 0.0955,
           "artist": "The Arcadian Wild",
           "listeners": 130663,
-          "why": "similar to The Oh Hellos (1.00), Nickel Creek (0.21), Mumford & Sons (0.14)"
+          "why": "similar to The Oh Hellos (1.00), The Wailin' Jennys (0.29), Mumford & Sons (0.14)"
         }
       ],
       "id": "tm:rZ7HnEZ1AfuaOV",
@@ -12258,7 +11850,7 @@
     {
       "acts": [
         {
-          "affinity": 0.1725,
+          "affinity": 0.1638,
           "artist": "Hey Rosetta!",
           "days": 4,
           "listeners": 105675,
@@ -12310,7 +11902,7 @@
     {
       "acts": [
         {
-          "affinity": 0.1553,
+          "affinity": 0.1288,
           "artist": "Remi Wolf",
           "listeners": 1058558,
           "why": "similar to MUNA (0.91), Maggie Rogers (0.62), HAIM (0.42)"
@@ -12328,11 +11920,11 @@
     {
       "acts": [
         {
-          "affinity": 0.1214,
+          "affinity": 0.101,
           "artist": "Backstreet Boys",
           "days": 12,
           "listeners": 3196936,
-          "why": "similar to *NSYNC (0.88), Britney Spears (0.16), Justin Timberlake (0.16)"
+          "why": "similar to *NSYNC (0.88), New Kids on the Block (0.45), Justin Timberlake (0.16)"
         }
       ],
       "id": "tm:1k7ZvPotGA14BIo",
@@ -12347,17 +11939,17 @@
     {
       "acts": [
         {
-          "affinity": 0.0441,
+          "affinity": 0.0386,
           "artist": "Air Supply",
           "days": 3,
           "listeners": 1007967,
           "why": "similar to The Carpenters (0.26), Chicago (0.21), Phil Collins (0.18)"
         },
         {
-          "affinity": 0.045,
+          "affinity": 0.0398,
           "artist": "Glass Tiger",
           "listeners": 105445,
-          "why": "similar to Rick Springfield (0.51), Pat Benatar (0.45), REO Speedwagon (0.31)"
+          "why": "similar to Rick Springfield (0.51), Pat Benatar (0.45), Huey Lewis and The News (0.36)"
         }
       ],
       "id": "tm:1AvZZ_3GkwS1sCJ",
@@ -12372,7 +11964,7 @@
     {
       "acts": [
         {
-          "affinity": 0.0774,
+          "affinity": 0.0707,
           "artist": "ROAR",
           "listeners": 1670784,
           "why": "similar to Mother Mother (0.51), of Montreal (0.47), Jukebox the Ghost (0.39)"
@@ -12438,7 +12030,7 @@
     {
       "acts": [
         {
-          "affinity": 0.0457,
+          "affinity": 0.0369,
           "artist": "Sophia Stel",
           "listeners": 277766,
           "why": "similar to Lorde (0.22), Grimes (0.22), Ethel Cain (0.22)"
@@ -12456,7 +12048,7 @@
     {
       "acts": [
         {
-          "affinity": 0.1789,
+          "affinity": 0.1779,
           "artist": "Dinosaur Jr.",
           "days": 9,
           "listeners": 1276950,
@@ -12481,7 +12073,7 @@
     {
       "acts": [
         {
-          "affinity": 0.0238,
+          "affinity": 0.0252,
           "artist": "Earth To Eve",
           "listeners": 23059,
           "why": "tags match your taste: singer-songwriter, piano, experimental"
@@ -12499,7 +12091,7 @@
     {
       "acts": [
         {
-          "affinity": 0.1725,
+          "affinity": 0.1638,
           "artist": "Hey Rosetta!",
           "days": 4,
           "listeners": 105675,
@@ -12518,11 +12110,11 @@
     {
       "acts": [
         {
-          "affinity": 0.1214,
+          "affinity": 0.101,
           "artist": "Backstreet Boys",
           "days": 12,
           "listeners": 3196936,
-          "why": "similar to *NSYNC (0.88), Britney Spears (0.16), Justin Timberlake (0.16)"
+          "why": "similar to *NSYNC (0.88), New Kids on the Block (0.45), Justin Timberlake (0.16)"
         }
       ],
       "id": "tm:1A8Zk4aGkeEHX1f",
@@ -12537,7 +12129,7 @@
     {
       "acts": [
         {
-          "affinity": 0.062,
+          "affinity": 0.049,
           "artist": "nomi.",
           "listeners": 47593,
           "why": "tags match your taste: soul, rnb"
@@ -12555,7 +12147,7 @@
     {
       "acts": [
         {
-          "affinity": 0.011,
+          "affinity": 0.0101,
           "artist": "Johnnie Guilbert",
           "listeners": 85556,
           "why": "similar to My Chemical Romance (0.07), Panic at the Disco (0.05), Fall Out Boy (0.03)"
@@ -12573,7 +12165,7 @@
     {
       "acts": [
         {
-          "affinity": 0.1016,
+          "affinity": 0.0963,
           "artist": "Def Leppard",
           "days": 2,
           "listeners": 1919993,
@@ -12587,10 +12179,10 @@
           "why": "similar to Toad The Wet Sprocket (0.53), Jimmy Eat World (0.31), Dave Matthews Band (0.30)"
         },
         {
-          "affinity": 0.0978,
+          "affinity": 0.0891,
           "artist": "The Struts",
           "listeners": 572378,
-          "why": "similar to American Authors (0.71), Walk the Moon (0.45), The Airborne Toxic Event (0.42)"
+          "why": "similar to Jet (0.58), Måneskin (0.56), The Airborne Toxic Event (0.42)"
         }
       ],
       "id": "tm:1A8Zk4eGkdrqf1W",
@@ -12605,10 +12197,10 @@
     {
       "acts": [
         {
-          "affinity": 0.0943,
+          "affinity": 0.0893,
           "artist": "Forrest Nolan",
           "listeners": 196395,
-          "why": "tags match your taste: indie pop, indie rock, singer-songwriter"
+          "why": "tags match your taste: indie rock, indie pop, singer-songwriter"
         }
       ],
       "id": "tm:1A8Zk4MGkdv_z6A",
@@ -12623,10 +12215,10 @@
     {
       "acts": [
         {
-          "affinity": 0.0813,
+          "affinity": 0.0279,
           "artist": "Overpass",
           "listeners": 61760,
-          "why": "similar to Sam Fender (0.54), The Wombats (0.14), The Kooks (0.10)"
+          "why": "similar to Sam Fender (0.27), The Wombats (0.14), The Kooks (0.10)"
         }
       ],
       "id": "tm:1A8Zk4MGkdDnWWp",
@@ -12641,7 +12233,7 @@
     {
       "acts": [
         {
-          "affinity": 0.0002,
+          "affinity": 0.0008,
           "artist": "Islandman",
           "listeners": 73934,
           "why": "tags match your taste: ambient, downtempo, psychedelic"
@@ -12726,7 +12318,7 @@
     {
       "acts": [
         {
-          "affinity": 0.0067,
+          "affinity": 0.0069,
           "artist": "Millington",
           "listeners": 28790,
           "why": "tags match your taste: pop punk, emo, soul"
@@ -12784,13 +12376,13 @@
     {
       "acts": [
         {
-          "affinity": 0.1481,
+          "affinity": 0.1239,
           "artist": "Ashe",
           "listeners": 1327489,
           "why": "similar to RAYE (0.41), Taylor Swift (0.33), Phoebe Bridgers (0.27)"
         },
         {
-          "affinity": 0.0879,
+          "affinity": 0.088,
           "artist": "Claire Rosinkranz",
           "listeners": 782938,
           "why": "tags match your taste: singer-songwriter, indie pop, lo-fi"
@@ -12848,7 +12440,7 @@
           "why": "similar to Briston Maroney (0.36), Florence Road (0.20)"
         },
         {
-          "affinity": 0.0915,
+          "affinity": 0.0751,
           "artist": "Fai Laci",
           "listeners": 51841,
           "why": "similar to Briston Maroney (0.39), The Black Keys (0.27), Sir Sly (0.25)"
@@ -12866,7 +12458,7 @@
     {
       "acts": [
         {
-          "affinity": 0.1734,
+          "affinity": 0.1688,
           "artist": "Hurray for the Riff Raff",
           "days": 1,
           "listeners": 243456,
@@ -12885,10 +12477,10 @@
     {
       "acts": [
         {
-          "affinity": 0.0072,
+          "affinity": 0.0149,
           "artist": "Crown Lands",
           "listeners": 40900,
-          "why": "tags match your taste: progressive rock, blues rock, classic rock"
+          "why": "tags match your taste: progressive rock, hard rock, blues rock"
         }
       ],
       "id": "tm:177Zv0G6u75TeK6",
@@ -12903,7 +12495,7 @@
     {
       "acts": [
         {
-          "affinity": 0.0399,
+          "affinity": 0.029,
           "artist": "Lennon Stella",
           "listeners": 555112,
           "why": "similar to Maggie Rogers (0.57)"
@@ -12921,13 +12513,13 @@
     {
       "acts": [
         {
-          "affinity": 0.0092,
+          "affinity": 0.0098,
           "artist": "Ventana",
           "listeners": 20237,
           "why": "tags match your taste: nu metal, industrial, industrial metal"
         },
         {
-          "affinity": 0.0195,
+          "affinity": 0.0206,
           "artist": "Deadly Apples",
           "listeners": 19725,
           "why": "tags match your taste: industrial, industrial rock, alternative metal"
@@ -13029,7 +12621,7 @@
     {
       "acts": [
         {
-          "affinity": 0.04,
+          "affinity": 0.0227,
           "artist": "D.O.D",
           "listeners": 442841,
           "why": "similar to Calvin Harris (0.27)"
@@ -13080,13 +12672,13 @@
     {
       "acts": [
         {
-          "affinity": 0.0196,
+          "affinity": 0.0205,
           "artist": "Jack Kays",
           "listeners": 229059,
           "why": "tags match your taste: pop punk, emo"
         },
         {
-          "affinity": 0.0068,
+          "affinity": 0.0075,
           "artist": "Willowake",
           "listeners": 36762,
           "why": "tags match your taste: punk, garage rock"
@@ -13109,11 +12701,11 @@
     {
       "acts": [
         {
-          "affinity": 0.5824,
+          "affinity": 0.5678,
           "artist": "Silversun Pickups",
           "days": 96,
           "listeners": 1357956,
-          "why": "similar to The Joy Formidable (1.00), Manchester Orchestra (0.92), Death Cab for Cutie (0.74)"
+          "why": "similar to The Joy Formidable (1.00), Manchester Orchestra (0.92), Spoon (0.66)"
         }
       ],
       "id": "tm:1A8Zk40Gkec_tHC",
@@ -13128,7 +12720,7 @@
     {
       "acts": [
         {
-          "affinity": 0.0606,
+          "affinity": 0.0507,
           "artist": "Boy Throb",
           "listeners": 38805,
           "why": "similar to *NSYNC (0.42), Carly Rae Jepsen (0.36), Chappell Roan (0.21)"
@@ -13186,10 +12778,10 @@
           "why": "similar to Tenacious D (0.36)"
         },
         {
-          "affinity": 0.0009,
+          "affinity": 0.0023,
           "artist": "Mammoth",
           "listeners": 53550,
-          "why": "tags match your taste: hard rock, experimental, metal"
+          "why": "tags match your taste: hard rock, heavy metal, experimental"
         }
       ],
       "id": "tm:1A8ZkfNGkeD-56c",
@@ -13248,10 +12840,10 @@
           "why": "similar to Linkin Park (0.06)"
         },
         {
-          "affinity": 0.0005,
+          "affinity": 0.0006,
           "artist": "Dark Divine",
           "listeners": 53577,
-          "why": "tags match your taste: post-hardcore, metalcore, alternative metal"
+          "why": "tags match your taste: post-hardcore, metalcore, hard rock"
         },
         {
           "affinity": 0.0,
@@ -13271,19 +12863,20 @@
     {
       "acts": [
         {
-          "affinity": 0.0,
+          "affinity": 0.0005,
           "artist": "Týr",
-          "listeners": 243394
+          "listeners": 243394,
+          "why": "tags match your taste: metal, heavy metal"
         },
         {
           "artist": "Dominum",
           "skipped": true
         },
         {
-          "affinity": 0.0012,
+          "affinity": 0.005,
           "artist": "Edge of Paradise",
           "listeners": 28406,
-          "why": "tags match your taste: hard rock, alternative metal"
+          "why": "tags match your taste: hard rock, heavy metal, alternative metal"
         }
       ],
       "id": "tm:rZ7HnEZ1Afo787",
@@ -13298,7 +12891,7 @@
     {
       "acts": [
         {
-          "affinity": 0.2002,
+          "affinity": 0.1935,
           "artist": "Thao",
           "days": 5,
           "listeners": 129538,
@@ -13334,10 +12927,9 @@
     {
       "acts": [
         {
-          "affinity": 0.0002,
+          "affinity": 0.0,
           "artist": "Yeng Constantino",
-          "listeners": 105744,
-          "why": "tags match your taste: chillout, all"
+          "listeners": 105744
         }
       ],
       "id": "tm:16vZZ_4OsG7Mmyy",
@@ -13352,13 +12944,13 @@
     {
       "acts": [
         {
-          "affinity": 0.0111,
+          "affinity": 0.0118,
           "artist": "The Funeral Portrait",
           "listeners": 100195,
-          "why": "tags match your taste: post-hardcore, emo, screamo"
+          "why": "tags match your taste: post-hardcore, emo, metal"
         },
         {
-          "affinity": 0.0054,
+          "affinity": 0.0057,
           "artist": "Archers",
           "listeners": 74498,
           "why": "tags match your taste: post-hardcore, punk, metalcore"
@@ -13370,16 +12962,16 @@
           "why": "similar to Alkaline Trio (0.66), Good Charlotte (0.45)"
         },
         {
-          "affinity": 0.0085,
+          "affinity": 0.0091,
           "artist": "If Not For Me",
           "listeners": 76424,
-          "why": "tags match your taste: post-hardcore, metalcore, metal"
+          "why": "tags match your taste: post-hardcore, metal, metalcore"
         },
         {
-          "affinity": 0.0011,
+          "affinity": 0.003,
           "artist": "FKA Rayne",
           "listeners": 78261,
-          "why": "tags match your taste: alternative metal, metal, metalcore"
+          "why": "tags match your taste: metal, alternative metal, metalcore"
         }
       ],
       "id": "tm:1AvZZ_4GkW50wKX",
@@ -13412,7 +13004,7 @@
     {
       "acts": [
         {
-          "affinity": 0.4101,
+          "affinity": 0.3908,
           "artist": "Dashboard Confessional",
           "days": 13,
           "listeners": 1629015,
@@ -13443,10 +13035,10 @@
           "why": "similar to The Tragically Hip (0.32), Alkaline Trio (0.31), Good Charlotte (0.31)"
         },
         {
-          "affinity": 0.0146,
+          "affinity": 0.0155,
           "artist": "Bad Cop Bad Cop",
           "listeners": 11777,
-          "why": "tags match your taste: punk rock, pop punk"
+          "why": "tags match your taste: punk rock, pop punk, techno"
         }
       ],
       "id": "tm:1AvZZ_4GkMH6qUm",
@@ -13461,7 +13053,7 @@
     {
       "acts": [
         {
-          "affinity": 0.05,
+          "affinity": 0.0423,
           "artist": "Ella Hunt",
           "listeners": 22671,
           "why": "similar to Maggie Rogers (0.39), Birdy (0.29), MUNA (0.26)"
@@ -13479,13 +13071,13 @@
     {
       "acts": [
         {
-          "affinity": 0.0004,
+          "affinity": 0.0005,
           "artist": "The Last Ten Seconds of Life",
           "listeners": 63936,
           "why": "tags match your taste: hardcore, metal, metalcore"
         },
         {
-          "affinity": 0.0041,
+          "affinity": 0.0043,
           "artist": "Traitors",
           "listeners": 57698,
           "why": "tags match your taste: downtempo, hardcore, metalcore"
@@ -13503,16 +13095,16 @@
     {
       "acts": [
         {
-          "affinity": 0.0386,
+          "affinity": 0.028,
           "artist": "Tommy Lefroy",
           "listeners": 330694,
           "why": "similar to Maggie Rogers (0.55)"
         },
         {
-          "affinity": 0.0015,
+          "affinity": 0.0053,
           "artist": "Horsepower",
           "listeners": 23299,
-          "why": "tags match your taste: hard rock, hardcore, new york"
+          "why": "tags match your taste: hard rock, heavy metal, hardcore"
         }
       ],
       "id": "tm:rZ7HnEZ1AfCdrf",
@@ -13527,10 +13119,10 @@
     {
       "acts": [
         {
-          "affinity": 0.0099,
+          "affinity": 0.0073,
           "artist": "Wasia Project",
           "listeners": 550706,
-          "why": "tags match your taste: indie pop, jazz, classical"
+          "why": "tags match your taste: indie pop, classical, jazz"
         }
       ],
       "id": "tm:1A8ZkfsGkd-Q6eP",
@@ -13561,13 +13153,13 @@
     {
       "acts": [
         {
-          "affinity": 0.1546,
+          "affinity": 0.1528,
           "artist": "Westlife",
           "listeners": 999469,
           "why": "similar to Backstreet Boys (0.62), *NSYNC (0.29), Colbie Caillat (0.13)"
         },
         {
-          "affinity": 0.2175,
+          "affinity": 0.2113,
           "artist": "O-Town",
           "listeners": 211392,
           "why": "similar to *NSYNC (0.87), Backstreet Boys (0.76), New Kids on the Block (0.44)"
@@ -13635,13 +13227,13 @@
     {
       "acts": [
         {
-          "affinity": 0.0034,
+          "affinity": 0.0036,
           "artist": "THROWN",
           "listeners": 274030,
           "why": "tags match your taste: nu metal, hardcore, swedish"
         },
         {
-          "affinity": 0.002,
+          "affinity": 0.0021,
           "artist": "Guilt Trip",
           "listeners": 109475,
           "why": "tags match your taste: hardcore, metalcore, hardcore punk"
@@ -13665,14 +13257,14 @@
     {
       "acts": [
         {
-          "affinity": 0.0429,
+          "affinity": 0.0432,
           "artist": "Lake Street Dive",
           "days": 2,
           "listeners": 480724,
-          "why": "similar to Amos Lee (0.19), Sharon Jones and the Dap-Kings (0.18), Brittany Howard (0.16)"
+          "why": "similar to Alabama Shakes (0.20), Amos Lee (0.19), Sharon Jones and the Dap-Kings (0.18)"
         },
         {
-          "affinity": 0.0224,
+          "affinity": 0.021,
           "artist": "SNACKTIME",
           "listeners": 9108,
           "why": "tags match your taste: soul, funk"
@@ -13706,10 +13298,10 @@
     {
       "acts": [
         {
-          "affinity": 0.0647,
+          "affinity": 0.029,
           "artist": "Charley Crockett",
           "listeners": 204506,
-          "why": "similar to Justin Townes Earle (0.43), Shakey Graves (0.37), Old Crow Medicine Show (0.24)"
+          "why": "similar to Justin Townes Earle (0.43), Willie Nelson (0.26), Old Crow Medicine Show (0.24)"
         },
         {
           "affinity": 0.0,
@@ -13747,7 +13339,7 @@
     {
       "acts": [
         {
-          "affinity": 0.2238,
+          "affinity": 0.2196,
           "artist": "Caroline Rose",
           "days": 1,
           "listeners": 405253,
@@ -13766,7 +13358,7 @@
     {
       "acts": [
         {
-          "affinity": 0.0401,
+          "affinity": 0.0373,
           "artist": "Tiffany Day",
           "listeners": 555210,
           "why": "similar to Charli xcx (0.43), Carly Rae Jepsen (0.21)"
@@ -13800,13 +13392,13 @@
     {
       "acts": [
         {
-          "affinity": 0.0131,
+          "affinity": 0.0139,
           "artist": "Games We Play",
           "listeners": 94649,
           "why": "tags match your taste: pop punk, punk"
         },
         {
-          "affinity": 0.0304,
+          "affinity": 0.0293,
           "artist": "Bears In Trees",
           "listeners": 110375,
           "why": "similar to Los Campesinos! (0.54), half•alive (0.21)"
@@ -13843,13 +13435,13 @@
     {
       "acts": [
         {
-          "affinity": 0.16,
+          "affinity": 0.1329,
           "artist": "Austra",
           "listeners": 442564,
           "why": "similar to The Knife (0.73), Sylvan Esso (0.31), CHVRCHES (0.16)"
         },
         {
-          "affinity": 0.0573,
+          "affinity": 0.0529,
           "artist": "Jane Inc.",
           "listeners": 13052,
           "why": "similar to Jay Som (0.63), Robyn (0.20)"
@@ -13867,7 +13459,7 @@
     {
       "acts": [
         {
-          "affinity": 0.0401,
+          "affinity": 0.0373,
           "artist": "Tiffany Day",
           "listeners": 555210,
           "why": "similar to Charli xcx (0.43), Carly Rae Jepsen (0.21)"
@@ -13901,7 +13493,7 @@
     {
       "acts": [
         {
-          "affinity": 0.06,
+          "affinity": 0.0582,
           "artist": "Radio Free Alice",
           "listeners": 143370,
           "why": "similar to Fontaines D.C. (0.45), Florence Road (0.18), The Strokes (0.17)"
@@ -13935,10 +13527,9 @@
     {
       "acts": [
         {
-          "affinity": 0.0016,
+          "affinity": 0.0,
           "artist": "Crankdat",
-          "listeners": 150942,
-          "why": "tags match your taste: dubstep, house, edm"
+          "listeners": 150942
         }
       ],
       "id": "tm:rZ7HnEZ1Afuz-f",
@@ -14003,7 +13594,7 @@
     {
       "acts": [
         {
-          "affinity": 0.0684,
+          "affinity": 0.0541,
           "artist": "Christian Kuria",
           "listeners": 430279,
           "why": "tags match your taste: soul, rnb"
@@ -14021,10 +13612,10 @@
     {
       "acts": [
         {
-          "affinity": 0.1487,
+          "affinity": 0.1444,
           "artist": "Blondshell",
           "listeners": 411078,
-          "why": "similar to Waxahatchee (0.43), Phoebe Bridgers (0.34), boygenius (0.33)"
+          "why": "similar to Waxahatchee (0.43), Julien Baker (0.35), Phoebe Bridgers (0.34)"
         }
       ],
       "id": "tm:177Zv0G61YGdRN9",
@@ -14072,17 +13663,17 @@
     {
       "acts": [
         {
-          "affinity": 0.1416,
+          "affinity": 0.0832,
           "artist": "Valley",
           "days": 4,
           "listeners": 358550,
           "why": "similar to Shawn Mendes (0.40), Tyler Shaw (0.17)"
         },
         {
-          "affinity": 0.1288,
+          "affinity": 0.128,
           "artist": "Billianne",
           "listeners": 123616,
-          "why": "similar to Ruby Waters (0.75), Alessia Cara (0.35), Allison Russell (0.31)"
+          "why": "similar to Ruby Waters (0.75), Bahamas (0.65), Allison Russell (0.31)"
         }
       ],
       "id": "tm:1AvZZ_3GkDEXa9o",
@@ -14132,7 +13723,7 @@
     {
       "acts": [
         {
-          "affinity": 0.0184,
+          "affinity": 0.0153,
           "artist": "Emmet Cohen",
           "listeners": 25055,
           "why": "tags match your taste: piano, jazz, new york"
@@ -14166,7 +13757,7 @@
     {
       "acts": [
         {
-          "affinity": 0.0126,
+          "affinity": 0.0209,
           "artist": "Gene Loves Jezebel",
           "listeners": 157047,
           "why": "tags match your taste: post-punk, new wave, gothic rock"
@@ -14203,10 +13794,9 @@
     {
       "acts": [
         {
-          "affinity": 0.0016,
+          "affinity": 0.0,
           "artist": "Crankdat",
-          "listeners": 150942,
-          "why": "tags match your taste: dubstep, house, edm"
+          "listeners": 150942
         }
       ],
       "id": "tm:rZ7HnEZ1AfCKk7",
@@ -14267,14 +13857,14 @@
     {
       "acts": [
         {
-          "affinity": 0.1652,
+          "affinity": 0.1466,
           "artist": "Nickelback",
           "days": 2,
           "listeners": 4512836,
           "why": "similar to Foo Fighters (0.53), Tenacious D (0.48), Linkin Park (0.14)"
         },
         {
-          "affinity": 0.0109,
+          "affinity": 0.0115,
           "artist": "Don Broco",
           "listeners": 274066,
           "why": "tags match your taste: post-hardcore, hardcore, nu metal"
@@ -14304,15 +13894,16 @@
           "why": "similar to Car Seat Headrest (0.17)"
         },
         {
-          "affinity": 0.0363,
+          "affinity": 0.0315,
           "artist": "shteppi",
           "listeners": 46744,
           "why": "tags match your taste: indie pop, shoegaze, alternative metal"
         },
         {
-          "affinity": 0.0,
+          "affinity": 0.0091,
           "artist": "Aren't We Amphibians",
-          "listeners": 46990
+          "listeners": 46990,
+          "why": "tags match your taste: emo, math rock"
         }
       ],
       "id": "tm:1AvZZ_pGkBRNM9r",
@@ -14339,7 +13930,7 @@
           "why": "similar to Anya Nami (0.30)"
         },
         {
-          "affinity": 0.1614,
+          "affinity": 0.1751,
           "artist": "Earth 2 Tiffany",
           "listeners": 15117,
           "why": "tags match your taste: singer-songwriter, indie folk"
@@ -14375,7 +13966,7 @@
     {
       "acts": [
         {
-          "affinity": 0.0241,
+          "affinity": 0.0153,
           "artist": "Benjamin Steer",
           "listeners": 68089,
           "why": "similar to Noah Kahan (0.08), Shawn Mendes (0.06)"
@@ -14393,10 +13984,10 @@
     {
       "acts": [
         {
-          "affinity": 0.1268,
+          "affinity": 0.0626,
           "artist": "Luke Chiang",
           "listeners": 368810,
-          "why": "similar to Justin Bieber (0.42), Bruno Mars (0.36)"
+          "why": "similar to Bruno Mars (0.36)"
         }
       ],
       "id": "tm:16vZZ_b8FG7sElJ",
@@ -14411,16 +14002,16 @@
     {
       "acts": [
         {
-          "affinity": 0.0002,
+          "affinity": 0.0052,
           "artist": "Beast In Black",
           "listeners": 213991,
-          "why": "tags match your taste: metal, hard rock"
+          "why": "tags match your taste: heavy metal, metal, hard rock"
         },
         {
-          "affinity": 0.0023,
+          "affinity": 0.0026,
           "artist": "Gloryhammer",
           "listeners": 161171,
-          "why": "tags match your taste: scottish, metal, scotland"
+          "why": "tags match your taste: scottish, metal, heavy metal"
         }
       ],
       "id": "tm:1A8Zk4KGkdOjl3V",
@@ -14468,13 +14059,13 @@
     {
       "acts": [
         {
-          "affinity": 0.0012,
+          "affinity": 0.0013,
           "artist": "Boundaries",
           "listeners": 107489,
           "why": "tags match your taste: hardcore, metalcore, hardcore punk"
         },
         {
-          "affinity": 0.0006,
+          "affinity": 0.0007,
           "artist": "Spite",
           "listeners": 109130,
           "why": "tags match your taste: hardcore, metal, hardcore punk"
@@ -14498,7 +14089,7 @@
     {
       "acts": [
         {
-          "affinity": 0.0442,
+          "affinity": 0.0331,
           "artist": "Priya Ragu",
           "listeners": 79279,
           "why": "tags match your taste: rnb, soul"
@@ -14556,22 +14147,22 @@
           "why": "similar to Spiritbox (0.62)"
         },
         {
-          "affinity": 0.0055,
+          "affinity": 0.0059,
           "artist": "Fit for a King",
           "listeners": 271503,
-          "why": "tags match your taste: post-hardcore, hardcore, screamo"
+          "why": "tags match your taste: post-hardcore, hardcore, metal"
         },
         {
-          "affinity": 0.0108,
+          "affinity": 0.0115,
           "artist": "Rain City Drive",
           "listeners": 179617,
           "why": "tags match your taste: post-hardcore, progressive rock, hard rock"
         },
         {
-          "affinity": 0.0111,
+          "affinity": 0.0121,
           "artist": "Colorblind",
           "listeners": 92104,
-          "why": "tags match your taste: post-hardcore, nu metal, hard rock"
+          "why": "tags match your taste: post-hardcore, hard rock, nu metal"
         }
       ],
       "id": "tm:1A8Zk4yGkd0mW_D",
@@ -14603,23 +14194,23 @@
     {
       "acts": [
         {
-          "affinity": 0.2531,
+          "affinity": 0.2075,
           "artist": "Jhene Aiko",
           "days": 1,
           "listeners": 1518389,
           "why": "similar to The Weeknd (0.53), Rihanna (0.48), Ariana Grande (0.33)"
         },
         {
-          "affinity": 0.179,
+          "affinity": 0.1199,
           "artist": "Swae Lee",
           "listeners": 463154,
-          "why": "similar to Drake (0.87), Metro Boomin (0.74), Post Malone (0.64)"
+          "why": "similar to Don Toliver (1.00), Drake (0.87), Metro Boomin (0.74)"
         },
         {
-          "affinity": 0.0833,
+          "affinity": 0.0733,
           "artist": "Karri",
           "listeners": 231037,
-          "why": "tags match your taste: rnb, singer-songwriter"
+          "why": "tags match your taste: singer-songwriter, rnb"
         }
       ],
       "id": "tm:1AvZZ_pGkm8-PwG",
@@ -14634,7 +14225,7 @@
     {
       "acts": [
         {
-          "affinity": 0.0122,
+          "affinity": 0.012,
           "artist": "SZN4",
           "listeners": 21744,
           "why": "similar to Tori Kelly (0.15), Cynthia Erivo (0.10), ZAYN (0.09)"
@@ -14709,16 +14300,16 @@
     {
       "acts": [
         {
-          "affinity": 0.0013,
+          "affinity": 0.0016,
           "artist": "Power Trip",
           "listeners": 187371,
           "why": "tags match your taste: hardcore, metal, hardcore punk"
         },
         {
-          "affinity": 0.0014,
+          "affinity": 0.0016,
           "artist": "Nails",
           "listeners": 250758,
-          "why": "tags match your taste: hardcore, hardcore punk, metal"
+          "why": "tags match your taste: hardcore, metal, hardcore punk"
         },
         {
           "affinity": 0.0,
@@ -14738,7 +14329,7 @@
     {
       "acts": [
         {
-          "affinity": 0.0437,
+          "affinity": 0.0315,
           "artist": "DJ Suzy",
           "listeners": 101963,
           "why": "similar to Robyn (0.23), Arca (0.19), The Knife (0.17)"
@@ -14774,7 +14365,7 @@
     {
       "acts": [
         {
-          "affinity": 0.0898,
+          "affinity": 0.0537,
           "artist": "Alex Sampson",
           "listeners": 101596,
           "why": "similar to Tyler Shaw (0.25), Shawn Mendes (0.24), Alessia Cara (0.09)"
@@ -14856,9 +14447,10 @@
     {
       "acts": [
         {
-          "affinity": 0.0,
+          "affinity": 0.0003,
           "artist": "Udit Narayan",
-          "listeners": 151394
+          "listeners": 151394,
+          "why": "tags match your taste: classical, soundtrack"
         },
         {
           "affinity": 0.0,
@@ -14894,7 +14486,7 @@
     {
       "acts": [
         {
-          "affinity": 0.0898,
+          "affinity": 0.0537,
           "artist": "Alex Sampson",
           "listeners": 101596,
           "why": "similar to Tyler Shaw (0.25), Shawn Mendes (0.24), Alessia Cara (0.09)"
@@ -14912,7 +14504,7 @@
     {
       "acts": [
         {
-          "affinity": 0.0267,
+          "affinity": 0.0246,
           "artist": "Arthur Hill",
           "listeners": 57113,
           "why": "similar to Coconut Records (0.18), Bleachers (0.16), Declan McKenna (0.04)"
@@ -14949,10 +14541,10 @@
     {
       "acts": [
         {
-          "affinity": 0.135,
+          "affinity": 0.1326,
           "artist": "This Is the Kit",
           "listeners": 290703,
-          "why": "similar to Ben Howard (0.53), Sharon Van Etten (0.39), Andrew Bird (0.39)"
+          "why": "similar to Ben Howard (0.53), Joan as Police Woman (0.50), Andrew Bird (0.39)"
         }
       ],
       "id": "tm:rZ7HnEZ1AfG-jf",
@@ -14967,7 +14559,7 @@
     {
       "acts": [
         {
-          "affinity": 0.0479,
+          "affinity": 0.0359,
           "artist": "Ayra Starr",
           "days": 1,
           "listeners": 407165,
@@ -15019,7 +14611,7 @@
     {
       "acts": [
         {
-          "affinity": 0.0658,
+          "affinity": 0.0541,
           "artist": "Sasha Keable",
           "listeners": 183714,
           "why": "tags match your taste: soul, rnb, neo-soul"
@@ -15042,7 +14634,7 @@
     {
       "acts": [
         {
-          "affinity": 0.0448,
+          "affinity": 0.0302,
           "artist": "Lambrini Girls",
           "listeners": 173216,
           "why": "similar to Le Tigre (0.17), Fontaines D.C. (0.14)"
@@ -15085,7 +14677,7 @@
     {
       "acts": [
         {
-          "affinity": 0.4921,
+          "affinity": 0.2794,
           "artist": "Niall Horan",
           "days": 1,
           "listeners": 1390143,
@@ -15110,7 +14702,7 @@
     {
       "acts": [
         {
-          "affinity": 0.0183,
+          "affinity": 0.0191,
           "artist": "Jersey",
           "listeners": 67008,
           "why": "tags match your taste: punk rock, punk, pop punk"
@@ -15128,10 +14720,10 @@
     {
       "acts": [
         {
-          "affinity": 0.1171,
+          "affinity": 0.0827,
           "artist": "Joanne Robertson",
           "listeners": 220264,
-          "why": "similar to Sharon Van Etten (0.26), Cat Power (0.25), Nick Drake (0.23)"
+          "why": "similar to Sun Kil Moon (0.26), Cat Power (0.25), Nick Drake (0.23)"
         }
       ],
       "id": "tm:1A8Zk4wGkdXX3hY",
@@ -15161,13 +14753,65 @@
         "capacity": 2500,
         "name": "History Toronto"
       }
+    },
+    {
+      "acts": [
+        {
+          "affinity": 0.0,
+          "artist": "Pete & Bas",
+          "listeners": 110282
+        }
+      ],
+      "id": "tm:rZ7HnEZ1A47e0S",
+      "region": "Toronto",
+      "starts_at": "2027-03-31T20:00:00",
+      "url": "https://www.ticketweb.ca/event/pete-bas-at-the-the-concert-hall-tickets/15102933",
+      "venue": {
+        "capacity": 850,
+        "name": "The Concert Hall"
+      }
+    },
+    {
+      "acts": [
+        {
+          "affinity": 0.0135,
+          "artist": "Kid Francescoli",
+          "listeners": 311081,
+          "why": "similar to Cocoon (0.27), Vitalic (0.23)"
+        }
+      ],
+      "id": "tm:1A8ZkfxGkezkcke",
+      "region": "Toronto",
+      "starts_at": "2027-04-01T19:00:00",
+      "url": "https://www.ticketmaster.ca/kid-francescoli-a-kind-wave-tour-toronto-ontario-04-01-2027/event/10006522B81AD182",
+      "venue": {
+        "capacity": 1400,
+        "name": "The Danforth Music Hall"
+      }
+    },
+    {
+      "acts": [
+        {
+          "affinity": 0.0,
+          "artist": "brakence",
+          "listeners": 394294
+        }
+      ],
+      "id": "tm:1A8Zk4pGkdJbAAt",
+      "region": "Toronto",
+      "starts_at": "2027-04-01T19:00:00",
+      "url": "https://www.ticketmaster.ca/brakence-the-marrow-tour-toronto-ontario-04-01-2027/event/10006556E6605169",
+      "venue": {
+        "capacity": 2500,
+        "name": "History Toronto"
+      }
     }
   ],
-  "generated_at": "2026-12-31T11:07:01+00:00",
+  "generated_at": "2027-01-01T11:14:13+00:00",
   "ledger": [
     {
       "artist": "Earth 2 Tiffany",
-      "checked": "2026-12-31",
+      "checked": "2027-01-01",
       "event": {
         "starts_at": "2027-03-21T19:00:00",
         "url": "https://www.ticketmaster.ca/baby-bugs-toronto-ontario-03-21-2027/event/1000647EF3F4C60B",
@@ -15186,7 +14830,7 @@
     },
     {
       "artist": "Wes Parker",
-      "checked": "2026-12-31",
+      "checked": "2027-01-01",
       "event": {
         "starts_at": "2027-01-31T19:00:00",
         "url": "https://www.ticketweb.ca/event/wes-parker-the-garrison-tickets/14450274",
@@ -15204,7 +14848,7 @@
     },
     {
       "artist": "Isabel van Gelder",
-      "checked": "2026-12-31",
+      "checked": "2027-01-01",
       "event": {
         "starts_at": "2027-01-21T19:00:00",
         "url": "https://www.ticketmaster.ca/isabel-van-gelder-moved-to-the-toronto-ontario-01-21-2027/event/100064F1A5F8A3B6",
@@ -15224,7 +14868,7 @@
     },
     {
       "artist": "Tailgate",
-      "checked": "2026-12-31",
+      "checked": "2027-01-01",
       "event": {
         "starts_at": "2026-12-18T21:00:00",
         "url": "https://www.ticketweb.ca/event/tailgate-lees-palace-tickets/14437084",
@@ -15259,7 +14903,7 @@
     },
     {
       "artist": "Hockey Academy",
-      "checked": "2026-12-31",
+      "checked": "2027-01-01",
       "event": {
         "starts_at": "2026-11-20T21:00:00",
         "url": "https://www.ticketweb.ca/event/around-the-corner-presents-man-lees-palace-tickets/14395614",
@@ -15278,7 +14922,7 @@
     },
     {
       "artist": "Mad Iris",
-      "checked": "2026-12-31",
+      "checked": "2027-01-01",
       "event": {
         "starts_at": "2026-11-20T21:00:00",
         "url": "https://www.ticketweb.ca/event/around-the-corner-presents-man-lees-palace-tickets/14395614",
@@ -15297,7 +14941,7 @@
     },
     {
       "artist": "OTNES",
-      "checked": "2026-12-31",
+      "checked": "2027-01-01",
       "event": {
         "starts_at": "2026-11-10T19:00:00",
         "url": "https://www.ticketmaster.ca/donny-benet-toronto-ontario-11-10-2026/event/1000648604E0EC43",
@@ -15316,7 +14960,7 @@
     },
     {
       "artist": "comehelpglo",
-      "checked": "2026-12-31",
+      "checked": "2027-01-01",
       "event": {
         "starts_at": "2026-11-10T19:00:00",
         "url": "https://www.ticketmaster.ca/pouya-the-forever-glades-tour-toronto-ontario-11-10-2026/event/100064C9B042E9DF",
@@ -15335,7 +14979,7 @@
     },
     {
       "artist": "Jackie Evans",
-      "checked": "2026-12-31",
+      "checked": "2027-01-01",
       "event": {
         "starts_at": "2026-11-08T19:00:00",
         "url": "https://www.ticketmaster.ca/jackie-evans-toronto-ontario-11-08-2026/event/100064DEA887A585",
@@ -15354,7 +14998,7 @@
     },
     {
       "artist": "Adam Cohen",
-      "checked": "2026-12-31",
+      "checked": "2027-01-01",
       "event": {
         "starts_at": "2026-11-07T20:00:00",
         "url": "https://www.ticketmaster.ca/everybody-knows-leonard-cohen-10th-anniversary-toronto-ontario-11-07-2026/event/100064E1E1815048",
@@ -15372,7 +15016,7 @@
     },
     {
       "artist": "AHI",
-      "checked": "2026-12-31",
+      "checked": "2027-01-01",
       "event": {
         "starts_at": "2026-10-22T19:00:00",
         "url": "https://www.ticketmaster.ca/allison-russell-with-very-special-guest-toronto-ontario-10-22-2026/event/10006547B0205A80",
@@ -15390,7 +15034,7 @@
     },
     {
       "artist": "Allison Russell",
-      "checked": "2026-12-31",
+      "checked": "2027-01-01",
       "event": {
         "starts_at": "2026-10-22T19:00:00",
         "url": "https://www.ticketmaster.ca/allison-russell-with-very-special-guest-toronto-ontario-10-22-2026/event/10006547B0205A80",
@@ -15409,7 +15053,7 @@
     },
     {
       "artist": "Ally Salort",
-      "checked": "2026-12-31",
+      "checked": "2027-01-01",
       "event": {
         "starts_at": "2026-10-26T19:00:00",
         "url": "https://www.ticketmaster.ca/lexi-jayde-toronto-ontario-10-26-2026/event/1000651B953A7C3B",
@@ -15428,7 +15072,7 @@
     },
     {
       "artist": "ARK IDENTITY",
-      "checked": "2026-12-31",
+      "checked": "2027-01-01",
       "event": {
         "starts_at": "2026-11-12T19:00:00",
         "url": "https://www.ticketweb.ca/event/ark-identity-the-sound-garage-tickets/14367184",
@@ -15446,7 +15090,7 @@
     },
     {
       "artist": "Band Of Silver",
-      "checked": "2026-12-31",
+      "checked": "2027-01-01",
       "event": {
         "starts_at": "2026-10-24T18:30:00",
         "url": "https://www.ticketmaster.ca/judah-the-lion-toronto-ontario-10-24-2026/event/100064CAD5EF8D62",
@@ -15464,7 +15108,7 @@
     },
     {
       "artist": "Caity Gyorgy",
-      "checked": "2026-12-31",
+      "checked": "2027-01-01",
       "event": {
         "starts_at": "2026-12-12T19:30:00",
         "url": "https://www.ticketmaster.ca/swing-into-the-holidays-ft-caity-toronto-ontario-12-12-2026/event/100064B24B04DD11",
@@ -15482,7 +15126,7 @@
     },
     {
       "artist": "Charlotte Cornfield",
-      "checked": "2026-12-31",
+      "checked": "2027-01-01",
       "event": {
         "starts_at": "2026-12-03T20:00:00",
         "url": "https://www.ticketweb.ca/event/charlotte-cornfield-and-friendship-with-lees-palace-tickets/14903453",
@@ -15501,7 +15145,7 @@
     },
     {
       "artist": "Colorblind",
-      "checked": "2026-12-31",
+      "checked": "2027-01-01",
       "event": {
         "starts_at": "2026-11-19T18:00:00",
         "url": "https://www.ticketmaster.ca/catch-your-breath-not-broken-enough-toronto-ontario-11-19-2026/event/100064BAD77E4385",
@@ -15519,7 +15163,7 @@
     },
     {
       "artist": "Devon Gabriella",
-      "checked": "2026-12-31",
+      "checked": "2027-01-01",
       "event": {
         "starts_at": "2026-12-07T18:30:00",
         "url": "https://www.ticketmaster.ca/devon-gabriella-toronto-ontario-12-07-2026/event/100065302201E92B",
@@ -15538,7 +15182,7 @@
     },
     {
       "artist": "Field Guide",
-      "checked": "2026-12-31",
+      "checked": "2027-01-01",
       "event": {
         "starts_at": "2026-11-20T19:00:00",
         "url": "https://www.ticketmaster.ca/boy-golden-good-goddamn-another-tour-toronto-ontario-11-20-2026/event/100065168FDDA025",
@@ -15558,7 +15202,7 @@
     },
     {
       "artist": "Kes",
-      "checked": "2026-12-31",
+      "checked": "2027-01-01",
       "event": {
         "starts_at": "2026-12-18T20:00:00",
         "url": "https://www.ticketmaster.ca/kesmas-with-kes-the-band-toronto-ontario-12-18-2026/event/10006549E31674D3",
@@ -15576,7 +15220,7 @@
     },
     {
       "artist": "Loviet",
-      "checked": "2026-12-31",
+      "checked": "2027-01-01",
       "event": {
         "starts_at": "2026-11-09T19:00:00",
         "url": "https://www.ticketmaster.ca/the-wldlfe-toronto-ontario-11-09-2026/event/100064CF43BE63DC",
@@ -15595,7 +15239,7 @@
     },
     {
       "artist": "Mamas Gun",
-      "checked": "2026-12-31",
+      "checked": "2027-01-01",
       "event": {
         "starts_at": "2026-11-19T20:00:00",
         "url": "https://www.ticketweb.ca/event/mamas-gun-the-garrison-tickets/14816073",
@@ -15613,7 +15257,7 @@
     },
     {
       "artist": "Mr. Fantasy",
-      "checked": "2026-12-31",
+      "checked": "2027-01-01",
       "event": {
         "starts_at": "2026-10-24T19:00:00",
         "url": "https://www.ticketmaster.ca/mr-fantasy-sexy-saturday-nights-tour-toronto-ontario-10-24-2026/event/10006528BD1EB11E",
@@ -15632,7 +15276,7 @@
     },
     {
       "artist": "Sam Quealy",
-      "checked": "2026-12-31",
+      "checked": "2027-01-01",
       "event": {
         "starts_at": "2026-12-04T19:00:00",
         "url": "https://www.ticketmaster.ca/sam-quealy-north-america-tour-toronto-ontario-12-04-2026/event/100064E7D333B647",
@@ -15651,7 +15295,7 @@
     },
     {
       "artist": "The Trews",
-      "checked": "2026-12-31",
+      "checked": "2027-01-01",
       "event": {
         "starts_at": "2026-12-05T18:30:00",
         "url": "https://www.ticketmaster.ca/the-trews-toronto-ontario-12-05-2026/event/1000652BDABA8714",
@@ -15669,7 +15313,7 @@
     },
     {
       "artist": "Venus & The Flytraps",
-      "checked": "2026-12-31",
+      "checked": "2027-01-01",
       "event": {
         "starts_at": "2026-11-03T19:00:00",
         "url": "https://www.ticketmaster.ca/dev-lemons-eat-the-pavement-tour-toronto-ontario-11-03-2026/event/100064E8A8117AF2",
@@ -15688,7 +15332,7 @@
     },
     {
       "artist": "The 4411",
-      "checked": "2026-12-31",
+      "checked": "2027-01-01",
       "event": {
         "starts_at": "2026-11-11T19:00:00",
         "url": "https://www.ticketmaster.ca/west-22nd-places-to-be-toronto-ontario-11-11-2026/event/10006487E12C8BA5",
@@ -15706,7 +15350,7 @@
     },
     {
       "artist": "54-40",
-      "checked": "2026-12-31",
+      "checked": "2027-01-01",
       "event": {
         "starts_at": "2026-11-28T19:00:00",
         "url": "https://www.ticketmaster.ca/5440-toronto-ontario-11-28-2026/event/1000648FE5A3BC17",
@@ -15724,7 +15368,7 @@
     },
     {
       "artist": "Boy Golden",
-      "checked": "2026-12-31",
+      "checked": "2027-01-01",
       "event": {
         "starts_at": "2026-11-20T19:00:00",
         "url": "https://www.ticketmaster.ca/boy-golden-good-goddamn-another-tour-toronto-ontario-11-20-2026/event/100065168FDDA025",
@@ -15743,7 +15387,7 @@
     },
     {
       "artist": "Bradley Hale",
-      "checked": "2026-12-31",
+      "checked": "2027-01-01",
       "event": {
         "starts_at": "2026-11-12T19:00:00",
         "url": "https://www.ticketmaster.ca/sully-burrows-the-leave-you-lonely-toronto-ontario-11-12-2026/event/10006523B5E9A6C3",
@@ -15761,7 +15405,7 @@
     },
     {
       "artist": "Clerel",
-      "checked": "2026-12-31",
+      "checked": "2027-01-01",
       "event": {
         "starts_at": "2026-11-19T20:00:00",
         "url": "https://www.ticketweb.ca/event/mamas-gun-the-garrison-tickets/14816073",
@@ -15778,7 +15422,7 @@
     },
     {
       "artist": "Dominique Way",
-      "checked": "2026-12-31",
+      "checked": "2027-01-01",
       "event": {
         "starts_at": "2026-10-17T19:00:00",
         "url": "https://www.ticketmaster.ca/anna-graves-americas-greatest-burnout-tour-toronto-ontario-10-17-2026/event/100064C9F1B9E130",
@@ -15796,7 +15440,7 @@
     },
     {
       "artist": "Ella Woolsey",
-      "checked": "2026-12-31",
+      "checked": "2027-01-01",
       "event": {
         "starts_at": "2026-10-25T19:00:00",
         "url": "https://www.ticketmaster.ca/the-army-the-navy-the-fake-toronto-ontario-10-25-2026/event/100064CBC7977C87",
@@ -15814,7 +15458,7 @@
     },
     {
       "artist": "Good Lovelies",
-      "checked": "2026-12-31",
+      "checked": "2027-01-01",
       "event": {
         "starts_at": "2026-12-17T20:00:00",
         "url": "https://www.ticketmaster.ca/good-lovelies-holiday-concert-toronto-ontario-12-17-2026/event/100064C2DE8DACA5",
@@ -15831,7 +15475,7 @@
     },
     {
       "artist": "Jonathan Roy",
-      "checked": "2026-12-31",
+      "checked": "2027-01-01",
       "event": {
         "starts_at": "2026-10-16T20:00:00",
         "url": "https://www.ticketmaster.ca/collective-soul-pickering-ontario-10-16-2026/event/100064DE913C6FA0",
@@ -15848,7 +15492,7 @@
     },
     {
       "artist": "Jordan Hart",
-      "checked": "2026-12-31",
+      "checked": "2027-01-01",
       "event": {
         "starts_at": "2026-12-20T19:00:00",
         "url": "https://www.ticketweb.ca/event/jordan-hart-longboat-hall-tickets/14322014",
@@ -15866,7 +15510,7 @@
     },
     {
       "artist": "Julian Taylor",
-      "checked": "2026-12-31",
+      "checked": "2027-01-01",
       "event": {
         "starts_at": "2026-10-16T19:00:00",
         "url": "https://www.ticketmaster.ca/sanctuary-park-tour-celebrating-40-years-toronto-ontario-10-16-2026/event/100064D1D94E7213",
@@ -15884,7 +15528,7 @@
     },
     {
       "artist": "Macy Todd",
-      "checked": "2026-12-31",
+      "checked": "2027-01-01",
       "event": {
         "starts_at": "2026-11-29T19:00:00",
         "url": "https://www.ticketmaster.ca/an-evening-with-sasha-alex-sloan-toronto-ontario-11-29-2026/event/1000654196337229",
@@ -15902,7 +15546,7 @@
     },
     {
       "artist": "Mike D",
-      "checked": "2026-12-31",
+      "checked": "2027-01-01",
       "event": {
         "starts_at": "2026-10-20T19:00:00",
         "url": "https://www.ticketmaster.ca/mike-d-5d-toronto-ontario-10-20-2026/event/100064F08ADE5798",
@@ -15919,7 +15563,7 @@
     },
     {
       "artist": "the olllam",
-      "checked": "2026-12-31",
+      "checked": "2027-01-01",
       "event": {
         "starts_at": "2026-11-12T19:00:00",
         "url": "https://www.ticketmaster.ca/the-olllam-toronto-ontario-11-12-2026/event/1000650506F2B686",
@@ -15937,7 +15581,7 @@
     },
     {
       "artist": "Raine Maida",
-      "checked": "2026-12-31",
+      "checked": "2027-01-01",
       "event": {
         "starts_at": "2026-11-22T18:30:00",
         "url": "https://www.ticketmaster.ca/an-evening-with-raine-maida-chantal-toronto-ontario-11-22-2026/event/100064A1A468B69F",
@@ -15955,7 +15599,7 @@
     },
     {
       "artist": "Rett Madison",
-      "checked": "2026-12-31",
+      "checked": "2027-01-01",
       "event": {
         "starts_at": "2026-10-17T19:00:00",
         "url": "https://www.ticketweb.ca/event/rett-madison-the-sound-garage-tickets/15001533",
@@ -15972,7 +15616,7 @@
     },
     {
       "artist": "Salin",
-      "checked": "2026-12-31",
+      "checked": "2027-01-01",
       "event": {
         "starts_at": "2026-10-19T19:00:00",
         "url": "https://www.ticketweb.ca/event/salin-the-garrison-tickets/15012983",
@@ -15989,7 +15633,7 @@
     },
     {
       "artist": "Telescreens",
-      "checked": "2026-12-31",
+      "checked": "2027-01-01",
       "event": {
         "starts_at": "2026-10-21T19:00:00",
         "url": "https://www.ticketweb.ca/event/telescreens-why-the-the-sound-garage-tickets/14980963",
@@ -16006,7 +15650,7 @@
     },
     {
       "artist": "Twin Fin",
-      "checked": "2026-12-31",
+      "checked": "2027-01-01",
       "event": {
         "starts_at": "2026-10-20T19:00:00",
         "url": "https://www.ticketweb.ca/event/twin-fin-monarch-tavern-tickets/15001983",
@@ -16024,7 +15668,7 @@
     },
     {
       "artist": "The Watchmen",
-      "checked": "2026-12-31",
+      "checked": "2027-01-01",
       "event": {
         "starts_at": "2026-11-21T19:00:00",
         "url": "https://www.ticketmaster.ca/the-watchmen-toronto-ontario-11-21-2026/event/10006489D43D10C3",
@@ -16042,7 +15686,7 @@
     },
     {
       "artist": "Whitmer Thomas",
-      "checked": "2026-12-31",
+      "checked": "2027-01-01",
       "event": {
         "starts_at": "2026-12-08T19:00:00",
         "url": "https://www.ticketweb.ca/event/whitmer-thomas-the-great-hall-tickets/15032263",
@@ -16657,7 +16301,7 @@
           "small venue (~600 cap.)",
           "you've never been to The Great Hall"
         ],
-        "score": 0.2395,
+        "score": 0.2389,
         "tier": "next_big_thing"
       },
       {
@@ -16689,13 +16333,13 @@
         },
         "listeners": 42271,
         "reasons": [
-          "similar to City and Colour (0.36), Ed Sheeran (0.25), Mumford & Sons (0.24)",
+          "similar to City and Colour (0.36), Joshua Radin (0.25), Mumford & Sons (0.24)",
           "only 42,271 listeners on Last.fm",
-          "listeners growing +0.1%/week over 10 weeks",
+          "listeners growing +0.1%/week over 11 weeks",
           "small venue (~1,000 cap.)",
           "you've never been to The Phoenix Concert Theatre"
         ],
-        "score": 0.2282,
+        "score": 0.2281,
         "tier": "next_big_thing"
       },
       {
@@ -16730,80 +16374,11 @@
           "small venue (~575 cap.)",
           "you've never been to The Mod Club"
         ],
-        "score": 0.207,
-        "tier": "next_big_thing"
-      },
-      {
-        "artist": "Wes Parker",
-        "event": {
-          "id": "tm:rZ7HnEZ1Afo8aV",
-          "lineup": [
-            "Wes Parker"
-          ],
-          "region": "Toronto",
-          "source": "ticketmaster",
-          "starts_at": "2027-01-31T19:00:00",
-          "url": "https://www.ticketweb.ca/event/wes-parker-the-garrison-tickets/14450274",
-          "venue": {
-            "capacity": null,
-            "city": "Toronto",
-            "lat": 43.64913,
-            "lon": -79.42235,
-            "name": "The Garrison"
-          }
-        },
-        "heard_before": null,
-        "listen": {
-          "bandcamp": "https://wesparker.bandcamp.com/"
-        },
-        "listeners": 47729,
-        "reasons": [
-          "similar to Cold War Kids (0.62), Briston Maroney (0.46), Local Natives (0.34)",
-          "only 47,729 listeners on Last.fm",
-          "listeners growing +1.0%/week over 6 weeks",
-          "you've never been to The Garrison"
-        ],
-        "score": 0.1524,
+        "score": 0.2167,
         "tier": "next_big_thing"
       }
     ],
     "would_like": [
-      {
-        "artist": "Niall Horan",
-        "event": {
-          "id": "tm:177Zv0G61h1eoXc",
-          "lineup": [
-            "Niall Horan",
-            "Cameron Whitcomb"
-          ],
-          "region": "Toronto",
-          "source": "ticketmaster",
-          "starts_at": "2027-03-30T19:30:00",
-          "url": "https://www.ticketmaster.ca/niall-horan-dinner-party-live-on-toronto-ontario-03-30-2027/event/100064A6CA091FAD",
-          "venue": {
-            "capacity": 19800,
-            "city": "Toronto",
-            "lat": 43.6439254,
-            "lon": -79.3783234,
-            "name": "Scotiabank Arena"
-          }
-        },
-        "heard_before": {
-          "days": 1,
-          "first": "2023-03-16"
-        },
-        "listen": {
-          "soundcloud": "https://soundcloud.com/niallhoranmusic",
-          "youtube": "https://www.youtube.com/channel/UCPrwhIldj47n8JcqZ4Y_WFQ"
-        },
-        "listeners": 1390143,
-        "reasons": [
-          "similar to Shawn Mendes (1.00), Harry Styles (0.79), Ed Sheeran (0.65)",
-          "you played them on 1 day back in 2023"
-        ],
-        "score": 0.4921,
-        "tier": "would_like"
-      },
       {
         "artist": "Death From Above 1979",
         "event": {
@@ -16836,50 +16411,13 @@
         ],
         "score": 0.4741,
         "tier": "would_like"
-      },
-      {
-        "artist": "Gracie Abrams",
-        "event": {
-          "id": "tm:177Zv0G61Sqb4K8",
-          "lineup": [
-            "Gracie Abrams",
-            "Grace Ives"
-          ],
-          "region": "Toronto",
-          "source": "ticketmaster",
-          "starts_at": "2027-02-18T20:00:00",
-          "url": "https://www.ticketmaster.ca/gracie-abrams-the-look-at-my-toronto-ontario-02-18-2027/event/100064ACDD6154D0",
-          "venue": {
-            "capacity": 19800,
-            "city": "Toronto",
-            "lat": 43.6439254,
-            "lon": -79.3783234,
-            "name": "Scotiabank Arena"
-          }
-        },
-        "heard_before": {
-          "days": 1,
-          "first": "2025-01-08"
-        },
-        "listen": {
-          "soundcloud": "https://soundcloud.com/gracie-abrams",
-          "youtube": "https://www.youtube.com/channel/UCVFRVXH1hRoWkmpKCRmLMiQ"
-        },
-        "listeners": 1978306,
-        "reasons": [
-          "similar to Taylor Swift (0.91), Shawn Mendes (0.43), Harry Styles (0.30)",
-          "you played them on 1 day back in 2025",
-          "+1 more date nearby"
-        ],
-        "score": 0.4126,
-        "tier": "would_like"
       }
     ]
   },
   "stats": {
-    "events": 524,
+    "events": 512,
     "known_artists": 1817,
-    "snapshot_days": 69
+    "snapshot_days": 70
   },
   "user": "quepol"
 }
